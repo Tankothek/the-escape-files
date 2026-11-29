@@ -199,6 +199,10 @@ function connectCreatorFee(language) {
   update();
 }
 
+function glossaryLabelKey(label) {
+  return label.normalize('NFKC').toLowerCase().replace(/[\s\p{Dash}\u00ad]/gu, '');
+}
+
 function renderGlossaryExamples(language) {
   const copy = exampleTranslations[language];
   const {fee, ...comparisons} = termExampleTranslations[language];
@@ -221,9 +225,11 @@ function renderGlossaryExamples(language) {
     [...firstTwo, ...remaining].map(({english, id, title, definition, relatedFile, relatedWeek}) => {
       const termId = 'term-' + id;
       const panelId = id === '001' ? 'whitelist-example' : id === '016' ? 'bonding-example' : termId;
-      const englishName = title.toLowerCase() !== english.toLowerCase()
-        ? ` <small lang="en">(${escapeHTML(english)})</small>`
-        : '';
+      const englishKey = glossaryLabelKey(english);
+      const titleLabels = [title, ...title.split(/[()/]/)];
+      const englishName = titleLabels.some(label => glossaryLabelKey(label) === englishKey)
+        ? ''
+        : ` <small lang="en">(${escapeHTML(english)})</small>`;
       const file = files.find(candidate => candidate.id === relatedFile);
       const fileLabel = strings().file + ' ' + relatedFile;
       const fileTile = file ? `<a class="term-file-tile" href="#file-${relatedFile}" data-open="${relatedFile}"
