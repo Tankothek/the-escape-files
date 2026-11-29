@@ -1,5 +1,6 @@
 import {copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -93,8 +94,14 @@ try {
     copyFileSync(join(staging, file.id + '.jpg'), join(directory, 'cover.jpg'));
     writeFileSync(join(directory, 'index.html'), sharePage(file));
   }
-  writeFileSync(join(site, 'share-files.js'),
-    'const shareableFiles = new Set(' + JSON.stringify(entries.map(file => file.id)) + ');\n');
+  const manifest = 'const shareableFiles = new Set(' + JSON.stringify(entries.map(file => file.id)) + ');\n';
+  writeFileSync(join(site, 'share-files.js'), manifest);
+
+  const version = createHash('sha256').update(manifest).digest('hex').slice(0, 8);
+  const homepage = join(site, 'index.html');
+  const html = readFileSync(homepage, 'utf8');
+  const updated = html.replace(/src="share-files\.js(?:\?v=[^"]*)?"/, 'src="share-files.js?v=' + version + '"');
+  if (updated !== html) writeFileSync(homepage, updated);
   console.log('Prepared ' + entries.length + ' File share pages.');
 } finally {
   rmSync(staging, {recursive:true, force:true});
