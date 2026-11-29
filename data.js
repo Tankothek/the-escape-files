@@ -6,7 +6,7 @@ const WEEKS = {
   5:{title:'Platform Revenue, $ESC & Buybacks',article:'EscapeHub Launches First: How the Platform, Presale and $ESC Connect',articleUrl:null},
   6:{title:'Launch Week: First Steps',article:'Getting Started with EscapeHub: From Signing In to Your First Purchase',articleUrl:'https://paragraph.com/@tankothek-2c2d/getting-started-with-escapehub', articleCover:'article-cover-getting-started-with-escapehub.jpg'},
   7:{title:'Official Access',article:'How to Get Help with EscapeHub',articleUrl:'https://paragraph.com/@tankothek-2c2d/how-to-get-help-with-escapehub', articleCover:'article-cover-how-to-get-help-with-escapehub.jpg'},
-  8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for'}
+  8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'}
 };
 
 const XIDS = [
