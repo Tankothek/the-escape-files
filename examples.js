@@ -208,9 +208,9 @@ function renderGlossaryExamples(language) {
     [copy.wallets[1], copy.access[1], copy.access[0]]
   ];
   const [, ...definitions] = glossaryTranslations[language];
-  const terms = glossaryTerms.map(([english, id], index) => {
+  const terms = glossaryTerms.map(([english, id, relatedFile = id, relatedWeek], index) => {
     const [title, definition] = definitions[index];
-    return {english, id, title, definition};
+    return {english, id, title, definition, relatedFile, relatedWeek};
   });
   const firstTwo = terms.filter(({id}) => id === '001' || id === '016');
   const remaining = terms.filter(({id}) => id !== '001' && id !== '016');
@@ -218,19 +218,21 @@ function renderGlossaryExamples(language) {
   const formatPercent = new Intl.NumberFormat(language, {style:'percent'});
 
   glossaryExamples.innerHTML = `<h4 id="glossaryExamplesTitle">${escapeHTML(copy.heading)}</h4>` +
-    [...firstTwo, ...remaining].map(({english, id, title, definition}) => {
+    [...firstTwo, ...remaining].map(({english, id, title, definition, relatedFile, relatedWeek}) => {
       const termId = 'term-' + id;
       const panelId = id === '001' ? 'whitelist-example' : id === '016' ? 'bonding-example' : termId;
       const englishName = title.toLowerCase() !== english.toLowerCase()
         ? ` <small lang="en">(${escapeHTML(english)})</small>`
         : '';
-      const file = files.find(candidate => candidate.id === id);
-      const fileLabel = strings().file + ' ' + id;
-      const fileTile = file ? `<a class="term-file-tile" href="#file-${id}" data-open="${id}"
+      const file = files.find(candidate => candidate.id === relatedFile);
+      const fileLabel = strings().file + ' ' + relatedFile;
+      const fileTile = file ? `<a class="term-file-tile" href="#file-${relatedFile}" data-open="${relatedFile}"
         aria-label="${escapeHTML(fileLabel + ' · ' + fileText(file, language).title)}">
         ${file.cover ? `<img src="${escapeHTML(fileThumbnail(file))}" alt="" loading="lazy" decoding="async">` : ''}
         <span>${escapeHTML(fileLabel)}</span>
       </a>` : '';
+      const article = !file && relatedWeek ? weeklyArticle(WEEKS[relatedWeek]) : null;
+      const articleLink = article?.url ? `<a class="term-source-link" href="${escapeHTML(article.url)}" target="_blank" rel="noopener noreferrer" lang="${article.lang}">${escapeHTML(article.title)} ↗</a>` : '';
       let example = '';
       if (id === '016') example = bondingCurveExample(copy, formatPercent);
       else if (id === '006') example = creatorFeeExample(copy, fee, language);
@@ -242,6 +244,7 @@ function renderGlossaryExamples(language) {
         <div class="term-example-content${fileTile ? ' has-file' : ''}">
           ${fileTile}
           <p class="term-definition">${escapeHTML(definition)}</p>
+          ${articleLink}
           ${example ? `<div class="term-tryout">${example}</div>` : ''}
         </div>
       </details>`;

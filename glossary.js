@@ -165,3 +165,1322 @@ const glossaryTranslations = {
     ['바이백', '프로젝트가 시장에서 자체 토큰을 다시 사들이는 것.']
   ]
 };
+
+// Backfill from Files 001–040 and the eight published weekly articles (2026-11-29).
+// Stable term IDs are independent of related File IDs; several terms can refer to one File.
+const archiveGlossaryTerms = [
+  {
+    "english": "Token",
+    "id": "token",
+    "file": "001",
+    "week": 1
+  },
+  {
+    "english": "Blockchain",
+    "id": "blockchain",
+    "file": "003",
+    "week": 1
+  },
+  {
+    "english": "Smart contract",
+    "id": "smart-contract",
+    "file": "003",
+    "week": 1
+  },
+  {
+    "english": "Wallet address",
+    "id": "wallet-address",
+    "file": "004",
+    "week": 1
+  },
+  {
+    "english": "Multichain",
+    "id": "multichain",
+    "file": "012",
+    "week": 3
+  },
+  {
+    "english": "EVM",
+    "id": "evm",
+    "file": "020",
+    "week": 4
+  },
+  {
+    "english": "Launchpad",
+    "id": "launchpad",
+    "file": "021",
+    "week": 5
+  },
+  {
+    "english": "Migration",
+    "id": "migration",
+    "file": "037",
+    "week": 8
+  },
+  {
+    "english": "TGE",
+    "id": "tge",
+    "file": "021",
+    "week": 5
+  },
+  {
+    "english": "Utility",
+    "id": "utility",
+    "file": "024",
+    "week": 5
+  },
+  {
+    "english": "Burn",
+    "id": "burn",
+    "file": "025",
+    "week": 5
+  },
+  {
+    "english": "Token lock",
+    "id": "token-lock",
+    "file": "025",
+    "week": 8
+  },
+  {
+    "english": "Vesting",
+    "id": "vesting",
+    "file": "040",
+    "week": 8
+  },
+  {
+    "english": "Unlock",
+    "id": "unlock",
+    "file": "040",
+    "week": 8
+  },
+  {
+    "english": "Staking",
+    "id": "staking",
+    "file": null,
+    "week": 8
+  },
+  {
+    "english": "APY",
+    "id": "apy",
+    "file": null,
+    "week": 5
+  },
+  {
+    "english": "SOL",
+    "id": "sol",
+    "file": "038",
+    "week": 8
+  },
+  {
+    "english": "USDC / stablecoin",
+    "id": "usdc",
+    "file": "038",
+    "week": 8
+  },
+  {
+    "english": "Private key",
+    "id": "private-key",
+    "file": "035",
+    "week": 7
+  },
+  {
+    "english": "Recovery phrase",
+    "id": "recovery-phrase",
+    "file": "035",
+    "week": 7
+  },
+  {
+    "english": "Signless trading",
+    "id": "signless-trading",
+    "file": "030",
+    "week": 6
+  },
+  {
+    "english": "Cashback",
+    "id": "cashback",
+    "file": "009",
+    "week": 2
+  },
+  {
+    "english": "Market capitalisation",
+    "id": "market-cap",
+    "file": null,
+    "week": 4
+  },
+  {
+    "english": "Mainnet",
+    "id": "mainnet",
+    "file": null,
+    "week": 8
+  },
+  {
+    "english": "Telegram bot",
+    "id": "telegram-bot",
+    "file": "039",
+    "week": 8
+  },
+  {
+    "english": "Ticker",
+    "id": "ticker",
+    "file": null,
+    "week": 3
+  },
+  {
+    "english": "Liquidity / liquidity pool",
+    "id": "liquidity",
+    "file": null,
+    "week": 4
+  },
+  {
+    "english": "Trading volume",
+    "id": "trading-volume",
+    "file": "006",
+    "week": 2
+  }
+];
+const archiveGlossaryTranslations = {
+  "en": [
+    [
+      "Token",
+      "A digital unit recorded on a blockchain that can be transferred or traded. Its uses depend on the project; creating a token does not automatically give it useful features."
+    ],
+    [
+      "Blockchain",
+      "A shared digital record maintained by a network of computers. It records transactions according to the network’s rules."
+    ],
+    [
+      "Smart contract",
+      "A program on a blockchain that carries out predefined rules, such as checking who may buy. Its name does not mean it is a legal contract or free of errors."
+    ],
+    [
+      "Wallet address",
+      "A public identifier used to receive tokens on a particular network. It is not the secret key that authorizes transfers."
+    ],
+    [
+      "Multichain",
+      "Working with several blockchain networks. A token or balance on one network is not automatically available on the others."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: the environment that runs Ethereum smart contracts. EVM-compatible networks can run similar programs, while remaining separate networks."
+    ],
+    [
+      "Launchpad",
+      "A platform for creating tokens and making them available for their initial trading phase."
+    ],
+    [
+      "Migration",
+      "A technical move to another trading system. In this series it follows the bonding-curve phase; the token stays on its existing network."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: the event when a project issues its tokens. Distribution and public trading may happen at different times, depending on the project."
+    ],
+    [
+      "Utility",
+      "What a token can actually be used for, such as paying for a service or accessing a feature. Announced uses still need to be implemented."
+    ],
+    [
+      "Burn",
+      "Making tokens permanently unusable, for example by sending them to an inaccessible address. A buyback alone does not burn tokens."
+    ],
+    [
+      "Token lock",
+      "A restriction on using a specific token amount under agreed rules. In an on-chain time lock, tokens are deposited into a program and held until a set time. Buying tokens does not automatically lock them."
+    ],
+    [
+      "Vesting",
+      "A schedule that makes an allocated token amount available over time. Tokens may first be deposited into a program that enforces it. This can reserve future payments; it does not guarantee their value."
+    ],
+    [
+      "Unlock",
+      "The point when previously restricted tokens become available under the applicable rules. An unlock does not mean the recipient sells them."
+    ],
+    [
+      "Staking",
+      "Depositing or committing tokens under a program’s rules, potentially for rewards. Network staking helps secure a blockchain; project reward programs can work differently. Withdrawal rules and rewards depend on the program."
+    ],
+    [
+      "APY",
+      "Annual Percentage Yield: an annualised rate including assumed compounding of rewards. It is not a guaranteed euro return; token prices and program conditions can change."
+    ],
+    [
+      "SOL",
+      "The native currency of the Solana network. It is used, among other things, to pay network transaction fees. SOL is different from project tokens issued on Solana."
+    ],
+    [
+      "USDC / stablecoin",
+      "USDC is a token issued by Circle and designed to track the US dollar. Such tokens are called stablecoins. Its value in euros can change with the exchange rate; the peg is not a blanket guarantee of safety."
+    ],
+    [
+      "Private key",
+      "A secret cryptographic key used to authorize transactions from a blockchain account. Anyone with it can control the associated assets. Never share it with support."
+    ],
+    [
+      "Recovery phrase",
+      "Secret recovery words, also called a seed phrase, that can restore access to a wallet and its keys. Keep them private: anyone with the words may gain control of the wallet."
+    ],
+    [
+      "Signless trading",
+      "In EscapeHub’s usage, trading without a separate wallet confirmation window each time. The trade still takes place on-chain; check token, amount and fees before submitting."
+    ],
+    [
+      "Cashback",
+      "A rebate paid back to a user. Here it means a creator’s fee share can be returned to traders under the platform’s rules; it is not a refund of the whole trade."
+    ],
+    [
+      "Market capitalisation",
+      "Token price multiplied by circulating token supply. Using the total supply gives a different measure. This calculated value is not the money actually invested or available to withdraw."
+    ],
+    [
+      "Mainnet",
+      "A blockchain’s live network, where transactions use real assets. A test network is used for trials. Being live on mainnet does not by itself prove a program is safe."
+    ],
+    [
+      "Telegram bot",
+      "A program that performs tasks in Telegram, such as greeting members or showing links. Its capabilities and permissions depend on how it is configured."
+    ],
+    [
+      "Ticker",
+      "A token’s short symbol, such as SOL or ZDX. Several tokens can share a symbol, so it does not uniquely identify a token."
+    ],
+    [
+      "Liquidity / liquidity pool",
+      "Liquidity describes how easily an asset can be traded without greatly moving its price. A liquidity pool holds assets used by a decentralized trading program to facilitate swaps."
+    ],
+    [
+      "Trading volume",
+      "The total value or amount traded over a stated period. It is different from the platform’s fee revenue or a creator’s income."
+    ]
+  ],
+  "de": [
+    [
+      "Token",
+      "Eine digitale Einheit auf einer Blockchain, die sich übertragen oder handeln lässt. Ihr Nutzen hängt vom Projekt ab; allein durch die Erstellung entstehen noch keine nützlichen Funktionen."
+    ],
+    [
+      "Blockchain",
+      "Ein gemeinsames digitales Register, das ein Netzwerk von Computern führt. Es erfasst Transaktionen nach den Regeln des jeweiligen Netzwerks."
+    ],
+    [
+      "Smart Contract",
+      "Ein Programm auf einer Blockchain, das festgelegte Regeln ausführt, etwa eine Kaufberechtigung prüft. Der Name bedeutet weder einen juristischen Vertrag noch Fehlerfreiheit."
+    ],
+    [
+      "Wallet-Adresse",
+      "Eine öffentliche Kennung, an die du Token im jeweiligen Netzwerk empfangen kannst. Sie ist nicht der geheime Schlüssel, der Übertragungen erlaubt."
+    ],
+    [
+      "Multichain",
+      "Die Nutzung mehrerer Blockchain-Netzwerke. Ein Token oder Guthaben auf einem Netzwerk ist dadurch nicht automatisch auch auf den anderen verfügbar."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: die Umgebung, die Ethereum-Smart-Contracts ausführt. EVM-kompatible Netzwerke können ähnliche Programme ausführen, bleiben aber eigene Netzwerke."
+    ],
+    [
+      "Launchpad",
+      "Eine Plattform, über die Projekte Token erstellen und für eine erste Handelsphase anbieten können."
+    ],
+    [
+      "Migration",
+      "Der technische Wechsel zu einem anderen Handelssystem. In dieser Reihe folgt er auf die Bonding-Curve-Phase; der Token bleibt auf seinem bisherigen Netzwerk."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: der Zeitpunkt, zu dem ein Projekt seine Token ausgibt. Verteilung und öffentlicher Handel können je nach Projekt zu anderen Zeitpunkten beginnen."
+    ],
+    [
+      "Utility",
+      "Der konkrete Nutzen eines Tokens, etwa eine Dienstleistung zu bezahlen oder eine Funktion zu verwenden. Angekündigte Anwendungen müssen erst umgesetzt werden."
+    ],
+    [
+      "Burn",
+      "Token dauerhaft unbrauchbar machen, etwa durch Senden an eine nicht zugängliche Adresse. Ein Rückkauf allein verbrennt keine Token."
+    ],
+    [
+      "Token-Lock",
+      "Eine Sperre für eine bestimmte Token-Menge nach festgelegten Regeln. Bei einer zeitlichen On-Chain-Sperre werden Token in ein Programm eingezahlt und bis zum Termin gehalten. Ein Kauf sperrt Token nicht automatisch."
+    ],
+    [
+      "Vesting",
+      "Ein Zeitplan, nach dem eine zugeteilte Token-Menge nach und nach verfügbar wird. Dafür können Token vorab in ein Programm eingezahlt werden, das den Plan durchsetzt. So lassen sich künftige Zahlungen reservieren; ihr Wert ist damit nicht garantiert."
+    ],
+    [
+      "Unlock",
+      "Die Freigabe zuvor gesperrter Token nach den geltenden Regeln. Die Freigabe bedeutet nicht, dass die empfangende Person ihre Token verkauft."
+    ],
+    [
+      "Staking",
+      "Token nach den Regeln eines Programms hinterlegen oder binden, gegebenenfalls gegen Belohnungen. Netzwerk-Staking hilft, eine Blockchain abzusichern; Belohnungsprogramme einzelner Projekte können anders funktionieren. Auszahlungen und Belohnungen hängen vom Programm ab."
+    ],
+    [
+      "APY",
+      "Annual Percentage Yield: eine auf ein Jahr hochgerechnete Ertragsrate mit angenommener Wiederanlage der Belohnungen. Sie garantiert keinen Ertrag in Euro; Tokenpreise und Programmbedingungen können sich ändern."
+    ],
+    [
+      "SOL",
+      "Die eigene Währung des Solana-Netzwerks. Damit werden unter anderem Netzwerkgebühren bezahlt. SOL ist von Projekt-Token zu unterscheiden, die auf Solana ausgegeben werden."
+    ],
+    [
+      "USDC / Stablecoin",
+      "USDC ist ein von Circle ausgegebener Token, der den US-Dollar abbilden soll. Solche Token heißen Stablecoins. Der Euro-Wert kann sich mit dem Wechselkurs ändern; die Bindung ist keine pauschale Sicherheitsgarantie."
+    ],
+    [
+      "Privater Schlüssel",
+      "Ein geheimer kryptografischer Schlüssel, der Transaktionen eines Blockchain-Kontos erlaubt. Wer ihn besitzt, kann über die zugehörigen Werte verfügen. Teile ihn niemals mit dem Support."
+    ],
+    [
+      "Wiederherstellungswörter",
+      "Geheime Wörter, auch Seed Phrase genannt, mit denen sich der Zugang zu einer Wallet und ihren Schlüsseln wiederherstellen lässt. Halte sie privat: Wer sie kennt, kann die Wallet übernehmen."
+    ],
+    [
+      "Signless Trading",
+      "Bei EscapeHub: Handel ohne ein zusätzliches Wallet-Bestätigungsfenster bei jedem Kauf oder Verkauf. Die Transaktion läuft weiterhin auf der Blockchain. Prüfe Token, Betrag und Gebühren vor dem Absenden."
+    ],
+    [
+      "Cashback",
+      "Eine Rückvergütung an Nutzer. Hier kann der Gebührenanteil des Erstellers nach den Plattformregeln an Händler zurückfließen; nicht der gesamte Handelsbetrag."
+    ],
+    [
+      "Marktkapitalisierung",
+      "Tokenpreis mal umlaufende Token-Menge. Mit der Gesamtmenge ergibt sich eine andere Kennzahl. Dieser Rechenwert ist weder das tatsächlich investierte Geld noch ein auszahlbares Guthaben."
+    ],
+    [
+      "Mainnet",
+      "Das aktive Blockchain-Netzwerk, in dem Transaktionen echte Werte verwenden. Ein Testnetz dient zum Ausprobieren. Ein Programm ist nicht allein deshalb sicher, weil es im Mainnet läuft."
+    ],
+    [
+      "Telegram-Bot",
+      "Ein Programm, das Aufgaben in Telegram übernimmt, etwa Mitglieder begrüßt oder Links anzeigt. Funktionen und Berechtigungen hängen von seiner Einrichtung ab."
+    ],
+    [
+      "Ticker",
+      "Das kurze Symbol eines Tokens, etwa SOL oder ZDX. Mehrere Token können dasselbe Symbol haben; es identifiziert einen Token daher nicht eindeutig."
+    ],
+    [
+      "Liquidität / Liquiditätspool",
+      "Liquidität beschreibt, wie leicht sich ein Wert ohne große Preisänderung handeln lässt. Ein Liquiditätspool hält Werte bereit, über die ein dezentrales Handelsprogramm Tauschgeschäfte abwickelt."
+    ],
+    [
+      "Handelsvolumen",
+      "Der gesamte Wert oder die Menge aller Geschäfte in einem angegebenen Zeitraum. Es ist von den Gebühreneinnahmen der Plattform und dem Einkommen der Ersteller zu unterscheiden."
+    ]
+  ],
+  "es": [
+    [
+      "Token",
+      "Unidad digital registrada en una cadena de bloques que se puede transferir o negociar. Su utilidad depende del proyecto y no aparece automáticamente al crearla."
+    ],
+    [
+      "Cadena de bloques",
+      "Registro digital compartido mantenido por una red de ordenadores. Registra transacciones según las reglas de la red."
+    ],
+    [
+      "Contrato inteligente",
+      "Programa en una cadena de bloques que ejecuta reglas definidas, como comprobar quién puede comprar. El nombre no implica un contrato jurídico ni ausencia de errores."
+    ],
+    [
+      "Dirección de billetera",
+      "Identificador público para recibir tokens en una red concreta. No es la clave secreta que autoriza transferencias."
+    ],
+    [
+      "Multicadena",
+      "Uso de varias redes de cadena de bloques. Un token o saldo en una red no está disponible automáticamente en las demás."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: entorno que ejecuta contratos inteligentes de Ethereum. Las redes compatibles pueden ejecutar programas similares, pero siguen siendo redes separadas."
+    ],
+    [
+      "Launchpad",
+      "Plataforma que permite crear tokens y ofrecerlos en su fase inicial de negociación."
+    ],
+    [
+      "Migración",
+      "Cambio técnico a otro sistema de negociación. En esta serie sigue a la curva de precios; el token permanece en su red."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: momento en que un proyecto emite sus tokens. La distribución y la negociación pública pueden comenzar en momentos diferentes."
+    ],
+    [
+      "Utilidad",
+      "Uso concreto de un token, como pagar un servicio o acceder a una función. Los usos anunciados aún deben implementarse."
+    ],
+    [
+      "Quema",
+      "Hacer que los tokens sean inutilizables de forma permanente, por ejemplo enviándolos a una dirección inaccesible. Una recompra por sí sola no los quema."
+    ],
+    [
+      "Bloqueo de tokens",
+      "Restricción sobre una cantidad concreta de tokens según ciertas reglas. En un bloqueo temporal en cadena se depositan en un programa hasta una fecha. Comprar no los bloquea automáticamente."
+    ],
+    [
+      "Vesting",
+      "Calendario que hace disponible una asignación de tokens gradualmente. Pueden depositarse antes en un programa que aplica el calendario. Reserva pagos futuros, sin garantizar su valor."
+    ],
+    [
+      "Desbloqueo",
+      "Momento en que tokens restringidos pasan a estar disponibles según las reglas. No significa que su destinatario los venda."
+    ],
+    [
+      "Staking",
+      "Depositar o comprometer tokens según las reglas de un programa, quizá a cambio de recompensas. El staking de red ayuda a asegurar una cadena; los programas de proyectos pueden funcionar de otra forma. Retiros y recompensas dependen del programa."
+    ],
+    [
+      "APY",
+      "Rendimiento porcentual anual que incluye una reinversión supuesta de las recompensas. No garantiza ganancias en euros: precios y condiciones pueden cambiar."
+    ],
+    [
+      "SOL",
+      "Moneda nativa de Solana, usada entre otras cosas para pagar comisiones de red. Es distinta de los tokens de proyectos emitidos en Solana."
+    ],
+    [
+      "USDC / stablecoin",
+      "Token emitido por Circle diseñado para seguir al dólar estadounidense. Estos tokens se llaman stablecoins. Su valor en euros puede cambiar y la vinculación no garantiza seguridad total."
+    ],
+    [
+      "Clave privada",
+      "Clave criptográfica secreta que autoriza transacciones de una cuenta. Quien la posee puede controlar sus activos. Nunca la compartas con soporte."
+    ],
+    [
+      "Frase de recuperación",
+      "Palabras secretas, también llamadas frase semilla, que permiten recuperar una billetera y sus claves. Quien las conozca puede tomar el control: mantenlas privadas."
+    ],
+    [
+      "Negociación sin ventanas de firma",
+      "En EscapeHub, negociar sin una confirmación de billetera adicional en cada operación. La transacción sigue en cadena; revisa token, importe y comisiones antes de enviarla."
+    ],
+    [
+      "Cashback",
+      "Devolución parcial al usuario. Aquí la parte del creador puede devolverse a los operadores según las reglas; no se devuelve toda la operación."
+    ],
+    [
+      "Capitalización de mercado",
+      "Precio del token multiplicado por su cantidad en circulación. Usar la cantidad total da otra medida. No es dinero realmente invertido ni un saldo retirable."
+    ],
+    [
+      "Mainnet",
+      "Red activa de una cadena de bloques donde se usan activos reales. Una red de pruebas sirve para experimentar. Funcionar en mainnet no demuestra por sí solo seguridad."
+    ],
+    [
+      "Bot de Telegram",
+      "Programa que realiza tareas en Telegram, como dar la bienvenida o mostrar enlaces. Sus funciones y permisos dependen de su configuración."
+    ],
+    [
+      "Símbolo del token",
+      "Abreviatura como SOL o ZDX. Varios tokens pueden compartirla, por lo que no identifica uno de forma única."
+    ],
+    [
+      "Liquidez / fondo de liquidez",
+      "La liquidez indica la facilidad de negociar un activo sin mover mucho su precio. Un fondo reúne activos para que un programa descentralizado facilite intercambios."
+    ],
+    [
+      "Volumen de negociación",
+      "Valor o cantidad total negociada durante un periodo indicado. Se distingue de las comisiones de la plataforma y de los ingresos del creador."
+    ]
+  ],
+  "fr": [
+    [
+      "Jeton",
+      "Unité numérique inscrite sur une blockchain, transférable ou échangeable. Son utilité dépend du projet et ne découle pas automatiquement de sa création."
+    ],
+    [
+      "Blockchain",
+      "Registre numérique partagé tenu par un réseau d’ordinateurs. Il enregistre les transactions selon les règles du réseau."
+    ],
+    [
+      "Contrat intelligent",
+      "Programme sur une blockchain qui applique des règles définies, par exemple vérifier qui peut acheter. Son nom ne garantit ni valeur juridique ni absence d’erreurs."
+    ],
+    [
+      "Adresse de portefeuille",
+      "Identifiant public permettant de recevoir des jetons sur un réseau donné. Ce n’est pas la clé secrète qui autorise les transferts."
+    ],
+    [
+      "Multichaîne",
+      "Utilisation de plusieurs réseaux blockchain. Un jeton ou un solde sur un réseau n’est pas automatiquement disponible sur les autres."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine : environnement qui exécute les contrats intelligents Ethereum. Les réseaux compatibles peuvent exécuter des programmes similaires tout en restant distincts."
+    ],
+    [
+      "Launchpad",
+      "Plateforme permettant de créer des jetons et de les proposer dans leur première phase d’échange."
+    ],
+    [
+      "Migration",
+      "Passage technique à un autre système d’échange. Dans cette série, il suit la courbe de prix ; le jeton reste sur son réseau."
+    ],
+    [
+      "TGE",
+      "Token Generation Event : événement où un projet émet ses jetons. La distribution et les échanges publics peuvent commencer à d’autres moments."
+    ],
+    [
+      "Utilité",
+      "Ce qu’un jeton permet concrètement de faire, comme payer un service ou accéder à une fonction. Les usages annoncés doivent encore être mis en œuvre."
+    ],
+    [
+      "Burn",
+      "Rendre des jetons définitivement inutilisables, par exemple en les envoyant à une adresse inaccessible. Un rachat seul ne les détruit pas."
+    ],
+    [
+      "Verrouillage de jetons",
+      "Restriction sur une quantité précise selon des règles définies. Un verrouillage temporel sur chaîne dépose les jetons dans un programme jusqu’à une date. Un achat ne les verrouille pas automatiquement."
+    ],
+    [
+      "Vesting",
+      "Calendrier rendant progressivement disponible une allocation de jetons. Ceux-ci peuvent être déposés dans un programme qui applique le calendrier. Cela réserve des paiements futurs sans garantir leur valeur."
+    ],
+    [
+      "Déverrouillage",
+      "Moment où des jetons jusque-là bloqués deviennent disponibles selon les règles. Cela ne signifie pas que leur destinataire les vend."
+    ],
+    [
+      "Staking",
+      "Dépôt ou engagement de jetons selon les règles d’un programme, avec d’éventuelles récompenses. Le staking réseau aide à sécuriser une blockchain ; les programmes de projets peuvent différer. Retraits et récompenses dépendent du programme."
+    ],
+    [
+      "APY",
+      "Taux de rendement annualisé incluant un réinvestissement supposé des récompenses. Aucun gain en euros n’est garanti : cours et conditions peuvent changer."
+    ],
+    [
+      "SOL",
+      "Monnaie native de Solana, utilisée notamment pour payer les frais du réseau. Elle est distincte des jetons de projets émis sur Solana."
+    ],
+    [
+      "USDC / stablecoin",
+      "Jeton émis par Circle conçu pour suivre le dollar américain. Ces jetons sont appelés stablecoins. La valeur en euros peut varier et cet ancrage ne garantit pas une sécurité totale."
+    ],
+    [
+      "Clé privée",
+      "Clé cryptographique secrète autorisant les transactions d’un compte. Quiconque la détient peut contrôler les actifs associés. Ne la communiquez jamais au support."
+    ],
+    [
+      "Phrase de récupération",
+      "Mots secrets, aussi appelés phrase de sauvegarde, permettant de restaurer un portefeuille et ses clés. Gardez-les privés : leur détenteur peut prendre le contrôle du portefeuille."
+    ],
+    [
+      "Échanges sans fenêtre de signature",
+      "Chez EscapeHub, échanges sans fenêtre de confirmation supplémentaire du portefeuille à chaque opération. La transaction reste sur chaîne ; vérifiez jeton, montant et frais avant l’envoi."
+    ],
+    [
+      "Cashback",
+      "Remboursement partiel à l’utilisateur. Ici, la part des frais du créateur peut être rendue aux traders selon les règles ; pas le montant total de l’opération."
+    ],
+    [
+      "Capitalisation boursière",
+      "Prix du jeton multiplié par la quantité en circulation. Employer la quantité totale donne un autre indicateur. Ce n’est ni l’argent réellement investi ni un solde retirable."
+    ],
+    [
+      "Mainnet",
+      "Réseau actif d’une blockchain utilisant de vrais actifs. Un réseau de test sert aux essais. Une présence sur mainnet ne prouve pas la sécurité d’un programme."
+    ],
+    [
+      "Bot Telegram",
+      "Programme exécutant des tâches dans Telegram, comme accueillir des membres ou afficher des liens. Fonctions et autorisations dépendent de sa configuration."
+    ],
+    [
+      "Symbole du jeton",
+      "Abréviation telle que SOL ou ZDX. Plusieurs jetons peuvent partager le même symbole ; il ne suffit pas à les identifier."
+    ],
+    [
+      "Liquidité / pool de liquidité",
+      "La liquidité indique la facilité d’échanger un actif sans modifier fortement son prix. Un pool détient les actifs utilisés par un programme décentralisé pour les échanges."
+    ],
+    [
+      "Volume d’échange",
+      "Valeur ou quantité totale échangée sur une période donnée. À distinguer des frais perçus par la plateforme et du revenu du créateur."
+    ]
+  ],
+  "pt": [
+    [
+      "Token",
+      "Unidade digital registrada numa blockchain que pode ser transferida ou negociada. Sua utilidade depende do projeto e não surge automaticamente com a criação."
+    ],
+    [
+      "Blockchain",
+      "Registro digital compartilhado mantido por uma rede de computadores. Registra transações conforme as regras da rede."
+    ],
+    [
+      "Contrato inteligente",
+      "Programa numa blockchain que executa regras definidas, como verificar quem pode comprar. O nome não implica contrato jurídico nem ausência de erros."
+    ],
+    [
+      "Endereço de carteira",
+      "Identificador público para receber tokens numa rede específica. Não é a chave secreta que autoriza transferências."
+    ],
+    [
+      "Multichain",
+      "Uso de várias redes blockchain. Um token ou saldo numa rede não fica automaticamente disponível nas outras."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: ambiente que executa contratos inteligentes Ethereum. Redes compatíveis podem executar programas semelhantes, mas continuam separadas."
+    ],
+    [
+      "Launchpad",
+      "Plataforma para criar tokens e disponibilizá-los na fase inicial de negociação."
+    ],
+    [
+      "Migração",
+      "Mudança técnica para outro sistema de negociação. Nesta série ocorre após a curva de preço; o token permanece na sua rede."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: evento em que um projeto emite seus tokens. Distribuição e negociação pública podem começar em outros momentos."
+    ],
+    [
+      "Utilidade",
+      "Uso concreto de um token, como pagar um serviço ou acessar uma função. Usos anunciados ainda precisam ser implementados."
+    ],
+    [
+      "Queima",
+      "Tornar tokens permanentemente inutilizáveis, por exemplo enviando-os a um endereço inacessível. Uma recompra sozinha não os queima."
+    ],
+    [
+      "Bloqueio de tokens",
+      "Restrição sobre uma quantidade específica conforme regras definidas. Num bloqueio temporal em blockchain, os tokens são depositados num programa até uma data. Comprar não os bloqueia automaticamente."
+    ],
+    [
+      "Vesting",
+      "Cronograma que disponibiliza gradualmente uma alocação de tokens. Eles podem ser depositados antes num programa que aplica o cronograma. Isso reserva pagamentos futuros sem garantir seu valor."
+    ],
+    [
+      "Desbloqueio",
+      "Momento em que tokens antes restritos ficam disponíveis conforme as regras. Não significa que o destinatário os vende."
+    ],
+    [
+      "Staking",
+      "Depositar ou comprometer tokens conforme as regras de um programa, possivelmente por recompensas. Staking de rede ajuda a proteger uma blockchain; programas de projetos podem funcionar de outra forma. Saques e recompensas dependem do programa."
+    ],
+    [
+      "APY",
+      "Rendimento percentual anual incluindo uma reinversão presumida das recompensas. Não garante ganhos em euros: preços e condições podem mudar."
+    ],
+    [
+      "SOL",
+      "Moeda nativa de Solana, usada entre outras coisas para pagar taxas da rede. É diferente dos tokens de projetos emitidos em Solana."
+    ],
+    [
+      "USDC / stablecoin",
+      "Token emitido pela Circle projetado para acompanhar o dólar americano. Esses tokens são stablecoins. Seu valor em euros pode variar e a vinculação não garante segurança total."
+    ],
+    [
+      "Chave privada",
+      "Chave criptográfica secreta que autoriza transações de uma conta. Quem a possui pode controlar os ativos associados. Nunca a compartilhe com suporte."
+    ],
+    [
+      "Frase de recuperação",
+      "Palavras secretas, também chamadas frase-semente, que restauram uma carteira e suas chaves. Mantenha-as privadas: quem as conhece pode controlar a carteira."
+    ],
+    [
+      "Negociação sem janela de assinatura",
+      "Na EscapeHub, negociar sem uma janela adicional de confirmação da carteira a cada operação. A transação continua na blockchain; confira token, valor e taxas antes de enviar."
+    ],
+    [
+      "Cashback",
+      "Devolução parcial ao usuário. Aqui, a parte das taxas do criador pode voltar aos traders conforme as regras; não é a devolução do valor total negociado."
+    ],
+    [
+      "Capitalização de mercado",
+      "Preço do token multiplicado pela quantidade em circulação. Usar a quantidade total dá outra medida. Não representa dinheiro realmente investido nem saldo disponível para saque."
+    ],
+    [
+      "Mainnet",
+      "Rede ativa de uma blockchain, com ativos reais. Uma rede de testes serve para experiências. Estar na mainnet não comprova por si só a segurança de um programa."
+    ],
+    [
+      "Bot do Telegram",
+      "Programa que realiza tarefas no Telegram, como receber membros ou mostrar links. Funções e permissões dependem da configuração."
+    ],
+    [
+      "Símbolo do token",
+      "Abreviação como SOL ou ZDX. Vários tokens podem compartilhar o símbolo; ele não identifica um token de forma única."
+    ],
+    [
+      "Liquidez / pool de liquidez",
+      "Liquidez descreve a facilidade de negociar um ativo sem alterar muito seu preço. Um pool reúne ativos usados por um programa descentralizado para facilitar trocas."
+    ],
+    [
+      "Volume de negociação",
+      "Valor ou quantidade total negociada num período indicado. É diferente das taxas recebidas pela plataforma e da renda do criador."
+    ]
+  ],
+  "tr": [
+    [
+      "Token",
+      "Blokzincirde kaydedilen, aktarılabilen veya alınıp satılabilen dijital birim. Kullanımı projeye bağlıdır; oluşturulması kendiliğinden yararlı özellikler sağlamaz."
+    ],
+    [
+      "Blokzincir",
+      "Bir bilgisayar ağının tuttuğu ortak dijital kayıt. İşlemleri ağın kurallarına göre kaydeder."
+    ],
+    [
+      "Akıllı sözleşme",
+      "Blokzincirde önceden belirlenmiş kuralları, örneğin satın alma iznini uygulayan program. Adı hukuki sözleşme veya hatasızlık anlamına gelmez."
+    ],
+    [
+      "Cüzdan adresi",
+      "Belirli bir ağda token almak için kullanılan herkese açık kimlik. Aktarımı onaylayan gizli anahtar değildir."
+    ],
+    [
+      "Çoklu zincir",
+      "Birden fazla blokzincir ağı kullanımı. Bir ağdaki token veya bakiye diğerlerinde otomatik olarak kullanılamaz."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: Ethereum akıllı sözleşmelerini çalıştıran ortam. Uyumlu ağlar benzer programları çalıştırabilir, ancak ayrı ağlar olarak kalır."
+    ],
+    [
+      "Launchpad",
+      "Token oluşturmak ve ilk alım satım aşamasında sunmak için platform."
+    ],
+    [
+      "Geçiş",
+      "Başka bir alım satım sistemine teknik geçiş. Bu seride fiyat eğrisi aşamasını izler; token aynı ağda kalır."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: projenin tokenlarını çıkardığı olay. Dağıtım ve halka açık işlemler farklı zamanlarda başlayabilir."
+    ],
+    [
+      "Kullanım alanı",
+      "Bir tokenın hizmet ödemesi veya bir özelliğe erişim gibi somut kullanımı. Duyurulan kullanımların ayrıca uygulanması gerekir."
+    ],
+    [
+      "Yakım",
+      "Tokenları örneğin erişilemez adrese göndererek kalıcı olarak kullanılamaz hale getirmek. Geri alım tek başına yakım değildir."
+    ],
+    [
+      "Token kilidi",
+      "Belirli miktarda tokenın kurallarla kısıtlanması. Zincir üstü zaman kilidinde tokenlar bir programa yatırılır ve tarihe kadar tutulur. Satın alma otomatik kilitlemez."
+    ],
+    [
+      "Vesting",
+      "Ayrılmış token miktarını zamanla kullanılabilir yapan takvim. Tokenlar bu takvimi uygulayan programa önceden yatırılabilir. Gelecek ödemeleri ayırır, değerlerini garanti etmez."
+    ],
+    [
+      "Kilit açılması",
+      "Kısıtlanmış tokenların kurallara göre kullanılabilir hale gelmesi. Alıcının tokenları sattığı anlamına gelmez."
+    ],
+    [
+      "Staking",
+      "Olası ödüller için bir programın kurallarına göre token yatırmak veya bağlamak. Ağ staking’i blokzinciri güvenceye almaya yardımcı olur; proje programları farklı olabilir. Çekim ve ödüller programa bağlıdır."
+    ],
+    [
+      "APY",
+      "Ödüllerin yeniden yatırıldığı varsayımıyla hesaplanan yıllık bileşik getiri oranı. Euro cinsinden kazanç garantisi değildir; fiyatlar ve koşullar değişebilir."
+    ],
+    [
+      "SOL",
+      "Solana ağının yerel para birimi; ağ işlem ücretlerinde de kullanılır. Solana üzerinde çıkarılan proje tokenlarından farklıdır."
+    ],
+    [
+      "USDC / sabit coin",
+      "Circle tarafından çıkarılan, ABD dolarını izlemeyi amaçlayan token. Bu tür tokenlara sabit coin denir. Euro değeri değişebilir; dolar bağlantısı genel güvenlik garantisi değildir."
+    ],
+    [
+      "Özel anahtar",
+      "Bir blokzincir hesabının işlemlerini onaylayan gizli kriptografik anahtar. Elinde tutan kişi varlıkları kontrol edebilir. Destekle asla paylaşmayın."
+    ],
+    [
+      "Kurtarma kelimeleri",
+      "Cüzdana ve anahtarlarına erişimi geri getiren gizli kelimeler, seed phrase olarak da bilinir. Bilen kişi cüzdanı kontrol edebilir; gizli tutun."
+    ],
+    [
+      "İmza penceresiz işlem",
+      "EscapeHub’da her işlem için ayrı cüzdan onay penceresi olmadan alım satım. İşlem yine zincir üstündedir; göndermeden tokenı, miktarı ve ücretleri kontrol edin."
+    ],
+    [
+      "Cashback",
+      "Kullanıcıya yapılan kısmi iade. Burada üreticinin ücret payı kurallara göre işlem yapanlara dönebilir; tüm işlem tutarı iade edilmez."
+    ],
+    [
+      "Piyasa değeri",
+      "Token fiyatının dolaşımdaki miktarla çarpımı. Toplam miktar kullanılırsa farklı ölçü elde edilir. Gerçekte yatırılmış para veya çekilebilir bakiye değildir."
+    ],
+    [
+      "Ana ağ",
+      "Gerçek varlıklarla işlem yapılan canlı blokzincir ağı. Test ağı denemeler içindir. Ana ağda olmak tek başına program güvenliğini kanıtlamaz."
+    ],
+    [
+      "Telegram botu",
+      "Telegram’da üye karşılama veya bağlantı gösterme gibi işleri yapan program. İşlev ve izinleri ayarlarına bağlıdır."
+    ],
+    [
+      "Token sembolü",
+      "SOL veya ZDX gibi kısa simge. Birden fazla token aynı sembolü kullanabilir; tek başına benzersiz kimlik değildir."
+    ],
+    [
+      "Likidite / likidite havuzu",
+      "Likidite, fiyatı fazla değiştirmeden işlem yapabilme kolaylığıdır. Havuz, merkeziyetsiz programın takas için kullandığı varlıkları tutar."
+    ],
+    [
+      "İşlem hacmi",
+      "Belirtilen dönemde alınıp satılan toplam değer veya miktar. Platformun ücret geliri ya da üreticinin kazancı değildir."
+    ]
+  ],
+  "ru": [
+    [
+      "Токен",
+      "Цифровая единица в блокчейне, которую можно передавать или продавать. Её применение зависит от проекта и не возникает автоматически при создании."
+    ],
+    [
+      "Блокчейн",
+      "Общий цифровой реестр, который ведёт сеть компьютеров. В нём записываются транзакции по правилам сети."
+    ],
+    [
+      "Смарт-контракт",
+      "Программа в блокчейне, выполняющая заданные правила, например проверку права покупки. Название не означает юридический договор или отсутствие ошибок."
+    ],
+    [
+      "Адрес кошелька",
+      "Публичный идентификатор для получения токенов в определённой сети. Это не секретный ключ, разрешающий переводы."
+    ],
+    [
+      "Мультичейн",
+      "Работа с несколькими блокчейнами. Токен или баланс одной сети не становится автоматически доступным в других."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine — среда выполнения смарт-контрактов Ethereum. Совместимые сети могут выполнять похожие программы, оставаясь отдельными сетями."
+    ],
+    [
+      "Лаунчпад",
+      "Платформа для создания токенов и их предложения на начальном этапе торгов."
+    ],
+    [
+      "Миграция",
+      "Технический переход в другую торговую систему. В этой серии он следует за кривой ценообразования; токен остаётся в своей сети."
+    ],
+    [
+      "TGE",
+      "Token Generation Event — событие выпуска токенов проектом. Распределение и открытые торги могут начинаться в другое время."
+    ],
+    [
+      "Применение токена",
+      "Конкретное использование токена, например оплата услуги или доступ к функции. Объявленные возможности ещё нужно реализовать."
+    ],
+    [
+      "Сжигание",
+      "Безвозвратное исключение токенов из использования, например отправкой на недоступный адрес. Обратный выкуп сам по себе не является сжиганием."
+    ],
+    [
+      "Блокировка токенов",
+      "Ограничение использования определённого количества по заданным правилам. При блокировке до даты токены вносят в программу. Покупка сама по себе их не блокирует."
+    ],
+    [
+      "Вестинг",
+      "График постепенного предоставления выделенных токенов. Их можно заранее внести в программу, исполняющую график. Так резервируют будущие выплаты, но не гарантируют их стоимость."
+    ],
+    [
+      "Разблокировка",
+      "Момент, когда ограниченные токены становятся доступны по правилам. Это не означает, что получатель их продаёт."
+    ],
+    [
+      "Стейкинг",
+      "Внесение или закрепление токенов по правилам программы, возможно за вознаграждение. Сетевой стейкинг помогает защищать блокчейн; программы проектов могут работать иначе. Вывод и награды зависят от программы."
+    ],
+    [
+      "APY",
+      "Годовая доходность с предполагаемым реинвестированием наград. Это не гарантия прибыли в евро: цены и условия могут измениться."
+    ],
+    [
+      "SOL",
+      "Собственная валюта сети Solana, используемая в том числе для сетевых комиссий. Отличается от токенов проектов, выпущенных в Solana."
+    ],
+    [
+      "USDC / стейблкоин",
+      "Токен компании Circle, предназначенный для отслеживания доллара США. Такие токены называют стейблкоинами. Стоимость в евро меняется с курсом; привязка не гарантирует полной безопасности."
+    ],
+    [
+      "Приватный ключ",
+      "Секретный криптографический ключ для подтверждения транзакций счёта. Его обладатель может распоряжаться активами. Никогда не передавайте его поддержке."
+    ],
+    [
+      "Фраза восстановления",
+      "Секретные слова, также seed-фраза, для восстановления кошелька и ключей. Тот, кто их знает, может получить контроль над кошельком. Храните их в тайне."
+    ],
+    [
+      "Торговля без окна подписи",
+      "В EscapeHub — торговля без отдельного подтверждения кошелька при каждой сделке. Транзакция всё равно проходит в блокчейне; проверьте токен, сумму и комиссии перед отправкой."
+    ],
+    [
+      "Кешбэк",
+      "Частичный возврат пользователю. Здесь доля комиссии создателя может возвращаться трейдерам по правилам платформы; не вся сумма сделки."
+    ],
+    [
+      "Рыночная капитализация",
+      "Цена токена, умноженная на количество в обращении. Общее количество даёт другой показатель. Это не реально вложенные деньги и не доступный для вывода баланс."
+    ],
+    [
+      "Основная сеть",
+      "Рабочая сеть блокчейна с реальными активами. Тестовая сеть служит для испытаний. Работа в основной сети сама по себе не доказывает безопасность программы."
+    ],
+    [
+      "Telegram-бот",
+      "Программа для задач в Telegram, например приветствия участников и показа ссылок. Функции и разрешения зависят от настройки."
+    ],
+    [
+      "Тикер",
+      "Краткий символ токена, например SOL или ZDX. Разные токены могут иметь одинаковый символ; он не уникален."
+    ],
+    [
+      "Ликвидность / пул ликвидности",
+      "Ликвидность показывает, насколько легко торговать активом без сильного изменения цены. Пул хранит активы для обменов через децентрализованную программу."
+    ],
+    [
+      "Объём торгов",
+      "Общая стоимость или количество сделок за указанный период. Отличается от комиссионной выручки платформы и дохода создателя."
+    ]
+  ],
+  "zh-CN": [
+    [
+      "代币",
+      "记录在区块链上、可转移或交易的数字单位。用途取决于项目；创建代币并不会自动赋予实用功能。"
+    ],
+    [
+      "区块链",
+      "由计算机网络共同维护的数字账本，按网络规则记录交易。"
+    ],
+    [
+      "智能合约",
+      "区块链上按预设规则运行的程序，例如检查购买权限。名称不代表法律合同，也不保证没有错误。"
+    ],
+    [
+      "钱包地址",
+      "用于在特定网络接收代币的公开标识，不是授权转账的秘密密钥。"
+    ],
+    [
+      "多链",
+      "使用多个区块链网络。一条链上的代币或余额不会自动在其他链上可用。"
+    ],
+    [
+      "EVM",
+      "以太坊虚拟机，即执行以太坊智能合约的环境。兼容网络可以运行类似程序，但仍是独立网络。"
+    ],
+    [
+      "代币发行平台",
+      "用于创建代币并提供初始交易阶段的平台。"
+    ],
+    [
+      "迁移",
+      "技术上切换到另一交易系统。本系列指联合曲线阶段之后的切换，代币仍留在原网络。"
+    ],
+    [
+      "TGE",
+      "Token Generation Event，即项目发行代币的事件。分发及公开交易可能在不同时间开始。"
+    ],
+    [
+      "实际用途",
+      "代币的具体用途，例如支付服务或使用功能。已宣布的用途仍需实际实现。"
+    ],
+    [
+      "销毁",
+      "使代币永久无法使用，例如发送到无法访问的地址。回购本身不会销毁代币。"
+    ],
+    [
+      "代币锁定",
+      "按规则限制特定数量代币的使用。链上定期锁定时，将代币存入程序并持有至指定日期。购买不会自动锁定代币。"
+    ],
+    [
+      "归属期 / Vesting",
+      "按时间逐步释放已分配代币的计划。可先将代币存入执行该计划的程序，以预留未来付款，但不保证其价值。"
+    ],
+    [
+      "解锁",
+      "受限代币按规则变得可用的时间点。解锁不代表接收者卖出了代币。"
+    ],
+    [
+      "质押",
+      "按程序规则存入或承诺代币，可能获得奖励。网络质押帮助保障区块链安全；项目奖励计划可能不同。提现和奖励取决于具体程序。"
+    ],
+    [
+      "APY",
+      "年化收益率，包含假设将奖励再投入所产生的复利。不保证欧元收益；代币价格和规则可能改变。"
+    ],
+    [
+      "SOL",
+      "Solana 网络的原生货币，也用于支付网络交易费用。它与在 Solana 上发行的项目代币不同。"
+    ],
+    [
+      "USDC / 稳定币",
+      "Circle 发行、旨在跟踪美元价值的代币。这类代币称为稳定币。其欧元价值可能随汇率改变，锚定不等于全面的安全保证。"
+    ],
+    [
+      "私钥",
+      "授权区块链账户交易的秘密加密密钥。持有者可控制关联资产，切勿向客服提供。"
+    ],
+    [
+      "恢复助记词",
+      "可恢复钱包及密钥的秘密词组，也称种子短语。知道这些词的人可能控制钱包，必须保密。"
+    ],
+    [
+      "免确认窗口交易",
+      "在 EscapeHub 中，指每次交易无需单独的钱包确认窗口。交易仍在链上执行；提交前检查代币、金额和费用。"
+    ],
+    [
+      "返现",
+      "向用户返还部分款项。在这里，创建者的手续费分成可按平台规则返还交易者，并非退还整笔交易金额。"
+    ],
+    [
+      "市值",
+      "代币价格乘以流通数量。使用总供应量会得到另一指标。该数值不是实际投入资金，也不是可提现余额。"
+    ],
+    [
+      "主网",
+      "使用真实资产进行交易的正式区块链网络。测试网用于试验。程序在主网上运行本身不能证明其安全。"
+    ],
+    [
+      "Telegram 机器人",
+      "在 Telegram 中执行欢迎成员、显示链接等任务的程序。功能和权限取决于配置。"
+    ],
+    [
+      "代币简称",
+      "如 SOL 或 ZDX 的简短符号。不同代币可能使用相同符号，因此不能唯一识别代币。"
+    ],
+    [
+      "流动性 / 流动性池",
+      "流动性指交易资产而不显著改变价格的难易程度。流动性池存放资产，供去中心化程序完成兑换。"
+    ],
+    [
+      "交易量",
+      "指定时期内交易的总价值或数量，与平台手续费收入和创建者收入不同。"
+    ]
+  ],
+  "ja": [
+    [
+      "トークン",
+      "ブロックチェーンに記録され、送付や取引ができるデジタル単位。用途はプロジェクト次第で、作成だけで便利な機能が生まれるわけではありません。"
+    ],
+    [
+      "ブロックチェーン",
+      "コンピューターのネットワークが共同で管理するデジタル台帳。ネットワークの規則に従って取引を記録します。"
+    ],
+    [
+      "スマートコントラクト",
+      "購入資格の確認など、決められた規則を実行するブロックチェーン上のプログラム。法律上の契約や無欠陥を意味する名前ではありません。"
+    ],
+    [
+      "ウォレットアドレス",
+      "特定のネットワークでトークンを受け取るための公開識別子。送付を承認する秘密鍵ではありません。"
+    ],
+    [
+      "マルチチェーン",
+      "複数のブロックチェーンを利用すること。あるネットワークのトークンや残高が他でも自動的に使えるわけではありません。"
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine。Ethereumのスマートコントラクトを実行する環境です。互換ネットワークも似たプログラムを実行できますが、それぞれ別のネットワークです。"
+    ],
+    [
+      "ローンチパッド",
+      "トークンを作成し、最初の取引段階で提供するためのプラットフォーム。"
+    ],
+    [
+      "移行",
+      "別の取引システムへの技術的な切り替え。このシリーズでは価格曲線の段階後を指し、トークンは元のネットワークに残ります。"
+    ],
+    [
+      "TGE",
+      "Token Generation Event。プロジェクトがトークンを発行するイベントです。配布や公開取引の開始時期は別の場合があります。"
+    ],
+    [
+      "実用性",
+      "サービスの支払いや機能へのアクセスなど、トークンの具体的な用途。発表された用途には実装が必要です。"
+    ],
+    [
+      "バーン",
+      "アクセス不能なアドレスへの送付などで、トークンを永久に使用不能にすること。買い戻しだけではバーンになりません。"
+    ],
+    [
+      "トークンロック",
+      "決められた規則による特定数量の使用制限。オンチェーンの期限付きロックでは、プログラムに預けて指定日まで保持します。購入だけで自動ロックされるわけではありません。"
+    ],
+    [
+      "ベスティング",
+      "割り当てられたトークンが時間とともに利用可能になる計画。実行プログラムに事前入金して将来の支払いを確保できますが、価値は保証されません。"
+    ],
+    [
+      "アンロック",
+      "制限されていたトークンが規則に従って利用可能になること。受取人が売却するという意味ではありません。"
+    ],
+    [
+      "ステーキング",
+      "プログラムの規則に従ってトークンを預けたり拘束したりし、報酬を得る場合がある仕組み。ネットワークの安全性を支えるものと、プロジェクトの報酬制度は異なる場合があります。引き出し条件と報酬は制度次第です。"
+    ],
+    [
+      "APY",
+      "報酬の再投資を仮定した複利を含む年換算利回り。ユーロでの利益を保証せず、価格や条件は変わり得ます。"
+    ],
+    [
+      "SOL",
+      "Solanaネットワーク固有の通貨で、ネットワーク手数料の支払いなどに使われます。Solana上のプロジェクトトークンとは別です。"
+    ],
+    [
+      "USDC / ステーブルコイン",
+      "Circleが発行し、米ドルの価値への連動を目指すトークン。この種をステーブルコインと呼びます。ユーロでの価値は為替で変わり、連動は全面的な安全保証ではありません。"
+    ],
+    [
+      "秘密鍵",
+      "ブロックチェーン口座の取引を承認する秘密の暗号鍵。所持者は関連資産を管理できます。サポートにも渡さないでください。"
+    ],
+    [
+      "リカバリーフレーズ",
+      "ウォレットと鍵を復元する秘密の単語列で、シードフレーズとも呼ばれます。知る人がウォレットを支配できるため、秘密にしてください。"
+    ],
+    [
+      "署名確認画面なしの取引",
+      "EscapeHubでは、取引ごとに別のウォレット確認画面を出さずに売買すること。取引はオンチェーンで行われます。送信前にトークン、金額、手数料を確認してください。"
+    ],
+    [
+      "キャッシュバック",
+      "利用者への一部払い戻し。ここでは作成者の手数料分を規則に従いトレーダーへ返す仕組みで、取引全額の返金ではありません。"
+    ],
+    [
+      "時価総額",
+      "トークン価格に流通量を掛けた値。総供給量を使うと別の指標になります。実際の投資額や引き出せる残高ではありません。"
+    ],
+    [
+      "メインネット",
+      "実際の資産で取引する正式なブロックチェーンネットワーク。テストネットは試験用です。稼働しているだけでプログラムの安全性は証明されません。"
+    ],
+    [
+      "Telegramボット",
+      "メンバーへの挨拶やリンク表示などを行うTelegramのプログラム。機能や権限は設定次第です。"
+    ],
+    [
+      "ティッカー",
+      "SOLやZDXのような短いシンボル。複数のトークンで同じものを使えるため、固有の識別子ではありません。"
+    ],
+    [
+      "流動性 / 流動性プール",
+      "流動性は価格を大きく動かさず売買できる度合い。プールは分散型プログラムが交換に使う資産を保有します。"
+    ],
+    [
+      "取引高",
+      "指定期間中に取引された合計金額または数量。プラットフォームの手数料収入や作成者の収入とは異なります。"
+    ]
+  ],
+  "ko": [
+    [
+      "토큰",
+      "블록체인에 기록되며 전송하거나 거래할 수 있는 디지털 단위. 용도는 프로젝트에 따라 다르며 생성만으로 유용한 기능이 생기지는 않습니다."
+    ],
+    [
+      "블록체인",
+      "컴퓨터 네트워크가 공동으로 유지하는 디지털 장부. 네트워크 규칙에 따라 거래를 기록합니다."
+    ],
+    [
+      "스마트 계약",
+      "구매 자격 확인 등 정해진 규칙을 실행하는 블록체인 프로그램. 이름이 법적 계약이나 오류 없음을 보장하지는 않습니다."
+    ],
+    [
+      "지갑 주소",
+      "특정 네트워크에서 토큰을 받는 공개 식별자. 전송을 승인하는 비밀 키가 아닙니다."
+    ],
+    [
+      "멀티체인",
+      "여러 블록체인 네트워크를 사용하는 것. 한 네트워크의 토큰이나 잔액이 다른 곳에서도 자동으로 사용되지는 않습니다."
+    ],
+    [
+      "EVM",
+      "Ethereum Virtual Machine: 이더리움 스마트 계약의 실행 환경. 호환 네트워크는 비슷한 프로그램을 실행하지만 서로 별개입니다."
+    ],
+    [
+      "런치패드",
+      "토큰을 만들고 초기 거래 단계에 제공하는 플랫폼."
+    ],
+    [
+      "마이그레이션",
+      "다른 거래 시스템으로 기술적으로 전환하는 것. 이 시리즈에서는 가격 곡선 단계 이후를 뜻하며 토큰은 원래 네트워크에 남습니다."
+    ],
+    [
+      "TGE",
+      "Token Generation Event: 프로젝트가 토큰을 발행하는 행사. 배분과 공개 거래는 다른 시점에 시작될 수 있습니다."
+    ],
+    [
+      "실용성",
+      "서비스 결제나 기능 이용 등 토큰의 실제 용도. 발표된 용도는 별도로 구현되어야 합니다."
+    ],
+    [
+      "소각",
+      "접근 불가능한 주소로 보내는 등 토큰을 영구적으로 사용할 수 없게 만드는 것. 바이백만으로 소각되지는 않습니다."
+    ],
+    [
+      "토큰 잠금",
+      "정해진 규칙으로 특정 수량의 사용을 제한하는 것. 온체인 기간 잠금에서는 프로그램에 입금해 지정일까지 보관합니다. 구매만으로 자동 잠금되지는 않습니다."
+    ],
+    [
+      "베스팅",
+      "배정된 토큰이 시간에 따라 사용 가능해지는 일정. 이를 실행하는 프로그램에 미리 입금하여 향후 지급분을 확보할 수 있지만 가치는 보장되지 않습니다."
+    ],
+    [
+      "잠금 해제",
+      "제한되었던 토큰이 규칙에 따라 사용 가능해지는 시점. 수령인이 토큰을 판다는 의미는 아닙니다."
+    ],
+    [
+      "스테이킹",
+      "프로그램 규칙에 따라 토큰을 예치하거나 묶고 보상을 받을 수 있는 방식. 네트워크 스테이킹은 블록체인 보안에 기여하며 프로젝트 보상 제도는 다를 수 있습니다. 출금과 보상은 프로그램에 따릅니다."
+    ],
+    [
+      "APY",
+      "보상 재투자를 가정한 복리를 포함하는 연환산 수익률. 유로 수익을 보장하지 않으며 가격과 조건은 변할 수 있습니다."
+    ],
+    [
+      "SOL",
+      "솔라나 네트워크의 자체 통화로, 네트워크 수수료 등에 쓰입니다. 솔라나에서 발행한 프로젝트 토큰과는 다릅니다."
+    ],
+    [
+      "USDC / 스테이블코인",
+      "Circle이 발행하며 미국 달러 가치를 따르도록 설계한 토큰. 이런 토큰을 스테이블코인이라 합니다. 유로 가치는 환율에 따라 바뀌며 연동이 전반적 안전을 보장하지 않습니다."
+    ],
+    [
+      "개인 키",
+      "블록체인 계정 거래를 승인하는 비밀 암호 키. 보유자는 관련 자산을 통제할 수 있습니다. 고객 지원에도 공유하지 마세요."
+    ],
+    [
+      "복구 구문",
+      "지갑과 키를 복구하는 비밀 단어로 시드 구문이라고도 합니다. 아는 사람이 지갑을 통제할 수 있으므로 비공개로 보관하세요."
+    ],
+    [
+      "추가 서명 창 없는 거래",
+      "EscapeHub에서 매번 별도 지갑 확인 창 없이 거래하는 방식. 거래는 여전히 온체인에서 이루어집니다. 전송 전에 토큰, 금액, 수수료를 확인하세요."
+    ],
+    [
+      "캐시백",
+      "사용자에게 일부를 돌려주는 것. 여기서는 생성자 수수료 몫을 규칙에 따라 거래자에게 반환할 수 있으며 거래 전액 환불은 아닙니다."
+    ],
+    [
+      "시가총액",
+      "토큰 가격에 유통량을 곱한 값. 총발행량을 쓰면 다른 지표가 됩니다. 실제 투자된 돈이나 출금 가능한 잔액이 아닙니다."
+    ],
+    [
+      "메인넷",
+      "실제 자산으로 거래하는 정식 블록체인 네트워크. 테스트넷은 시험용입니다. 메인넷 운영 자체가 프로그램 안전성을 증명하지는 않습니다."
+    ],
+    [
+      "텔레그램 봇",
+      "멤버 환영이나 링크 표시 등 텔레그램 작업을 수행하는 프로그램. 기능과 권한은 설정에 따릅니다."
+    ],
+    [
+      "티커",
+      "SOL이나 ZDX 같은 짧은 기호. 여러 토큰이 같은 기호를 쓸 수 있어 고유 식별자가 아닙니다."
+    ],
+    [
+      "유동성 / 유동성 풀",
+      "유동성은 가격을 크게 움직이지 않고 거래할 수 있는 정도. 풀은 탈중앙화 프로그램이 교환에 사용하는 자산을 보관합니다."
+    ],
+    [
+      "거래량",
+      "명시된 기간에 거래된 총가치 또는 수량. 플랫폼의 수수료 수입이나 생성자의 소득과는 다릅니다."
+    ]
+  ]
+};
+for (const term of archiveGlossaryTerms) glossaryTerms.push([term.english, term.id, term.file, term.week]);
+for (const [language, definitions] of Object.entries(archiveGlossaryTranslations)) {
+  glossaryTranslations[language].push(...definitions);
+}
