@@ -336,6 +336,12 @@ const archiveGlossaryTerms = [
     "id": "trading-volume",
     "file": "006",
     "week": 2
+  },
+  {
+    "english": "Crypto bridge",
+    "id": "crypto-bridge",
+    "file": "041",
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -451,6 +457,10 @@ const archiveGlossaryTranslations = {
     [
       "Trading volume",
       "The total value or amount traded over a stated period. It is different from the platform’s fee revenue or a creator’s income."
+    ],
+    [
+      "Crypto bridge",
+      "A tool for moving crypto assets from one supported blockchain network to another."
     ]
   ],
   "de": [
@@ -565,6 +575,10 @@ const archiveGlossaryTranslations = {
     [
       "Handelsvolumen",
       "Der gesamte Wert oder die Menge aller Geschäfte in einem angegebenen Zeitraum. Es ist von den Gebühreneinnahmen der Plattform und dem Einkommen der Ersteller zu unterscheiden."
+    ],
+    [
+      "Krypto-Bridge",
+      "Ein Werkzeug, mit dem sich Kryptoguthaben von einem unterstützten Blockchain-Netzwerk in ein anderes übertragen lässt."
     ]
   ],
   "es": [
@@ -679,6 +693,10 @@ const archiveGlossaryTranslations = {
     [
       "Volumen de negociación",
       "Valor o cantidad total negociada durante un periodo indicado. Se distingue de las comisiones de la plataforma y de los ingresos del creador."
+    ],
+    [
+      "Puente cripto",
+      "Herramienta para transferir criptoactivos entre redes blockchain compatibles."
     ]
   ],
   "fr": [
@@ -793,6 +811,10 @@ const archiveGlossaryTranslations = {
     [
       "Volume d’échange",
       "Valeur ou quantité totale échangée sur une période donnée. À distinguer des frais perçus par la plateforme et du revenu du créateur."
+    ],
+    [
+      "Pont crypto",
+      "Outil permettant de transférer des cryptoactifs entre deux réseaux blockchain compatibles."
     ]
   ],
   "pt": [
@@ -907,6 +929,10 @@ const archiveGlossaryTranslations = {
     [
       "Volume de negociação",
       "Valor ou quantidade total negociada num período indicado. É diferente das taxas recebidas pela plataforma e da renda do criador."
+    ],
+    [
+      "Ponte cripto",
+      "Ferramenta para transferir criptoativos entre redes blockchain compatíveis."
     ]
   ],
   "tr": [
@@ -1021,6 +1047,10 @@ const archiveGlossaryTranslations = {
     [
       "İşlem hacmi",
       "Belirtilen dönemde alınıp satılan toplam değer veya miktar. Platformun ücret geliri ya da üreticinin kazancı değildir."
+    ],
+    [
+      "Kripto köprüsü",
+      "Kripto varlıkları desteklenen blok zinciri ağları arasında aktaran bir araç."
     ]
   ],
   "ru": [
@@ -1135,6 +1165,10 @@ const archiveGlossaryTranslations = {
     [
       "Объём торгов",
       "Общая стоимость или количество сделок за указанный период. Отличается от комиссионной выручки платформы и дохода создателя."
+    ],
+    [
+      "Криптомост",
+      "Инструмент для перевода криптоактивов между поддерживаемыми блокчейн-сетями."
     ]
   ],
   "zh-CN": [
@@ -1249,6 +1283,10 @@ const archiveGlossaryTranslations = {
     [
       "交易量",
       "指定时期内交易的总价值或数量，与平台手续费收入和创建者收入不同。"
+    ],
+    [
+      "跨链桥",
+      "在受支持的区块链网络之间转移加密资产的工具。"
     ]
   ],
   "ja": [
@@ -1363,6 +1401,10 @@ const archiveGlossaryTranslations = {
     [
       "取引高",
       "指定期間中に取引された合計金額または数量。プラットフォームの手数料収入や作成者の収入とは異なります。"
+    ],
+    [
+      "暗号資産のブリッジ",
+      "対応するブロックチェーンネットワーク間で暗号資産を移すツールです。"
     ]
   ],
   "ko": [
@@ -1477,6 +1519,10 @@ const archiveGlossaryTranslations = {
     [
       "거래량",
       "명시된 기간에 거래된 총가치 또는 수량. 플랫폼의 수수료 수입이나 생성자의 소득과는 다릅니다."
+    ],
+    [
+      "암호화폐 브리지",
+      "지원되는 블록체인 네트워크 사이에서 암호화폐 자산을 옮기는 도구입니다."
     ]
   ]
 };

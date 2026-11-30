@@ -6,7 +6,8 @@ const WEEKS = {
   5:{title:'Platform Revenue, $ESC & Buybacks',article:'EscapeHub Launches First: How the Platform, Presale and $ESC Connect',articleUrl:null},
   6:{title:'Launch Week: First Steps',article:'Getting Started with EscapeHub: From Signing In to Your First Purchase',articleUrl:'https://paragraph.com/@tankothek-2c2d/getting-started-with-escapehub', articleCover:'article-cover-getting-started-with-escapehub.jpg'},
   7:{title:'Official Access',article:'How to Get Help with EscapeHub',articleUrl:'https://paragraph.com/@tankothek-2c2d/how-to-get-help-with-escapehub', articleCover:'article-cover-how-to-get-help-with-escapehub.jpg'},
-  8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'}
+  8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'},
+  9:{title:'Crypto Bridges',articleUrl:null}
 };
 
 const XIDS = [
@@ -65,7 +66,8 @@ const FILES = [
  {...e(37,8,'2026-11-24',"First phase over.","$ZDX appeared under “Graduated” on EscapeHub after its first trading phase ended. Trading moved to EscapeSwap on Solana.",['launchpad','graduation'],'published','firstGraduation'), x:'https://x.com/Tankothek/status/2125273243879890945', cover:'file-037.webp'},
  {...e(38,8,'2026-11-25',"Find crypto talent.","ZDX Services lists designers, developers and other providers for crypto projects. Payment options depend on the provider and may include $ZDX, SOL or USDC.",['utility','development'],'published','zdxServices'), x:'https://x.com/Tankothek/status/2125635632802189519', cover:'file-038.webp'},
  {...e(39,8,'2026-11-26',"Custom Telegram bots.","The ZDX team offers custom Telegram bots. A bot could welcome new members and guide them to a project’s official links.",['utility','development'],'published','zdxServices'), x:'https://x.com/Tankothek/status/2125998015832068299', cover:'file-039.webp'},
- {...e(40,8,'2026-11-27',"What is token vesting?","Vesting sets when some of a project’s tokens become available. The team behind $ZDX has outlined a tool for setting that schedule.",['utility','development'],'published','zdxVesting'), x:'https://x.com/Tankothek/status/2126360416393810365', cover:'file-040.webp'}
+ {...e(40,8,'2026-11-27',"What is token vesting?","Vesting sets when some of a project’s tokens become available. The team behind $ZDX has outlined a tool for setting that schedule.",['utility','development'],'published','zdxVesting'), x:'https://x.com/Tankothek/status/2126360416393810365', cover:'file-040.webp'},
+ {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp'}
 ];
 
 const SOURCES = {
@@ -156,7 +158,18 @@ Object.assign(files.find(file => file.id === '040'), {
   original: true
 });
 
+Object.assign(files.find(file => file.id === '041'), {
+  title: "What is a crypto bridge?",
+  body: "Your funds are on one crypto network, but the app you need is on another. What now?\n\nEscapeHub’s bridge moves funds between supported networks. It works in your browser or on Android.\n\nNext: choosing the right network.\n\n#TheEscapeFiles",
+  original: true
+});
+
 const germanFiles = {
+  "041": [
+    "Was ist eine Krypto-Bridge?",
+    "Eine Krypto-Bridge verschiebt Guthaben zwischen unterstützten Netzwerken. Die Bridge von EscapeHub funktioniert im Browser und auf Android.",
+    "Dein Guthaben liegt auf einem Krypto-Netzwerk, aber die App, die du nutzen willst, läuft auf einem anderen. Was jetzt?\n\nDie Bridge von EscapeHub verschiebt Guthaben zwischen unterstützten Netzwerken. Sie funktioniert im Browser und auf Android.\n\nAls Nächstes geht es um die Wahl des richtigen Netzwerks.\n\n#TheEscapeFiles"
+  ],
   "040": [
     "Was ist Token-Vesting?",
     "Ein Vesting-Zeitplan legt fest, wann ein Teil der Token eines Projekts verfügbar wird. Das Team hinter $ZDX hat ein Tool für solche Zeitpläne vorgestellt.",

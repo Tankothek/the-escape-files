@@ -164,6 +164,10 @@ const termExampleTranslations = {
       ["One €100 trade", "Another €50 trade"],
       ["Volume so far", "€100", "€150"],
       ["Total fees at an example rate of 1%", "€1", "€1.50"]
+    ],
+    'crypto-bridge': [
+      ["Keep funds on A","Bridge funds to B"],
+      ["Example: app on network B","The app cannot use funds on network A.","After confirmation, the funds are available to the app on B."]
     ]
   },
   de: {
@@ -331,6 +335,10 @@ const termExampleTranslations = {
       ["Ein Handel über 100 €", "Weiterer Handel über 50 €"],
       ["Volumen bisher", "100 €", "150 €"],
       ["Beispielgebühr von 1 % insgesamt", "1 €", "1,50 €"]
+    ],
+    'crypto-bridge': [
+      ["Guthaben auf A lassen","Guthaben per Bridge nach B übertragen"],
+      ["Beispiel: App auf Netzwerk B","Die App kann das Guthaben auf Netzwerk A nicht nutzen.","Nach der Bestätigung kann die App auf B das Guthaben nutzen."]
     ]
   },
   es: {
@@ -498,6 +506,10 @@ const termExampleTranslations = {
       ["Una operación de 100 €", "Otra operación de 50 €"],
       ["Volumen hasta ahora", "100 €", "150 €"],
       ["Comisión total de ejemplo del 1 %", "1 €", "1,50 €"]
+    ],
+    'crypto-bridge': [
+      ["Dejar los fondos en A","Transferir los fondos a B"],
+      ["Ejemplo: aplicación en la red B","La aplicación no puede utilizar los fondos de A.","Tras la confirmación, la aplicación puede utilizar los fondos en B."]
     ]
   },
   fr: {
@@ -665,6 +677,10 @@ const termExampleTranslations = {
       ["Un échange de 100 €", "Un autre échange de 50 €"],
       ["Volume cumulé", "100 €", "150 €"],
       ["Frais totaux à un taux fictif de 1 %", "1 €", "1,50 €"]
+    ],
+    'crypto-bridge': [
+      ["Laisser les fonds sur A","Transférer les fonds vers B"],
+      ["Exemple : application sur le réseau B","L’application ne peut pas utiliser les fonds sur A.","Après confirmation, l’application peut utiliser les fonds sur B."]
     ]
   },
   pt: {
@@ -832,6 +848,10 @@ const termExampleTranslations = {
       ["Uma operação de € 100", "Mais uma operação de € 50"],
       ["Volume até agora", "€ 100", "€ 150"],
       ["Taxas totais a uma taxa de exemplo de 1%", "€ 1", "€ 1,50"]
+    ],
+    'crypto-bridge': [
+      ["Deixar os fundos em A","Transferir os fundos para B"],
+      ["Exemplo: aplicação na rede B","A aplicação não pode usar os fundos em A.","Após a confirmação, a aplicação pode usar os fundos em B."]
     ]
   },
   tr: {
@@ -999,6 +1019,10 @@ const termExampleTranslations = {
       ["100 € tutarında işlem", "Bir 50 € işlemi daha"],
       ["Şimdiye kadarki hacim", "100 €", "150 €"],
       ["Örnek %1 oranında toplam ücret", "1 €", "1,50 €"]
+    ],
+    'crypto-bridge': [
+      ["Fonları A ağında bırak","Köprüyle B ağına aktar"],
+      ["Örnek: B ağındaki uygulama","Uygulama A ağındaki fonları kullanamaz.","Onaydan sonra uygulama B ağındaki fonları kullanabilir."]
     ]
   },
   ru: {
@@ -1166,6 +1190,10 @@ const termExampleTranslations = {
       ["Сделка на 100 €", "Ещё одна сделка на 50 €"],
       ["Объём к этому моменту", "100 €", "150 €"],
       ["Общая комиссия при условной ставке 1 %", "1 €", "1,50 €"]
+    ],
+    'crypto-bridge': [
+      ["Оставить средства в сети A","Перевести средства в сеть B"],
+      ["Пример: приложение в сети B","Приложение не может использовать средства в сети A.","После подтверждения приложение может использовать средства в сети B."]
     ]
   },
   'zh-CN': {
@@ -1333,6 +1361,10 @@ const termExampleTranslations = {
       ["一笔 100 欧元交易", "再交易 50 欧元"],
       ["目前交易额", "100 欧元", "150 欧元"],
       ["按示例费率 1% 计算的总费用", "1 欧元", "1.50 欧元"]
+    ],
+    'crypto-bridge': [
+      ["将资金留在网络 A","跨链转到网络 B"],
+      ["示例：网络 B 上的应用","应用无法使用网络 A 上的资金。","确认后，应用可以使用网络 B 上的资金。"]
     ]
   },
   ja: {
@@ -1500,6 +1532,10 @@ const termExampleTranslations = {
       ["100ユーロの取引", "さらに50ユーロの取引"],
       ["ここまでの取引高", "100ユーロ", "150ユーロ"],
       ["手数料が1%と仮定した場合の合計", "1ユーロ", "1.50ユーロ"]
+    ],
+    'crypto-bridge': [
+      ["資金をネットワークAに残す","ネットワークBへ移す"],
+      ["例：ネットワークBのアプリ","アプリはAの資金を使えません。","確認後、アプリはBの資金を使えます。"]
     ]
   },
   ko: {
@@ -1667,6 +1703,10 @@ const termExampleTranslations = {
       ["100유로 거래 한 건", "50유로 거래 추가"],
       ["현재까지 거래액", "100유로", "150유로"],
       ["예시 수수료율 1%의 총 수수료", "1유로", "1.50유로"]
+    ],
+    'crypto-bridge': [
+      ["자금을 A에 두기","브리지로 B에 옮기기"],
+      ["예시: 네트워크 B의 앱","앱은 A에 있는 자금을 사용할 수 없습니다.","확인 후 앱은 B에서 자금을 사용할 수 있습니다."]
     ]
   }
 };

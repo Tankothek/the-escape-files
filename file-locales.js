@@ -160,6 +160,10 @@ const fileLocales = {
       "040": [
         "¿Qué es el vesting de tokens?",
         "El vesting determina cuándo se libera una parte de los tokens de un proyecto. El equipo de $ZDX ha descrito una herramienta para definir ese calendario."
+      ],
+      "041": [
+        "¿Qué es un puente cripto?",
+        "Un puente cripto mueve fondos entre redes compatibles. El de EscapeHub funciona en el navegador y en Android."
       ]
     },
     "labels": {
@@ -208,7 +212,8 @@ const fileLocales = {
       "Ingresos, $ESC y recompras",
       "Semana de lanzamiento: primeros pasos",
       "Acceso oficial",
-      "Proyecto destacado: $ZDX"
+      "Proyecto destacado: $ZDX",
+      "Puentes cripto"
     ]
   },
   "fr": {
@@ -372,6 +377,10 @@ const fileLocales = {
       "040": [
         "Qu’est-ce que le vesting des jetons ?",
         "Le vesting fixe les dates de mise à disposition d’une partie des jetons d’un projet. L’équipe derrière $ZDX a décrit un outil permettant de définir ce calendrier."
+      ],
+      "041": [
+        "Qu’est-ce qu’un pont crypto ?",
+        "Un pont crypto déplace des fonds entre réseaux compatibles. Celui d’EscapeHub fonctionne dans le navigateur et sur Android."
       ]
     },
     "labels": {
@@ -420,7 +429,8 @@ const fileLocales = {
       "Revenus, $ESC et rachats",
       "Semaine de lancement : premiers pas",
       "Accès officiel",
-      "Zoom sur le projet $ZDX"
+      "Zoom sur le projet $ZDX",
+      "Ponts crypto"
     ]
   },
   "pt": {
@@ -584,6 +594,10 @@ const fileLocales = {
       "040": [
         "O que é o vesting de tokens?",
         "O vesting define quando é disponibilizada uma parte dos tokens de um projeto. A equipa de $ZDX descreveu uma ferramenta para definir esse calendário."
+      ],
+      "041": [
+        "O que é uma ponte cripto?",
+        "Uma ponte cripto transfere fundos entre redes compatíveis. A ponte da EscapeHub funciona no navegador e no Android."
       ]
     },
     "labels": {
@@ -632,7 +646,8 @@ const fileLocales = {
       "Receitas, $ESC e recompras",
       "Semana de lançamento: primeiros passos",
       "Acesso oficial",
-      "Projeto em destaque: $ZDX"
+      "Projeto em destaque: $ZDX",
+      "Pontes cripto"
     ]
   },
   "tr": {
@@ -796,6 +811,10 @@ const fileLocales = {
       "040": [
         "Token vesting nedir?",
         "Vesting, bir projenin tokenlarının bir bölümünün ne zaman kullanılabilir olacağını belirler. $ZDX ekibi bu takvimi belirlemek için bir araç taslağı açıkladı."
+      ],
+      "041": [
+        "Kripto köprüsü nedir?",
+        "Kripto köprüsü fonları desteklenen ağlar arasında taşır. EscapeHub köprüsü tarayıcıda ve Android’de çalışır."
       ]
     },
     "labels": {
@@ -844,7 +863,8 @@ const fileLocales = {
       "Gelir, $ESC ve geri alımlar",
       "Lansman haftası: ilk adımlar",
       "Resmî erişim",
-      "Proje incelemesi: $ZDX"
+      "Proje incelemesi: $ZDX",
+      "Kripto köprüleri"
     ]
   },
   "ru": {
@@ -1008,6 +1028,10 @@ const fileLocales = {
       "040": [
         "Что такое вестинг токенов?",
         "Вестинг определяет, когда часть токенов проекта станет доступной. Команда $ZDX описала инструмент для настройки такого графика."
+      ],
+      "041": [
+        "Что такое криптомост?",
+        "Криптомост переводит средства между поддерживаемыми сетями. Мост EscapeHub работает в браузере и на Android."
       ]
     },
     "labels": {
@@ -1056,7 +1080,8 @@ const fileLocales = {
       "Доходы, $ESC и выкупы",
       "Неделя запуска: первые шаги",
       "Официальный доступ",
-      "Обзор проекта $ZDX"
+      "Обзор проекта $ZDX",
+      "Криптомосты"
     ]
   },
   "zh-CN": {
@@ -1220,6 +1245,10 @@ const fileLocales = {
       "040": [
         "什么是代币归属（Vesting）？",
         "代币归属计划规定项目的部分代币何时可以释放。$ZDX 团队已介绍用于设置这一时间表的工具方案。"
+      ],
+      "041": [
+        "什么是跨链桥？",
+        "跨链桥可在受支持的网络之间转移资金。EscapeHub 的跨链桥可在浏览器和 Android 上使用。"
       ]
     },
     "labels": {
@@ -1268,7 +1297,8 @@ const fileLocales = {
       "收入、$ESC 与回购",
       "上线周：入门指南",
       "官方入口",
-      "项目聚焦：$ZDX"
+      "项目聚焦：$ZDX",
+      "跨链桥"
     ]
   },
   "ja": {
@@ -1432,6 +1462,10 @@ const fileLocales = {
       "040": [
         "トークンのベスティングとは？",
         "ベスティングは、プロジェクトの一部のトークンがいつ利用可能になるかを定める仕組みです。$ZDXのチームは、そのスケジュールを設定するツールの概要を発表しました。"
+      ],
+      "041": [
+        "暗号資産のブリッジとは？",
+        "ブリッジは対応ネットワーク間で資金を移す仕組みです。EscapeHubのブリッジはブラウザーとAndroidで使えます。"
       ]
     },
     "labels": {
@@ -1480,7 +1514,8 @@ const fileLocales = {
       "収益、$ESC、買い戻し",
       "ローンチ週：最初のステップ",
       "公式アクセス",
-      "プロジェクト特集：$ZDX"
+      "プロジェクト特集：$ZDX",
+      "暗号資産のブリッジ"
     ]
   },
   "ko": {
@@ -1644,6 +1679,10 @@ const fileLocales = {
       "040": [
         "토큰 베스팅이란?",
         "베스팅은 프로젝트 토큰의 일부를 언제 사용할 수 있게 할지 정하는 방식입니다. $ZDX 팀은 이 일정을 설정하는 도구의 개요를 공개했습니다."
+      ],
+      "041": [
+        "암호화폐 브리지란?",
+        "브리지는 지원되는 네트워크 사이에서 자금을 옮깁니다. EscapeHub 브리지는 브라우저와 Android에서 작동합니다."
       ]
     },
     "labels": {
@@ -1692,7 +1731,8 @@ const fileLocales = {
       "수익, $ESC와 재매입",
       "출시 주간: 첫걸음",
       "공식 접속 방법",
-      "프로젝트 집중 조명: $ZDX"
+      "프로젝트 집중 조명: $ZDX",
+      "암호화폐 브리지"
     ]
   }
 };
