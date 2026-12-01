@@ -164,6 +164,11 @@ const fileLocales = {
       "041": [
         "¿Qué es un puente cripto?",
         "Un puente cripto mueve fondos entre redes compatibles. El de EscapeHub funciona en el navegador y en Android."
+      ],
+      "042": [
+        "Elige la red correcta",
+        "En el puente de EscapeHub, revisa la red debajo de cada campo de ETH: Base para enviar y Ethereum para recibir.",
+        "En este ejemplo del puente de EscapeHub, en ambos campos pone ETH. Fíjate en el nombre de la red debajo: «Envías» muestra Base y «Recibes» muestra Ethereum. Revisa las dos redes antes de enviar.\n\nA continuación: cómo leer la estimación.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -381,6 +386,11 @@ const fileLocales = {
       "041": [
         "Qu’est-ce qu’un pont crypto ?",
         "Un pont crypto déplace des fonds entre réseaux compatibles. Celui d’EscapeHub fonctionne dans le navigateur et sur Android."
+      ],
+      "042": [
+        "Choisir le bon réseau",
+        "Dans le pont d’EscapeHub, vérifiez le réseau sous les deux champs ETH : Base pour l’envoi et Ethereum pour la réception.",
+        "Dans cet exemple du pont d’EscapeHub, les deux champs indiquent ETH. Regardez le nom du réseau en dessous : « Vous envoyez » affiche Base et « Vous recevez » affiche Ethereum. Vérifiez les deux avant l’envoi.\n\nEnsuite : lire l’estimation.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -598,6 +608,11 @@ const fileLocales = {
       "041": [
         "O que é uma ponte cripto?",
         "Uma ponte cripto transfere fundos entre redes compatíveis. A ponte da EscapeHub funciona no navegador e no Android."
+      ],
+      "042": [
+        "Escolha a rede certa",
+        "Na ponte da EscapeHub, confira a rede abaixo de cada campo de ETH: Base para enviar e Ethereum para receber.",
+        "Neste exemplo da ponte da EscapeHub, os dois campos mostram ETH. Veja o nome da rede abaixo: «Você envia» mostra Base e «Você recebe» mostra Ethereum. Confira ambas antes de enviar.\n\nA seguir: como ler a estimativa.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -815,6 +830,11 @@ const fileLocales = {
       "041": [
         "Kripto köprüsü nedir?",
         "Kripto köprüsü fonları desteklenen ağlar arasında taşır. EscapeHub köprüsü tarayıcıda ve Android’de çalışır."
+      ],
+      "042": [
+        "Doğru ağı seçin",
+        "EscapeHub köprüsünde iki ETH alanının altındaki ağı kontrol edin: göndermek için Base, almak için Ethereum.",
+        "Bu EscapeHub köprüsü örneğinde iki alanda da ETH yazıyor. Altındaki ağ adına bakın: “Gönderiyorsunuz” alanında Base, “Alıyorsunuz” alanında Ethereum görünüyor. Göndermeden önce iki ağı da kontrol edin.\n\nSırada tahmini tutarı okumak var.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1032,6 +1052,11 @@ const fileLocales = {
       "041": [
         "Что такое криптомост?",
         "Криптомост переводит средства между поддерживаемыми сетями. Мост EscapeHub работает в браузере и на Android."
+      ],
+      "042": [
+        "Выберите правильную сеть",
+        "В мосте EscapeHub проверьте сеть под каждым полем ETH: Base для отправки и Ethereum для получения.",
+        "В этом примере моста EscapeHub в обоих полях указано ETH. Посмотрите на название сети под каждым полем: в поле «Вы отправляете» указана Base, а в поле «Вы получаете» — Ethereum. Проверьте обе сети перед отправкой.\n\nДалее: как читать предварительный расчёт.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1249,6 +1274,11 @@ const fileLocales = {
       "041": [
         "什么是跨链桥？",
         "跨链桥可在受支持的网络之间转移资金。EscapeHub 的跨链桥可在浏览器和 Android 上使用。"
+      ],
+      "042": [
+        "选择正确的网络",
+        "在 EscapeHub 跨链桥中，查看两个 ETH 字段下方的网络：发送用 Base，接收用 Ethereum。",
+        "在这个 EscapeHub 跨链桥示例中，两个字段都写着 ETH。看一下下方的网络名称：“你发送”显示 Base，“你接收”显示 Ethereum。发送前请确认这两个网络。\n\n下期：如何看懂预估金额。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1466,6 +1496,11 @@ const fileLocales = {
       "041": [
         "暗号資産のブリッジとは？",
         "ブリッジは対応ネットワーク間で資金を移す仕組みです。EscapeHubのブリッジはブラウザーとAndroidで使えます。"
+      ],
+      "042": [
+        "正しいネットワークを選ぶ",
+        "EscapeHub のブリッジでは、2 つの ETH 欄の下にあるネットワークを確認します。送信元は Base、受取先は Ethereum です。",
+        "この EscapeHub ブリッジの例では、どちらの欄にも ETH と表示されています。その下のネットワーク名を見てください。「送信する」欄は Base、「受け取る」欄は Ethereum です。送信前に両方を確認しましょう。\n\n次回は見積もりの読み方です。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1683,6 +1718,11 @@ const fileLocales = {
       "041": [
         "암호화폐 브리지란?",
         "브리지는 지원되는 네트워크 사이에서 자금을 옮깁니다. EscapeHub 브리지는 브라우저와 Android에서 작동합니다."
+      ],
+      "042": [
+        "올바른 네트워크 선택하기",
+        "EscapeHub 브리지의 두 ETH 항목 아래에 표시된 네트워크를 확인하세요. 보내는 쪽은 Base, 받는 쪽은 Ethereum입니다.",
+        "이 EscapeHub 브리지 예시에서는 두 항목 모두 ETH로 표시됩니다. 아래의 네트워크 이름을 보세요. ‘보내는 자산’에는 Base, ‘받는 자산’에는 Ethereum이 표시됩니다. 보내기 전에 두 네트워크를 모두 확인하세요.\n\n다음은 예상 수령액을 읽는 방법입니다.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {

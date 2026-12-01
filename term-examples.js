@@ -168,6 +168,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Keep funds on A","Bridge funds to B"],
       ["Example: app on network B","The app cannot use funds on network A.","After confirmation, the funds are available to the app on B."]
+    ],
+    'eth': [
+      ["View Base balance","View Ethereum balance"],
+      ["Fictional ETH balances","0.02 ETH on Base","0.01 ETH on Ethereum"]
+    ],
+    'base-network': [
+      ["Send from Base","Send from Ethereum"],
+      ["Example: bridge between Base and Ethereum","The starting funds need to be on Base. Ethereum receives them.","The starting funds need to be on Ethereum. Base receives them."]
     ]
   },
   de: {
@@ -339,6 +347,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Guthaben auf A lassen","Guthaben per Bridge nach B übertragen"],
       ["Beispiel: App auf Netzwerk B","Die App kann das Guthaben auf Netzwerk A nicht nutzen.","Nach der Bestätigung kann die App auf B das Guthaben nutzen."]
+    ],
+    'eth': [
+      ["Base-Kontostand anzeigen","Ethereum-Kontostand anzeigen"],
+      ["Fiktive ETH-Kontostände","0,02 ETH auf Base","0,01 ETH auf Ethereum"]
+    ],
+    'base-network': [
+      ["Von Base senden","Von Ethereum senden"],
+      ["Beispiel: Bridge zwischen Base und Ethereum","Das Guthaben muss zu Beginn auf Base liegen. Es kommt auf Ethereum an.","Das Guthaben muss zu Beginn auf Ethereum liegen. Es kommt auf Base an."]
     ]
   },
   es: {
@@ -510,6 +526,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Dejar los fondos en A","Transferir los fondos a B"],
       ["Ejemplo: aplicación en la red B","La aplicación no puede utilizar los fondos de A.","Tras la confirmación, la aplicación puede utilizar los fondos en B."]
+    ],
+    'eth': [
+      ["Ver saldo de Base","Ver saldo de Ethereum"],
+      ["Saldos ficticios de ETH","0,02 ETH en Base","0,01 ETH en Ethereum"]
+    ],
+    'base-network': [
+      ["Enviar desde Base","Enviar desde Ethereum"],
+      ["Ejemplo: puente entre Base y Ethereum","Los fondos deben estar en Base al inicio. Llegan a Ethereum.","Los fondos deben estar en Ethereum al inicio. Llegan a Base."]
     ]
   },
   fr: {
@@ -681,6 +705,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Laisser les fonds sur A","Transférer les fonds vers B"],
       ["Exemple : application sur le réseau B","L’application ne peut pas utiliser les fonds sur A.","Après confirmation, l’application peut utiliser les fonds sur B."]
+    ],
+    'eth': [
+      ["Voir le solde sur Base","Voir le solde sur Ethereum"],
+      ["Soldes fictifs en ETH","0,02 ETH sur Base","0,01 ETH sur Ethereum"]
+    ],
+    'base-network': [
+      ["Envoyer depuis Base","Envoyer depuis Ethereum"],
+      ["Exemple : pont entre Base et Ethereum","Les fonds doivent être sur Base au départ. Ils arrivent sur Ethereum.","Les fonds doivent être sur Ethereum au départ. Ils arrivent sur Base."]
     ]
   },
   pt: {
@@ -852,6 +884,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Deixar os fundos em A","Transferir os fundos para B"],
       ["Exemplo: aplicação na rede B","A aplicação não pode usar os fundos em A.","Após a confirmação, a aplicação pode usar os fundos em B."]
+    ],
+    'eth': [
+      ["Ver saldo na Base","Ver saldo no Ethereum"],
+      ["Saldos fictícios de ETH","0,02 ETH na Base","0,01 ETH no Ethereum"]
+    ],
+    'base-network': [
+      ["Enviar da Base","Enviar do Ethereum"],
+      ["Exemplo: ponte entre Base e Ethereum","Os fundos precisam estar na Base no início. Eles chegam ao Ethereum.","Os fundos precisam estar no Ethereum no início. Eles chegam à Base."]
     ]
   },
   tr: {
@@ -1023,6 +1063,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Fonları A ağında bırak","Köprüyle B ağına aktar"],
       ["Örnek: B ağındaki uygulama","Uygulama A ağındaki fonları kullanamaz.","Onaydan sonra uygulama B ağındaki fonları kullanabilir."]
+    ],
+    'eth': [
+      ["Base bakiyesini göster","Ethereum bakiyesini göster"],
+      ["Hayalî ETH bakiyeleri","Base ağında 0,02 ETH","Ethereum ağında 0,01 ETH"]
+    ],
+    'base-network': [
+      ["Base ağından gönder","Ethereum ağından gönder"],
+      ["Örnek: Base ile Ethereum arasında köprü","Para başlangıçta Base ağında olmalı. Ethereum ağına ulaşır.","Para başlangıçta Ethereum ağında olmalı. Base ağına ulaşır."]
     ]
   },
   ru: {
@@ -1194,6 +1242,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["Оставить средства в сети A","Перевести средства в сеть B"],
       ["Пример: приложение в сети B","Приложение не может использовать средства в сети A.","После подтверждения приложение может использовать средства в сети B."]
+    ],
+    'eth': [
+      ["Показать баланс в Base","Показать баланс в Ethereum"],
+      ["Условные балансы в ETH","0,02 ETH в Base","0,01 ETH в Ethereum"]
+    ],
+    'base-network': [
+      ["Отправить из Base","Отправить из Ethereum"],
+      ["Пример: мост между Base и Ethereum","В начале средства должны быть в Base. Они поступят в Ethereum.","В начале средства должны быть в Ethereum. Они поступят в Base."]
     ]
   },
   'zh-CN': {
@@ -1365,6 +1421,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["将资金留在网络 A","跨链转到网络 B"],
       ["示例：网络 B 上的应用","应用无法使用网络 A 上的资金。","确认后，应用可以使用网络 B 上的资金。"]
+    ],
+    'eth': [
+      ["查看 Base 余额","查看 Ethereum 余额"],
+      ["虚构的 ETH 余额","Base 上有 0.02 ETH","Ethereum 上有 0.01 ETH"]
+    ],
+    'base-network': [
+      ["从 Base 发送","从 Ethereum 发送"],
+      ["示例：在 Base 和 Ethereum 之间跨链","资金起初需要在 Base 上，接收网络是 Ethereum。","资金起初需要在 Ethereum 上，接收网络是 Base。"]
     ]
   },
   ja: {
@@ -1536,6 +1600,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["資金をネットワークAに残す","ネットワークBへ移す"],
       ["例：ネットワークBのアプリ","アプリはAの資金を使えません。","確認後、アプリはBの資金を使えます。"]
+    ],
+    'eth': [
+      ["Base の残高を見る","Ethereum の残高を見る"],
+      ["架空の ETH 残高","Base に 0.02 ETH","Ethereum に 0.01 ETH"]
+    ],
+    'base-network': [
+      ["Base から送る","Ethereum から送る"],
+      ["例：Base と Ethereum の間をつなぐブリッジ","元の資金は Base に必要です。Ethereum で受け取ります。","元の資金は Ethereum に必要です。Base で受け取ります。"]
     ]
   },
   ko: {
@@ -1707,6 +1779,14 @@ const termExampleTranslations = {
     'crypto-bridge': [
       ["자금을 A에 두기","브리지로 B에 옮기기"],
       ["예시: 네트워크 B의 앱","앱은 A에 있는 자금을 사용할 수 없습니다.","확인 후 앱은 B에서 자금을 사용할 수 있습니다."]
+    ],
+    'eth': [
+      ["Base 잔액 보기","Ethereum 잔액 보기"],
+      ["가상의 ETH 잔액","Base에 0.02 ETH","Ethereum에 0.01 ETH"]
+    ],
+    'base-network': [
+      ["Base에서 보내기","Ethereum에서 보내기"],
+      ["예시: Base와 Ethereum 사이의 브리지","보낼 자금이 처음에 Base에 있어야 합니다. Ethereum에서 받습니다.","보낼 자금이 처음에 Ethereum에 있어야 합니다. Base에서 받습니다."]
     ]
   }
 };

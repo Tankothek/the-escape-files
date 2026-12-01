@@ -342,6 +342,18 @@ const archiveGlossaryTerms = [
     "id": "crypto-bridge",
     "file": "041",
     "week": 9
+  },
+  {
+    "english": "ETH",
+    "id": "eth",
+    "file": "042",
+    "week": 9
+  },
+  {
+    "english": "Base",
+    "id": "base-network",
+    "file": "042",
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -461,6 +473,14 @@ const archiveGlossaryTranslations = {
     [
       "Crypto bridge",
       "A tool for moving crypto assets from one supported blockchain network to another."
+    ],
+    [
+      "ETH",
+      "ETH stands for Ether, the native currency of Ethereum. You can also hold ETH and pay network fees with it on Base. Each network has its own balance."
+    ],
+    [
+      "Base",
+      "Base is a blockchain network built on Ethereum. It uses ETH for its fees. When a bridge lists Base as the sending network, the funds start on Base."
     ]
   ],
   "de": [
@@ -579,6 +599,14 @@ const archiveGlossaryTranslations = {
     [
       "Krypto-Bridge",
       "Ein Werkzeug, mit dem sich Kryptoguthaben von einem unterstützten Blockchain-Netzwerk in ein anderes übertragen lässt."
+    ],
+    [
+      "ETH",
+      "ETH steht für Ether, die Währung des Ethereum-Netzwerks. Auch auf Base kannst du ETH halten und damit Netzwerkgebühren bezahlen. Jedes Netzwerk hat einen eigenen Kontostand."
+    ],
+    [
+      "Base",
+      "Base ist ein Blockchain-Netzwerk, das auf Ethereum aufbaut. Die Gebühren zahlst du in ETH. Steht Base in der Bridge als Sendenetzwerk, kommt das Guthaben von Base."
     ]
   ],
   "es": [
@@ -697,6 +725,14 @@ const archiveGlossaryTranslations = {
     [
       "Puente cripto",
       "Herramienta para transferir criptoactivos entre redes blockchain compatibles."
+    ],
+    [
+      "ETH",
+      "ETH significa Ether, la moneda de Ethereum. También puedes guardar ETH y pagar comisiones de red con él en Base. Cada red tiene su propio saldo."
+    ],
+    [
+      "Base",
+      "Base es una red de cadena de bloques construida sobre Ethereum. Sus comisiones se pagan en ETH. Si Base aparece como red de envío en un puente, los fondos salen de Base."
     ]
   ],
   "fr": [
@@ -815,6 +851,14 @@ const archiveGlossaryTranslations = {
     [
       "Pont crypto",
       "Outil permettant de transférer des cryptoactifs entre deux réseaux blockchain compatibles."
+    ],
+    [
+      "ETH",
+      "ETH désigne l’ether, la monnaie d’Ethereum. Sur Base aussi, vous pouvez détenir de l’ETH et l’utiliser pour payer les frais de réseau. Chaque réseau a son propre solde."
+    ],
+    [
+      "Base",
+      "Base est un réseau de blockchain construit sur Ethereum. Les frais s’y paient en ETH. Si Base est indiqué comme réseau d’envoi dans un pont, les fonds partent de Base."
     ]
   ],
   "pt": [
@@ -933,6 +977,14 @@ const archiveGlossaryTranslations = {
     [
       "Ponte cripto",
       "Ferramenta para transferir criptoativos entre redes blockchain compatíveis."
+    ],
+    [
+      "ETH",
+      "ETH significa Ether, a moeda do Ethereum. Na Base também é possível guardar ETH e usá-lo para pagar taxas de rede. Cada rede tem seu próprio saldo."
+    ],
+    [
+      "Base",
+      "Base é uma rede blockchain construída sobre o Ethereum. Suas taxas são pagas em ETH. Se a ponte indicar Base como a rede de envio, os fundos saem da Base."
     ]
   ],
   "tr": [
@@ -1051,6 +1103,14 @@ const archiveGlossaryTranslations = {
     [
       "Kripto köprüsü",
       "Kripto varlıkları desteklenen blok zinciri ağları arasında aktaran bir araç."
+    ],
+    [
+      "ETH",
+      "ETH, Ethereum’un kendi para birimi olan Ether’i ifade eder. Base ağında da ETH tutabilir ve ağ ücretlerini onunla ödeyebilirsiniz. Her ağın bakiyesi ayrıdır."
+    ],
+    [
+      "Base",
+      "Base, Ethereum üzerine kurulu bir blokzincir ağıdır. Ağ ücretleri ETH ile ödenir. Köprüde gönderim ağı Base ise para Base ağından çıkar."
     ]
   ],
   "ru": [
@@ -1169,6 +1229,14 @@ const archiveGlossaryTranslations = {
     [
       "Криптомост",
       "Инструмент для перевода криптоактивов между поддерживаемыми блокчейн-сетями."
+    ],
+    [
+      "ETH",
+      "ETH — это эфир, собственная валюта сети Ethereum. В сети Base тоже можно хранить ETH и оплачивать им комиссии. У каждой сети свой баланс."
+    ],
+    [
+      "Base",
+      "Base — это блокчейн-сеть, построенная на Ethereum. Комиссии в ней оплачиваются в ETH. Если в мосте сетью отправления указана Base, средства поступают из Base."
     ]
   ],
   "zh-CN": [
@@ -1287,6 +1355,14 @@ const archiveGlossaryTranslations = {
     [
       "跨链桥",
       "在受支持的区块链网络之间转移加密资产的工具。"
+    ],
+    [
+      "ETH",
+      "ETH 指以太币，是 Ethereum 网络的原生货币。在 Base 上也可以持有 ETH 并用它支付网络费用。各网络的余额单独计算。"
+    ],
+    [
+      "Base",
+      "Base 是一个构建在 Ethereum 之上的区块链网络，使用 ETH 支付网络费用。如果跨链桥显示发送网络为 Base，资金就从 Base 转出。"
     ]
   ],
   "ja": [
@@ -1405,6 +1481,14 @@ const archiveGlossaryTranslations = {
     [
       "暗号資産のブリッジ",
       "対応するブロックチェーンネットワーク間で暗号資産を移すツールです。"
+    ],
+    [
+      "ETH",
+      "ETH は Ethereum の通貨であるイーサを指します。Base でも ETH を保有し、ネットワーク手数料を支払えます。残高はネットワークごとに管理されます。"
+    ],
+    [
+      "Base",
+      "Base は Ethereum 上に構築されたブロックチェーンネットワークです。手数料は ETH で支払います。ブリッジの送信元が Base の場合、資金は Base から送られます。"
     ]
   ],
   "ko": [
@@ -1523,6 +1607,14 @@ const archiveGlossaryTranslations = {
     [
       "암호화폐 브리지",
       "지원되는 블록체인 네트워크 사이에서 암호화폐 자산을 옮기는 도구입니다."
+    ],
+    [
+      "ETH",
+      "ETH는 Ethereum 네트워크의 기본 통화인 이더(Ether)를 뜻합니다. Base에서도 ETH를 보유하고 네트워크 수수료를 낼 수 있습니다. 잔액은 네트워크마다 따로 관리됩니다."
+    ],
+    [
+      "Base",
+      "Base는 Ethereum을 기반으로 구축된 블록체인 네트워크입니다. 수수료는 ETH로 냅니다. 브리지에서 보내는 네트워크가 Base라면 자금은 Base에서 출발합니다."
     ]
   ]
 };

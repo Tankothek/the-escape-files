@@ -67,7 +67,8 @@ const FILES = [
  {...e(38,8,'2026-11-25',"Find crypto talent.","ZDX Services lists designers, developers and other providers for crypto projects. Payment options depend on the provider and may include $ZDX, SOL or USDC.",['utility','development'],'published','zdxServices'), x:'https://x.com/Tankothek/status/2125635632802189519', cover:'file-038.webp'},
  {...e(39,8,'2026-11-26',"Custom Telegram bots.","The ZDX team offers custom Telegram bots. A bot could welcome new members and guide them to a project’s official links.",['utility','development'],'published','zdxServices'), x:'https://x.com/Tankothek/status/2125998015832068299', cover:'file-039.webp'},
  {...e(40,8,'2026-11-27',"What is token vesting?","Vesting sets when some of a project’s tokens become available. The team behind $ZDX has outlined a tool for setting that schedule.",['utility','development'],'published','zdxVesting'), x:'https://x.com/Tankothek/status/2126360416393810365', cover:'file-040.webp'},
- {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp'}
+ {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp'},
+ {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp'}
 ];
 
 const SOURCES = {
@@ -164,7 +165,18 @@ Object.assign(files.find(file => file.id === '041'), {
   original: true
 });
 
+Object.assign(files.find(file => file.id === '042'), {
+  title: "Choose the right network.",
+  body: "In this EscapeHub bridge example, both fields say ETH. Look at the network name below: “You send” shows Base, and “You receive” shows Ethereum. Check both before sending.\n\nNext: reading the estimate.\n\n#TheEscapeFiles",
+  original: true
+});
+
 const germanFiles = {
+  "042": [
+    "Das richtige Netzwerk wählen",
+    "Prüfe in der EscapeHub-Bridge das Netzwerk unter beiden ETH-Feldern: Base beim Senden, Ethereum beim Empfangen.",
+    "In diesem Beispiel aus der EscapeHub-Bridge steht in beiden Feldern ETH. Schau auf den Netzwerknamen darunter: Bei „Du sendest“ steht Base, bei „Du erhältst“ Ethereum. Prüfe beides vor dem Senden.\n\nAls Nächstes geht es darum, den geschätzten Empfangsbetrag zu lesen.\n\n#TheEscapeFiles"
+  ],
   "041": [
     "Was ist eine Krypto-Bridge?",
     "Eine Krypto-Bridge verschiebt Guthaben zwischen unterstützten Netzwerken. Die Bridge von EscapeHub funktioniert im Browser und auf Android.",
