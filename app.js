@@ -381,7 +381,7 @@ function renderReader(file) {
   const copy = strings();
   const {title,body} = fileText(file);
   const readerBody = body.split(/\n\s*\n/)
-    .filter(paragraph => !/^(?:this week|tomorrow(?: on Paragraph)?|diese Woche|morgen(?: auf Paragraph)?):/i.test(paragraph.trim()))
+    .filter(paragraph => !/^(?:(?:this week|tomorrow(?: on Paragraph)?|next|diese Woche|morgen(?: auf Paragraph)?|als nächstes):|als nächstes geht es\b)/i.test(paragraph.trim()))
     .join('\n\n');
   const source = SOURCES[file.source];
   const article = weeklyArticle(WEEKS[file.week]);
