@@ -354,6 +354,24 @@ const archiveGlossaryTerms = [
     "id": "base-network",
     "file": "042",
     "week": 9
+  },
+  {
+    "english": "Receive estimate",
+    "id": "receive-estimate",
+    "file": "043",
+    "week": 9
+  },
+  {
+    "english": "Minimum received",
+    "id": "minimum-received",
+    "file": "043",
+    "week": 9
+  },
+  {
+    "english": "Estimated fees",
+    "id": "estimated-fees",
+    "file": "043",
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -481,6 +499,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base is a blockchain network built on Ethereum. It uses ETH for its fees. When a bridge lists Base as the sending network, the funds start on Base."
+    ],
+    [
+      "Receive estimate",
+      "The amount the bridge currently expects to deliver on the destination network. The number can change when the preview updates."
+    ],
+    [
+      "Minimum received",
+      "The lowest amount the bridge preview shows for a transfer to go through on the quoted terms. A separate estimate shows what you are expected to receive."
+    ],
+    [
+      "Estimated fees",
+      "The preview of what the bridge transfer is expected to cost. That figure can change when the preview updates."
     ]
   ],
   "de": [
@@ -607,6 +637,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base ist ein Blockchain-Netzwerk, das auf Ethereum aufbaut. Die Gebühren zahlst du in ETH. Steht Base in der Bridge als Sendenetzwerk, kommt das Guthaben von Base."
+    ],
+    [
+      "Geschätzter Empfangsbetrag",
+      "Der Betrag, der laut aktueller Vorschau im Zielnetzwerk ankommen soll. Bei einer neuen Vorschau kann sich der Wert ändern."
+    ],
+    [
+      "Mindestempfangsbetrag",
+      "Der kleinste Betrag in der Bridge-Vorschau, zu dem die Übertragung nach den angezeigten Bedingungen ausgeführt werden kann. Die Schätzung zeigt separat den erwarteten Betrag."
+    ],
+    [
+      "Geschätzte Gebühren",
+      "Die voraussichtlichen Kosten der Übertragung über die Bridge. Bei einer neuen Vorschau kann sich der Wert ändern."
     ]
   ],
   "es": [
@@ -733,6 +775,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base es una red de cadena de bloques construida sobre Ethereum. Sus comisiones se pagan en ETH. Si Base aparece como red de envío en un puente, los fondos salen de Base."
+    ],
+    [
+      "Importe estimado a recibir",
+      "El importe que el puente espera entregar en la red de destino según la vista previa actual. Puede cambiar al actualizarla."
+    ],
+    [
+      "Importe mínimo a recibir",
+      "El importe más bajo que muestra el puente para completar la transferencia en las condiciones indicadas. La estimación muestra por separado el importe esperado."
+    ],
+    [
+      "Comisiones estimadas",
+      "El coste previsto de la transferencia mediante el puente. Puede cambiar al actualizar la vista previa."
     ]
   ],
   "fr": [
@@ -859,6 +913,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base est un réseau de blockchain construit sur Ethereum. Les frais s’y paient en ETH. Si Base est indiqué comme réseau d’envoi dans un pont, les fonds partent de Base."
+    ],
+    [
+      "Montant estimé à recevoir",
+      "Le montant que le pont prévoit de livrer sur le réseau de destination. Ce chiffre peut changer lorsque l’aperçu est actualisé."
+    ],
+    [
+      "Montant minimal à recevoir",
+      "Le plus petit montant affiché par le pont pour qu’un transfert aboutisse aux conditions indiquées. Le montant attendu est estimé séparément."
+    ],
+    [
+      "Frais estimés",
+      "Le coût prévu d’un transfert par le pont. Ce chiffre peut changer lorsque l’aperçu est actualisé."
     ]
   ],
   "pt": [
@@ -985,6 +1051,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base é uma rede blockchain construída sobre o Ethereum. Suas taxas são pagas em ETH. Se a ponte indicar Base como a rede de envio, os fundos saem da Base."
+    ],
+    [
+      "Valor estimado a receber",
+      "O valor que a ponte espera entregar na rede de destino. Ele pode mudar quando a prévia é atualizada."
+    ],
+    [
+      "Valor mínimo a receber",
+      "O menor valor exibido pela ponte para que a transferência ocorra nas condições mostradas. O valor esperado aparece em uma estimativa separada."
+    ],
+    [
+      "Taxas estimadas",
+      "O custo previsto da transferência pela ponte. O valor pode mudar quando a prévia é atualizada."
     ]
   ],
   "tr": [
@@ -1111,6 +1189,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base, Ethereum üzerine kurulu bir blokzincir ağıdır. Ağ ücretleri ETH ile ödenir. Köprüde gönderim ağı Base ise para Base ağından çıkar."
+    ],
+    [
+      "Tahmini alım tutarı",
+      "Köprünün güncel önizlemeye göre hedef ağa ulaştırmayı beklediği tutar. Önizleme yenilenince değişebilir."
+    ],
+    [
+      "Alınacak asgari tutar",
+      "Köprünün gösterilen koşullarla tamamlanacak aktarım için önizlemede gösterdiği en düşük tutar. Beklenen tutar ayrı bir tahminde gösterilir."
+    ],
+    [
+      "Tahmini ücretler",
+      "Köprü üzerinden yapılan aktarımın beklenen maliyeti. Önizleme yenilenince değişebilir."
     ]
   ],
   "ru": [
@@ -1237,6 +1327,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base — это блокчейн-сеть, построенная на Ethereum. Комиссии в ней оплачиваются в ETH. Если в мосте сетью отправления указана Base, средства поступают из Base."
+    ],
+    [
+      "Ожидаемая сумма к получению",
+      "Сумма, которую мост по текущему расчёту доставит в сеть назначения. При обновлении расчёта она может измениться."
+    ],
+    [
+      "Минимальная сумма к получению",
+      "Наименьшая сумма, показанная в предварительном расчёте для перевода на указанных условиях. Ожидаемая сумма рассчитывается отдельно."
+    ],
+    [
+      "Предварительная оценка комиссий",
+      "Ожидаемая стоимость перевода через мост. Она может измениться при обновлении предварительного расчёта."
     ]
   ],
   "zh-CN": [
@@ -1363,6 +1465,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base 是一个构建在 Ethereum 之上的区块链网络，使用 ETH 支付网络费用。如果跨链桥显示发送网络为 Base，资金就从 Base 转出。"
+    ],
+    [
+      "预计到账金额",
+      "跨链桥按当前预览预计会送达目标网络的金额。刷新预览后，这个数字可能变化。"
+    ],
+    [
+      "最低到账金额",
+      "按预览显示的条件完成跨链转账时，预览所列的最低金额。预计到账金额会单独显示。"
+    ],
+    [
+      "预估费用",
+      "跨链转账预计要花的费用。刷新预览后，费用预估可能变化。"
     ]
   ],
   "ja": [
@@ -1489,6 +1603,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base は Ethereum 上に構築されたブロックチェーンネットワークです。手数料は ETH で支払います。ブリッジの送信元が Base の場合、資金は Base から送られます。"
+    ],
+    [
+      "見積受取額",
+      "現在のプレビューで、ブリッジが受取先のネットワークに届けると見込む金額です。プレビューを更新すると変わる場合があります。"
+    ],
+    [
+      "最低受取額",
+      "表示された条件で送金を成立させるために、プレビューに示される最低額です。見積受取額は別に表示されます。"
+    ],
+    [
+      "見積手数料",
+      "ブリッジでの送金にかかると見込まれる費用です。プレビューを更新すると変わる場合があります。"
     ]
   ],
   "ko": [
@@ -1615,6 +1741,18 @@ const archiveGlossaryTranslations = {
     [
       "Base",
       "Base는 Ethereum을 기반으로 구축된 블록체인 네트워크입니다. 수수료는 ETH로 냅니다. 브리지에서 보내는 네트워크가 Base라면 자금은 Base에서 출발합니다."
+    ],
+    [
+      "예상 수령액",
+      "현재 미리보기를 기준으로 브리지가 대상 네트워크에 보낼 것으로 예상하는 금액입니다. 미리보기를 새로 고치면 바뀔 수 있습니다."
+    ],
+    [
+      "최소 수령액",
+      "표시된 조건으로 전송을 완료할 때 미리보기에 나오는 최소 금액입니다. 예상 수령액은 별도로 표시됩니다."
+    ],
+    [
+      "예상 수수료",
+      "브리지 전송에 들 것으로 예상되는 비용입니다. 미리보기를 새로 고치면 바뀔 수 있습니다."
     ]
   ]
 };

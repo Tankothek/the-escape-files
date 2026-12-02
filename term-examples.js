@@ -176,6 +176,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Send from Base","Send from Ethereum"],
       ["Example: bridge between Base and Ethereum","The starting funds need to be on Base. Ethereum receives them.","The starting funds need to be on Ethereum. Base receives them."]
+    ],
+    'receive-estimate': [
+      ["First preview","Updated preview"],
+      ["Fictional receive estimate","Expect 0.0098 ETH.","Expect 0.0097 ETH."]
+    ],
+    'minimum-received': [
+      ["Receive 0.0097 ETH","Receive 0.0095 ETH"],
+      ["Example with a 0.0096 ETH minimum","Above the displayed minimum.","Below the displayed minimum."]
+    ],
+    'estimated-fees': [
+      ["Bridge route A","Bridge route B"],
+      ["Fictional fee estimate","Expected cost: €0.05.","Expected cost: €0.12."]
     ]
   },
   de: {
@@ -355,6 +367,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Von Base senden","Von Ethereum senden"],
       ["Beispiel: Bridge zwischen Base und Ethereum","Das Guthaben muss zu Beginn auf Base liegen. Es kommt auf Ethereum an.","Das Guthaben muss zu Beginn auf Ethereum liegen. Es kommt auf Base an."]
+    ],
+    'receive-estimate': [
+      ["Erste Vorschau","Aktualisierte Vorschau"],
+      ["Fiktiver geschätzter Empfangsbetrag","Voraussichtlich 0,0098 ETH.","Voraussichtlich 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["0,0097 ETH erhalten","0,0095 ETH erhalten"],
+      ["Beispiel mit einem Mindestbetrag von 0,0096 ETH","Über dem angezeigten Mindestbetrag.","Unter dem angezeigten Mindestbetrag."]
+    ],
+    'estimated-fees': [
+      ["Bridge-Route A","Bridge-Route B"],
+      ["Fiktive Gebührenschätzung","Voraussichtliche Kosten: 0,05 €.","Voraussichtliche Kosten: 0,12 €."]
     ]
   },
   es: {
@@ -534,6 +558,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Enviar desde Base","Enviar desde Ethereum"],
       ["Ejemplo: puente entre Base y Ethereum","Los fondos deben estar en Base al inicio. Llegan a Ethereum.","Los fondos deben estar en Ethereum al inicio. Llegan a Base."]
+    ],
+    'receive-estimate': [
+      ["Vista previa inicial","Vista previa actualizada"],
+      ["Estimación ficticia del importe a recibir","Se esperan 0,0098 ETH.","Se esperan 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["Recibir 0,0097 ETH","Recibir 0,0095 ETH"],
+      ["Ejemplo con un mínimo de 0,0096 ETH","Por encima del mínimo indicado.","Por debajo del mínimo indicado."]
+    ],
+    'estimated-fees': [
+      ["Ruta A del puente","Ruta B del puente"],
+      ["Estimación ficticia de comisiones","Coste esperado: 0,05 €.","Coste esperado: 0,12 €."]
     ]
   },
   fr: {
@@ -713,6 +749,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Envoyer depuis Base","Envoyer depuis Ethereum"],
       ["Exemple : pont entre Base et Ethereum","Les fonds doivent être sur Base au départ. Ils arrivent sur Ethereum.","Les fonds doivent être sur Ethereum au départ. Ils arrivent sur Base."]
+    ],
+    'receive-estimate': [
+      ["Premier aperçu","Aperçu actualisé"],
+      ["Estimation fictive du montant à recevoir","Montant attendu : 0,0098 ETH.","Montant attendu : 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["Recevoir 0,0097 ETH","Recevoir 0,0095 ETH"],
+      ["Exemple avec un minimum de 0,0096 ETH","Au-dessus du minimum affiché.","En dessous du minimum affiché."]
+    ],
+    'estimated-fees': [
+      ["Itinéraire A du pont","Itinéraire B du pont"],
+      ["Estimation fictive des frais","Coût prévu : 0,05 €.","Coût prévu : 0,12 €."]
     ]
   },
   pt: {
@@ -892,6 +940,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Enviar da Base","Enviar do Ethereum"],
       ["Exemplo: ponte entre Base e Ethereum","Os fundos precisam estar na Base no início. Eles chegam ao Ethereum.","Os fundos precisam estar no Ethereum no início. Eles chegam à Base."]
+    ],
+    'receive-estimate': [
+      ["Prévia inicial","Prévia atualizada"],
+      ["Estimativa fictícia do valor a receber","Valor esperado: 0,0098 ETH.","Valor esperado: 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["Receber 0,0097 ETH","Receber 0,0095 ETH"],
+      ["Exemplo com mínimo de 0,0096 ETH","Acima do mínimo indicado.","Abaixo do mínimo indicado."]
+    ],
+    'estimated-fees': [
+      ["Rota A da ponte","Rota B da ponte"],
+      ["Estimativa fictícia de taxas","Custo esperado: € 0,05.","Custo esperado: € 0,12."]
     ]
   },
   tr: {
@@ -1071,6 +1131,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Base ağından gönder","Ethereum ağından gönder"],
       ["Örnek: Base ile Ethereum arasında köprü","Para başlangıçta Base ağında olmalı. Ethereum ağına ulaşır.","Para başlangıçta Ethereum ağında olmalı. Base ağına ulaşır."]
+    ],
+    'receive-estimate': [
+      ["İlk önizleme","Güncel önizleme"],
+      ["Hayalî alım tahmini","Beklenen tutar: 0,0098 ETH.","Beklenen tutar: 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["0,0097 ETH al","0,0095 ETH al"],
+      ["Asgari tutarı 0,0096 ETH olan örnek","Gösterilen asgari tutarın üzerinde.","Gösterilen asgari tutarın altında."]
+    ],
+    'estimated-fees': [
+      ["Köprü rotası A","Köprü rotası B"],
+      ["Hayalî ücret tahmini","Beklenen maliyet: 0,05 €.","Beklenen maliyet: 0,12 €."]
     ]
   },
   ru: {
@@ -1250,6 +1322,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Отправить из Base","Отправить из Ethereum"],
       ["Пример: мост между Base и Ethereum","В начале средства должны быть в Base. Они поступят в Ethereum.","В начале средства должны быть в Ethereum. Они поступят в Base."]
+    ],
+    'receive-estimate': [
+      ["Первый расчёт","Обновлённый расчёт"],
+      ["Условная оценка суммы к получению","Ожидается 0,0098 ETH.","Ожидается 0,0097 ETH."]
+    ],
+    'minimum-received': [
+      ["Получить 0,0097 ETH","Получить 0,0095 ETH"],
+      ["Пример с минимумом 0,0096 ETH","Выше указанного минимума.","Ниже указанного минимума."]
+    ],
+    'estimated-fees': [
+      ["Маршрут моста A","Маршрут моста B"],
+      ["Условная оценка комиссий","Ожидаемые расходы: 0,05 €.","Ожидаемые расходы: 0,12 €."]
     ]
   },
   'zh-CN': {
@@ -1429,6 +1513,18 @@ const termExampleTranslations = {
     'base-network': [
       ["从 Base 发送","从 Ethereum 发送"],
       ["示例：在 Base 和 Ethereum 之间跨链","资金起初需要在 Base 上，接收网络是 Ethereum。","资金起初需要在 Ethereum 上，接收网络是 Base。"]
+    ],
+    'receive-estimate': [
+      ["查看首次预览","查看更新后的预览"],
+      ["虚构的到账预估","预计到账 0.0098 ETH。","预计到账 0.0097 ETH。"]
+    ],
+    'minimum-received': [
+      ["收到 0.0097 ETH","收到 0.0095 ETH"],
+      ["示例：最低到账金额为 0.0096 ETH","高于显示的最低金额。","低于显示的最低金额。"]
+    ],
+    'estimated-fees': [
+      ["跨链路线 A","跨链路线 B"],
+      ["虚构的费用预估","预计费用：0.05 欧元。","预计费用：0.12 欧元。"]
     ]
   },
   ja: {
@@ -1608,6 +1704,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Base から送る","Ethereum から送る"],
       ["例：Base と Ethereum の間をつなぐブリッジ","元の資金は Base に必要です。Ethereum で受け取ります。","元の資金は Ethereum に必要です。Base で受け取ります。"]
+    ],
+    'receive-estimate': [
+      ["最初のプレビュー","更新後のプレビュー"],
+      ["架空の見積受取額","受取見込みは 0.0098 ETH。","受取見込みは 0.0097 ETH。"]
+    ],
+    'minimum-received': [
+      ["0.0097 ETH を受け取る","0.0095 ETH を受け取る"],
+      ["最低受取額が 0.0096 ETH の例","表示された最低額を上回ります。","表示された最低額を下回ります。"]
+    ],
+    'estimated-fees': [
+      ["ブリッジ経路 A","ブリッジ経路 B"],
+      ["架空の見積手数料","見積費用は 0.05 ユーロ。","見積費用は 0.12 ユーロ。"]
     ]
   },
   ko: {
@@ -1787,6 +1895,18 @@ const termExampleTranslations = {
     'base-network': [
       ["Base에서 보내기","Ethereum에서 보내기"],
       ["예시: Base와 Ethereum 사이의 브리지","보낼 자금이 처음에 Base에 있어야 합니다. Ethereum에서 받습니다.","보낼 자금이 처음에 Ethereum에 있어야 합니다. Base에서 받습니다."]
+    ],
+    'receive-estimate': [
+      ["첫 미리보기","새로 고친 미리보기"],
+      ["가상의 예상 수령액","0.0098 ETH를 받을 것으로 예상됩니다.","0.0097 ETH를 받을 것으로 예상됩니다."]
+    ],
+    'minimum-received': [
+      ["0.0097 ETH 받기","0.0095 ETH 받기"],
+      ["최소 수령액이 0.0096 ETH인 예시","표시된 최소 금액보다 높습니다.","표시된 최소 금액보다 낮습니다."]
+    ],
+    'estimated-fees': [
+      ["브리지 경로 A","브리지 경로 B"],
+      ["가상의 예상 수수료","예상 비용은 0.05유로입니다.","예상 비용은 0.12유로입니다."]
     ]
   }
 };

@@ -169,6 +169,11 @@ const fileLocales = {
         "Elige la red correcta",
         "En el puente de EscapeHub, revisa la red debajo de cada campo de ETH: Base para enviar y Ethereum para recibir.",
         "En este ejemplo del puente de EscapeHub, en ambos campos pone ETH. Fíjate en el nombre de la red debajo: «Envías» muestra Base y «Recibes» muestra Ethereum. Revisa las dos redes antes de enviar.\n\nA continuación: cómo leer la estimación.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "Revisa antes de enviar",
+        "Revisa el importe que envías, el importe estimado y mínimo que recibes y las comisiones estimadas en el puente de EscapeHub.",
+        "Antes de pulsar «Bridge» en EscapeHub, revisa:\n• Envías: importe que sale\n• Recibes · estimación: importe esperado\n• Mínimo recibido: importe mínimo de la vista previa\n• Comisiones estimadas: coste esperado\n\nA continuación: ¿han llegado tus fondos?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -391,6 +396,11 @@ const fileLocales = {
         "Choisir le bon réseau",
         "Dans le pont d’EscapeHub, vérifiez le réseau sous les deux champs ETH : Base pour l’envoi et Ethereum pour la réception.",
         "Dans cet exemple du pont d’EscapeHub, les deux champs indiquent ETH. Regardez le nom du réseau en dessous : « Vous envoyez » affiche Base et « Vous recevez » affiche Ethereum. Vérifiez les deux avant l’envoi.\n\nEnsuite : lire l’estimation.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "Vérifier avant l’envoi",
+        "Dans le pont d’EscapeHub, vérifiez le montant envoyé, les montants estimé et minimal à recevoir et les frais estimés.",
+        "Avant d’appuyer sur « Bridge » dans EscapeHub, vérifiez :\n• Vous envoyez : montant débité\n• Vous recevez · estimation : montant attendu\n• Minimum reçu : montant minimal affiché dans l’aperçu\n• Frais estimés : coût attendu\n\nEnsuite : vos fonds sont-ils arrivés ?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -613,6 +623,11 @@ const fileLocales = {
         "Escolha a rede certa",
         "Na ponte da EscapeHub, confira a rede abaixo de cada campo de ETH: Base para enviar e Ethereum para receber.",
         "Neste exemplo da ponte da EscapeHub, os dois campos mostram ETH. Veja o nome da rede abaixo: «Você envia» mostra Base e «Você recebe» mostra Ethereum. Confira ambas antes de enviar.\n\nA seguir: como ler a estimativa.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "Confira antes de enviar",
+        "Na ponte da EscapeHub, confira o valor enviado, os valores estimado e mínimo a receber e as taxas estimadas.",
+        "Antes de tocar em «Bridge» na EscapeHub, confira:\n• Você envia: valor que sai\n• Você recebe · estimativa: valor esperado\n• Mínimo recebido: valor mínimo na prévia\n• Taxas estimadas: custo esperado\n\nA seguir: seus fundos chegaram?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -835,6 +850,11 @@ const fileLocales = {
         "Doğru ağı seçin",
         "EscapeHub köprüsünde iki ETH alanının altındaki ağı kontrol edin: göndermek için Base, almak için Ethereum.",
         "Bu EscapeHub köprüsü örneğinde iki alanda da ETH yazıyor. Altındaki ağ adına bakın: “Gönderiyorsunuz” alanında Base, “Alıyorsunuz” alanında Ethereum görünüyor. Göndermeden önce iki ağı da kontrol edin.\n\nSırada tahmini tutarı okumak var.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "Göndermeden önce kontrol edin",
+        "EscapeHub köprüsünde gönderilen tutarı, tahmini ve asgari alım tutarlarını ve tahmini ücretleri kontrol edin.",
+        "EscapeHub’da “Bridge” düğmesine dokunmadan önce şunları kontrol edin:\n• Gönderiyorsunuz: çıkacak tutar\n• Alıyorsunuz · tahmin: beklenen tutar\n• Alınacak asgari tutar: önizlemedeki minimum tutar\n• Tahmini ücretler: beklenen maliyet\n\nSırada: paranız ulaştı mı?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1057,6 +1077,11 @@ const fileLocales = {
         "Выберите правильную сеть",
         "В мосте EscapeHub проверьте сеть под каждым полем ETH: Base для отправки и Ethereum для получения.",
         "В этом примере моста EscapeHub в обоих полях указано ETH. Посмотрите на название сети под каждым полем: в поле «Вы отправляете» указана Base, а в поле «Вы получаете» — Ethereum. Проверьте обе сети перед отправкой.\n\nДалее: как читать предварительный расчёт.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "Проверьте перед отправкой",
+        "В мосте EscapeHub проверьте сумму отправления, ожидаемую и минимальную суммы получения и предварительную оценку комиссий.",
+        "Прежде чем нажать «Bridge» в EscapeHub, проверьте:\n• Вы отправляете: сумма списания\n• Вы получаете · оценка: ожидаемая сумма\n• Минимум к получению: минимальная сумма в предпросмотре\n• Оценка комиссий: ожидаемые расходы\n\nДалее: поступили ли ваши средства?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1279,6 +1304,11 @@ const fileLocales = {
         "选择正确的网络",
         "在 EscapeHub 跨链桥中，查看两个 ETH 字段下方的网络：发送用 Base，接收用 Ethereum。",
         "在这个 EscapeHub 跨链桥示例中，两个字段都写着 ETH。看一下下方的网络名称：“你发送”显示 Base，“你接收”显示 Ethereum。发送前请确认这两个网络。\n\n下期：如何看懂预估金额。\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "发送前先确认",
+        "在 EscapeHub 跨链桥中，确认发送金额、预计和最低到账金额，以及预估费用。",
+        "在 EscapeHub 点击“Bridge”之前，请确认：\n• 你发送：转出的金额\n• 你接收 · 预估：预计到账金额\n• 最低到账金额：预览中显示的最低金额\n• 预估费用：预计成本\n\n下期：你的资金到账了吗？\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1501,6 +1531,11 @@ const fileLocales = {
         "正しいネットワークを選ぶ",
         "EscapeHub のブリッジでは、2 つの ETH 欄の下にあるネットワークを確認します。送信元は Base、受取先は Ethereum です。",
         "この EscapeHub ブリッジの例では、どちらの欄にも ETH と表示されています。その下のネットワーク名を見てください。「送信する」欄は Base、「受け取る」欄は Ethereum です。送信前に両方を確認しましょう。\n\n次回は見積もりの読み方です。\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "送信する前に確認する",
+        "EscapeHub のブリッジで、送信額、見積受取額、最低受取額、見積手数料を確認します。",
+        "EscapeHub で「Bridge」をタップする前に、次の項目を確認しましょう。\n• 送信額：送り出す金額\n• 受取額・見積もり：受け取る見込みの金額\n• 最低受取額：プレビューに表示される最低額\n• 見積手数料：かかると見込まれる費用\n\n次回：資金は届きましたか？\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1723,6 +1758,11 @@ const fileLocales = {
         "올바른 네트워크 선택하기",
         "EscapeHub 브리지의 두 ETH 항목 아래에 표시된 네트워크를 확인하세요. 보내는 쪽은 Base, 받는 쪽은 Ethereum입니다.",
         "이 EscapeHub 브리지 예시에서는 두 항목 모두 ETH로 표시됩니다. 아래의 네트워크 이름을 보세요. ‘보내는 자산’에는 Base, ‘받는 자산’에는 Ethereum이 표시됩니다. 보내기 전에 두 네트워크를 모두 확인하세요.\n\n다음은 예상 수령액을 읽는 방법입니다.\n\n#TheEscapeFiles"
+      ],
+      "043": [
+        "보내기 전에 확인하기",
+        "EscapeHub 브리지에서 보낼 금액, 예상 및 최소 수령액, 예상 수수료를 확인하세요.",
+        "EscapeHub에서 ‘Bridge’를 누르기 전에 확인하세요.\n• 보내는 금액: 전송할 금액\n• 받는 금액 · 예상: 받을 것으로 예상되는 금액\n• 최소 수령액: 미리보기에 표시된 최소 금액\n• 예상 수수료: 들 것으로 예상되는 비용\n\n다음은 자금이 도착했는지 확인하는 방법입니다.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {

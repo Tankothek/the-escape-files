@@ -68,7 +68,8 @@ const FILES = [
  {...e(39,8,'2026-11-26',"Custom Telegram bots.","The ZDX team offers custom Telegram bots. A bot could welcome new members and guide them to a project’s official links.",['utility','development'],'published','zdxServices'), x:'https://x.com/Tankothek/status/2125998015832068299', cover:'file-039.webp'},
  {...e(40,8,'2026-11-27',"What is token vesting?","Vesting sets when some of a project’s tokens become available. The team behind $ZDX has outlined a tool for setting that schedule.",['utility','development'],'published','zdxVesting'), x:'https://x.com/Tankothek/status/2126360416393810365', cover:'file-040.webp'},
  {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp'},
- {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp'}
+ {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp'},
+ {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp'}
 ];
 
 const SOURCES = {
@@ -171,7 +172,18 @@ Object.assign(files.find(file => file.id === '042'), {
   original: true
 });
 
+Object.assign(files.find(file => file.id === '043'), {
+  title: "Check before you send.",
+  body: "Before you tap “Bridge” in EscapeHub, check:\n• You send: amount going out\n• You receive · estimate: expected amount\n• Min. received: minimum in the preview\n• Estimated fees: expected cost\n\nNext: did your funds arrive?\n\n#TheEscapeFiles",
+  original: true
+});
+
 const germanFiles = {
+  "043": [
+    "Vor dem Senden prüfen",
+    "Prüfe in der EscapeHub-Bridge den Sendebetrag, den geschätzten und den minimalen Empfangsbetrag sowie die geschätzten Gebühren.",
+    "Bevor du in EscapeHub auf „Bridge“ tippst, prüfe:\n• Du sendest: Betrag, der abgeht\n• Du erhältst · Schätzung: erwarteter Betrag\n• Mindestempfang: kleinster Betrag in der Vorschau\n• Geschätzte Gebühren: erwartete Kosten\n\nAls Nächstes: Ist dein Guthaben angekommen?\n\n#TheEscapeFiles"
+  ],
   "042": [
     "Das richtige Netzwerk wählen",
     "Prüfe in der EscapeHub-Bridge das Netzwerk unter beiden ETH-Feldern: Base beim Senden, Ethereum beim Empfangen.",
