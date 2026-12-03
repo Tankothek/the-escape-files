@@ -372,6 +372,18 @@ const archiveGlossaryTerms = [
     "id": "estimated-fees",
     "file": "043",
     "week": 9
+  },
+  {
+    "english": "Bridge history",
+    "id": "bridge-history",
+    "file": "044",
+    "week": 9
+  },
+  {
+    "english": "Delivered",
+    "id": "bridge-delivered",
+    "file": "044",
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -511,6 +523,14 @@ const archiveGlossaryTranslations = {
     [
       "Estimated fees",
       "The preview of what the bridge transfer is expected to cost. That figure can change when the preview updates."
+    ],
+    [
+      "Bridge history",
+      "The list of past and ongoing transfers made with the bridge. Open an entry to check the networks used and the transfer status."
+    ],
+    [
+      "Delivered",
+      "The label EscapeHub shows when the bridge reports that the transfer has reached the destination network. Check your balance on that network to see the funds there."
     ]
   ],
   "de": [
@@ -649,6 +669,14 @@ const archiveGlossaryTranslations = {
     [
       "Geschätzte Gebühren",
       "Die voraussichtlichen Kosten der Übertragung über die Bridge. Bei einer neuen Vorschau kann sich der Wert ändern."
+    ],
+    [
+      "Bridge-Verlauf",
+      "Die Liste bisheriger und laufender Übertragungen über die Bridge. In einem Eintrag siehst du die beteiligten Netzwerke und den Status der Übertragung."
+    ],
+    [
+      "Zugestellt",
+      "So kennzeichnet EscapeHub eine Übertragung, die laut Bridge das Zielnetzwerk erreicht hat. Dort kannst du im Guthaben nachsehen, ob der Betrag sichtbar ist."
     ]
   ],
   "es": [
@@ -787,6 +815,14 @@ const archiveGlossaryTranslations = {
     [
       "Comisiones estimadas",
       "El coste previsto de la transferencia mediante el puente. Puede cambiar al actualizar la vista previa."
+    ],
+    [
+      "Historial del puente",
+      "La lista de transferencias anteriores y en curso realizadas con el puente. Abre un registro para consultar las redes y el estado de la transferencia."
+    ],
+    [
+      "Entregado",
+      "La etiqueta que muestra EscapeHub cuando el puente informa de que la transferencia ha llegado a la red de destino. Consulta tu saldo en esa red para ver los fondos."
     ]
   ],
   "fr": [
@@ -925,6 +961,14 @@ const archiveGlossaryTranslations = {
     [
       "Frais estimés",
       "Le coût prévu d’un transfert par le pont. Ce chiffre peut changer lorsque l’aperçu est actualisé."
+    ],
+    [
+      "Historique du pont",
+      "La liste des transferts passés et en cours effectués avec le pont. Ouvrez une entrée pour consulter les réseaux utilisés et l’état du transfert."
+    ],
+    [
+      "Livré",
+      "Le statut qu’affiche EscapeHub lorsque le pont indique que le transfert a atteint le réseau de destination. Consultez votre solde sur ce réseau pour y voir les fonds."
     ]
   ],
   "pt": [
@@ -1063,6 +1107,14 @@ const archiveGlossaryTranslations = {
     [
       "Taxas estimadas",
       "O custo previsto da transferência pela ponte. O valor pode mudar quando a prévia é atualizada."
+    ],
+    [
+      "Histórico da ponte",
+      "A lista de transferências anteriores e em andamento feitas pela ponte. Abra um registro para ver as redes usadas e o status da transferência."
+    ],
+    [
+      "Entregue",
+      "O status que a EscapeHub mostra quando a ponte informa que a transferência chegou à rede de destino. Consulte seu saldo nessa rede para ver os fundos."
     ]
   ],
   "tr": [
@@ -1201,6 +1253,14 @@ const archiveGlossaryTranslations = {
     [
       "Tahmini ücretler",
       "Köprü üzerinden yapılan aktarımın beklenen maliyeti. Önizleme yenilenince değişebilir."
+    ],
+    [
+      "Köprü geçmişi",
+      "Köprü üzerinden yapılan geçmiş ve devam eden aktarımların listesi. Kullanılan ağları ve aktarımın durumunu görmek için bir kaydı açın."
+    ],
+    [
+      "Teslim edildi",
+      "Köprü aktarımın hedef ağa ulaştığını bildirdiğinde EscapeHub’ın gösterdiği durum. Parayı görmek için o ağdaki bakiyenizi kontrol edin."
     ]
   ],
   "ru": [
@@ -1339,6 +1399,14 @@ const archiveGlossaryTranslations = {
     [
       "Предварительная оценка комиссий",
       "Ожидаемая стоимость перевода через мост. Она может измениться при обновлении предварительного расчёта."
+    ],
+    [
+      "История моста",
+      "Список прошлых и текущих переводов через мост. Откройте запись, чтобы увидеть использованные сети и статус перевода."
+    ],
+    [
+      "Доставлено",
+      "Статус, который EscapeHub показывает, когда мост сообщает о поступлении перевода в сеть назначения. Проверьте баланс в этой сети, чтобы увидеть средства."
     ]
   ],
   "zh-CN": [
@@ -1477,6 +1545,14 @@ const archiveGlossaryTranslations = {
     [
       "预估费用",
       "跨链转账预计要花的费用。刷新预览后，费用预估可能变化。"
+    ],
+    [
+      "跨链桥历史记录",
+      "通过跨链桥发起的既往和进行中的转账列表。打开一条记录，即可查看所用网络和转账状态。"
+    ],
+    [
+      "已送达",
+      "跨链桥报告转账已到达目标网络时，EscapeHub 会显示这个状态。要查看资金，请检查该网络上的余额。"
     ]
   ],
   "ja": [
@@ -1615,6 +1691,14 @@ const archiveGlossaryTranslations = {
     [
       "見積手数料",
       "ブリッジでの送金にかかると見込まれる費用です。プレビューを更新すると変わる場合があります。"
+    ],
+    [
+      "ブリッジ履歴",
+      "ブリッジで行った過去および進行中の送金一覧です。記録を開くと、使ったネットワークと送金状況を確認できます。"
+    ],
+    [
+      "到着済み",
+      "資金が受取先ネットワークに届いたとブリッジが報告したときに、EscapeHub が表示する状態です。そのネットワークの残高で資金を確認できます。"
     ]
   ],
   "ko": [
@@ -1753,6 +1837,14 @@ const archiveGlossaryTranslations = {
     [
       "예상 수수료",
       "브리지 전송에 들 것으로 예상되는 비용입니다. 미리보기를 새로 고치면 바뀔 수 있습니다."
+    ],
+    [
+      "브리지 기록",
+      "브리지로 보낸 과거 전송과 진행 중인 전송의 목록입니다. 항목을 열면 사용한 네트워크와 전송 상태를 확인할 수 있습니다."
+    ],
+    [
+      "도착 완료",
+      "브리지가 대상 네트워크에 전송이 도착했다고 보고하면 EscapeHub에 표시되는 상태입니다. 해당 네트워크의 잔액에서 자금을 확인할 수 있습니다."
     ]
   ]
 };

@@ -188,6 +188,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Bridge route A","Bridge route B"],
       ["Fictional fee estimate","Expected cost: €0.05.","Expected cost: €0.12."]
+    ],
+    'bridge-history': [
+      ["Open the earlier transfer","Open the later transfer"],
+      ["Fictional history entries","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Still in progress","Marked as delivered"],
+      ["Example: transfer to Ethereum","The history has not confirmed arrival yet.","The bridge reports arrival. Check your balance on Ethereum."]
     ]
   },
   de: {
@@ -379,6 +387,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Bridge-Route A","Bridge-Route B"],
       ["Fiktive Gebührenschätzung","Voraussichtliche Kosten: 0,05 €.","Voraussichtliche Kosten: 0,12 €."]
+    ],
+    'bridge-history': [
+      ["Frühere Übertragung öffnen","Spätere Übertragung öffnen"],
+      ["Fiktive Einträge im Verlauf","17:00 Uhr · Base → Ethereum","17:05 Uhr · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Noch in Bearbeitung","Als zugestellt markiert"],
+      ["Beispiel: Übertragung nach Ethereum","Der Verlauf zeigt noch keine bestätigte Ankunft.","Die Bridge meldet die Ankunft. Prüfe dein Guthaben auf Ethereum."]
     ]
   },
   es: {
@@ -570,6 +586,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Ruta A del puente","Ruta B del puente"],
       ["Estimación ficticia de comisiones","Coste esperado: 0,05 €.","Coste esperado: 0,12 €."]
+    ],
+    'bridge-history': [
+      ["Abrir la transferencia anterior","Abrir la transferencia posterior"],
+      ["Registros ficticios del historial","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Aún en curso","Marcada como entregada"],
+      ["Ejemplo: transferencia a Ethereum","El historial aún no confirma la llegada.","El puente informa de la llegada. Consulta tu saldo en Ethereum."]
     ]
   },
   fr: {
@@ -761,6 +785,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Itinéraire A du pont","Itinéraire B du pont"],
       ["Estimation fictive des frais","Coût prévu : 0,05 €.","Coût prévu : 0,12 €."]
+    ],
+    'bridge-history': [
+      ["Ouvrir le transfert le plus ancien","Ouvrir le transfert le plus récent"],
+      ["Entrées fictives de l’historique","17 h 00 · Base → Ethereum","17 h 05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Toujours en cours","Indiqué comme livré"],
+      ["Exemple : transfert vers Ethereum","L’historique ne confirme pas encore l’arrivée.","Le pont signale l’arrivée. Consultez votre solde sur Ethereum."]
     ]
   },
   pt: {
@@ -952,6 +984,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Rota A da ponte","Rota B da ponte"],
       ["Estimativa fictícia de taxas","Custo esperado: € 0,05.","Custo esperado: € 0,12."]
+    ],
+    'bridge-history': [
+      ["Abrir a transferência anterior","Abrir a transferência posterior"],
+      ["Registros fictícios do histórico","17h00 · Base → Ethereum","17h05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Ainda em andamento","Marcada como entregue"],
+      ["Exemplo: transferência para o Ethereum","O histórico ainda não confirma a chegada.","A ponte informa a chegada. Confira seu saldo no Ethereum."]
     ]
   },
   tr: {
@@ -1143,6 +1183,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Köprü rotası A","Köprü rotası B"],
       ["Hayalî ücret tahmini","Beklenen maliyet: 0,05 €.","Beklenen maliyet: 0,12 €."]
+    ],
+    'bridge-history': [
+      ["Önceki aktarımı aç","Sonraki aktarımı aç"],
+      ["Kurgusal geçmiş kayıtları","17.00 · Base → Ethereum","17.05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Hâlâ sürüyor","Teslim edildi olarak işaretlendi"],
+      ["Örnek: Ethereum ağına aktarım","Geçmişte henüz varış onayı görünmüyor.","Köprü varışı bildiriyor. Ethereum ağındaki bakiyenizi kontrol edin."]
     ]
   },
   ru: {
@@ -1334,6 +1382,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["Маршрут моста A","Маршрут моста B"],
       ["Условная оценка комиссий","Ожидаемые расходы: 0,05 €.","Ожидаемые расходы: 0,12 €."]
+    ],
+    'bridge-history': [
+      ["Открыть более ранний перевод","Открыть более поздний перевод"],
+      ["Условные записи в истории","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["Ещё выполняется","Отмечен как доставленный"],
+      ["Пример: перевод в Ethereum","История пока не подтверждает поступление.","Мост сообщает о поступлении. Проверьте баланс в сети Ethereum."]
     ]
   },
   'zh-CN': {
@@ -1525,6 +1581,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["跨链路线 A","跨链路线 B"],
       ["虚构的费用预估","预计费用：0.05 欧元。","预计费用：0.12 欧元。"]
+    ],
+    'bridge-history': [
+      ["打开较早的转账","打开较晚的转账"],
+      ["虚构的历史记录","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["仍在处理中","标记为已送达"],
+      ["示例：转账到 Ethereum","历史记录尚未确认到账。","跨链桥报告已送达。请查看 Ethereum 上的余额。"]
     ]
   },
   ja: {
@@ -1716,6 +1780,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["ブリッジ経路 A","ブリッジ経路 B"],
       ["架空の見積手数料","見積費用は 0.05 ユーロ。","見積費用は 0.12 ユーロ。"]
+    ],
+    'bridge-history': [
+      ["先に行った送金を開く","後に行った送金を開く"],
+      ["架空の履歴","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["まだ処理中","到着済みと表示"],
+      ["例：Ethereum への送金","履歴ではまだ到着が確認されていません。","ブリッジが到着を報告しています。Ethereum の残高を確認してください。"]
     ]
   },
   ko: {
@@ -1907,6 +1979,14 @@ const termExampleTranslations = {
     'estimated-fees': [
       ["브리지 경로 A","브리지 경로 B"],
       ["가상의 예상 수수료","예상 비용은 0.05유로입니다.","예상 비용은 0.12유로입니다."]
+    ],
+    'bridge-history': [
+      ["먼저 보낸 전송 열기","나중에 보낸 전송 열기"],
+      ["가상의 기록 항목","17:00 · Base → Ethereum","17:05 · Ethereum → Base"]
+    ],
+    'bridge-delivered': [
+      ["아직 진행 중","도착 완료로 표시"],
+      ["예시: Ethereum으로 전송","기록에서 아직 도착이 확인되지 않았습니다.","브리지가 도착을 보고했습니다. Ethereum 잔액을 확인하세요."]
     ]
   }
 };

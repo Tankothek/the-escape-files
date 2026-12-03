@@ -174,6 +174,11 @@ const fileLocales = {
         "Revisa antes de enviar",
         "Revisa el importe que envías, el importe estimado y mínimo que recibes y las comisiones estimadas en el puente de EscapeHub.",
         "Antes de pulsar «Bridge» en EscapeHub, revisa:\n• Envías: importe que sale\n• Recibes · estimación: importe esperado\n• Mínimo recibido: importe mínimo de la vista previa\n• Comisiones estimadas: coste esperado\n\nA continuación: ¿han llegado tus fondos?\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "¿Han llegado tus fondos?",
+        "Busca la transferencia en el historial del puente de EscapeHub y comprueba su estado y el saldo en la red de destino.",
+        "¿Has enviado fondos con el puente de EscapeHub?\n• Abre el historial («History») y busca tu transferencia.\n• Comprueba si aparece «Delivered» (entregado).\n• Antes de volver a enviar, revisa tu saldo en la red de destino.\n\nA continuación: mover fondos o hacer una compra.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -401,6 +406,11 @@ const fileLocales = {
         "Vérifier avant l’envoi",
         "Dans le pont d’EscapeHub, vérifiez le montant envoyé, les montants estimé et minimal à recevoir et les frais estimés.",
         "Avant d’appuyer sur « Bridge » dans EscapeHub, vérifiez :\n• Vous envoyez : montant débité\n• Vous recevez · estimation : montant attendu\n• Minimum reçu : montant minimal affiché dans l’aperçu\n• Frais estimés : coût attendu\n\nEnsuite : vos fonds sont-ils arrivés ?\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "Vos fonds sont-ils arrivés ?",
+        "Retrouvez le transfert dans l’historique du pont d’EscapeHub et vérifiez son statut ainsi que votre solde sur le réseau de destination.",
+        "Vous avez envoyé des fonds avec le pont d’EscapeHub ?\n• Ouvrez l’historique (« History ») et retrouvez votre transfert.\n• Vérifiez si le statut indique « Delivered » (livré).\n• Consultez votre solde sur le réseau de destination avant de renvoyer des fonds.\n\nEnsuite : déplacer des fonds ou effectuer un achat.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -628,6 +638,11 @@ const fileLocales = {
         "Confira antes de enviar",
         "Na ponte da EscapeHub, confira o valor enviado, os valores estimado e mínimo a receber e as taxas estimadas.",
         "Antes de tocar em «Bridge» na EscapeHub, confira:\n• Você envia: valor que sai\n• Você recebe · estimativa: valor esperado\n• Mínimo recebido: valor mínimo na prévia\n• Taxas estimadas: custo esperado\n\nA seguir: seus fundos chegaram?\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "Seus fundos chegaram?",
+        "Encontre a transferência no histórico da ponte da EscapeHub e confira seu status e o saldo na rede de destino.",
+        "Enviou fundos pela ponte da EscapeHub?\n• Abra o histórico («History») e localize a transferência.\n• Confira se aparece «Delivered» (entregue).\n• Antes de enviar de novo, confira seu saldo na rede de destino.\n\nA seguir: mover fundos ou fazer uma compra.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -855,6 +870,11 @@ const fileLocales = {
         "Göndermeden önce kontrol edin",
         "EscapeHub köprüsünde gönderilen tutarı, tahmini ve asgari alım tutarlarını ve tahmini ücretleri kontrol edin.",
         "EscapeHub’da “Bridge” düğmesine dokunmadan önce şunları kontrol edin:\n• Gönderiyorsunuz: çıkacak tutar\n• Alıyorsunuz · tahmin: beklenen tutar\n• Alınacak asgari tutar: önizlemedeki minimum tutar\n• Tahmini ücretler: beklenen maliyet\n\nSırada: paranız ulaştı mı?\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "Paranız ulaştı mı?",
+        "EscapeHub köprüsünün geçmişinde aktarımı bulun, durumunu ve hedef ağdaki bakiyenizi kontrol edin.",
+        "EscapeHub köprüsüyle para gönderdiniz mi?\n• Geçmişi (“History”) açın ve aktarımınızı bulun.\n• “Delivered” (teslim edildi) yazıp yazmadığını kontrol edin.\n• Yeniden göndermeden önce hedef ağdaki bakiyenizi kontrol edin.\n\nSırada: para aktarmak ile satın almak arasındaki fark.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1082,6 +1102,11 @@ const fileLocales = {
         "Проверьте перед отправкой",
         "В мосте EscapeHub проверьте сумму отправления, ожидаемую и минимальную суммы получения и предварительную оценку комиссий.",
         "Прежде чем нажать «Bridge» в EscapeHub, проверьте:\n• Вы отправляете: сумма списания\n• Вы получаете · оценка: ожидаемая сумма\n• Минимум к получению: минимальная сумма в предпросмотре\n• Оценка комиссий: ожидаемые расходы\n\nДалее: поступили ли ваши средства?\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "Ваши средства поступили?",
+        "Найдите перевод в истории моста EscapeHub и проверьте его статус и свой баланс в сети назначения.",
+        "Отправили средства через мост EscapeHub?\n• Откройте историю («History») и найдите свой перевод.\n• Проверьте, указан ли статус «Delivered» (доставлено).\n• Прежде чем отправлять снова, проверьте баланс в сети назначения.\n\nДалее: чем перевод средств отличается от покупки.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1309,6 +1334,11 @@ const fileLocales = {
         "发送前先确认",
         "在 EscapeHub 跨链桥中，确认发送金额、预计和最低到账金额，以及预估费用。",
         "在 EscapeHub 点击“Bridge”之前，请确认：\n• 你发送：转出的金额\n• 你接收 · 预估：预计到账金额\n• 最低到账金额：预览中显示的最低金额\n• 预估费用：预计成本\n\n下期：你的资金到账了吗？\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "你的资金到账了吗？",
+        "在 EscapeHub 跨链桥的历史记录中找到转账，查看其状态和目标网络上的余额。",
+        "通过 EscapeHub 跨链桥转出了资金？\n• 打开历史记录（“History”），找到你的转账。\n• 查看状态是否显示“Delivered”（已送达）。\n• 再次发送前，先查看目标网络上的余额。\n\n下期：转移资金和购买有什么区别？\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1536,6 +1566,11 @@ const fileLocales = {
         "送信する前に確認する",
         "EscapeHub のブリッジで、送信額、見積受取額、最低受取額、見積手数料を確認します。",
         "EscapeHub で「Bridge」をタップする前に、次の項目を確認しましょう。\n• 送信額：送り出す金額\n• 受取額・見積もり：受け取る見込みの金額\n• 最低受取額：プレビューに表示される最低額\n• 見積手数料：かかると見込まれる費用\n\n次回：資金は届きましたか？\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "資金は届きましたか？",
+        "EscapeHub のブリッジ履歴で送金を見つけ、ステータスと受取先ネットワークの残高を確認します。",
+        "EscapeHub のブリッジで資金を送りましたか？\n• 履歴（「History」）を開き、送金を探します。\n• 「Delivered」（到着済み）と表示されているか確認します。\n• 再送する前に、受取先ネットワークの残高を確認します。\n\n次回：資金の移動と購入の違い。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1763,6 +1798,11 @@ const fileLocales = {
         "보내기 전에 확인하기",
         "EscapeHub 브리지에서 보낼 금액, 예상 및 최소 수령액, 예상 수수료를 확인하세요.",
         "EscapeHub에서 ‘Bridge’를 누르기 전에 확인하세요.\n• 보내는 금액: 전송할 금액\n• 받는 금액 · 예상: 받을 것으로 예상되는 금액\n• 최소 수령액: 미리보기에 표시된 최소 금액\n• 예상 수수료: 들 것으로 예상되는 비용\n\n다음은 자금이 도착했는지 확인하는 방법입니다.\n\n#TheEscapeFiles"
+      ],
+      "044": [
+        "자금이 도착했나요?",
+        "EscapeHub 브리지 기록에서 전송을 찾고, 상태와 받는 네트워크의 잔액을 확인하세요.",
+        "EscapeHub 브리지로 자금을 보냈나요?\n• 기록(‘History’)을 열고 내 전송 내역을 찾으세요.\n• ‘Delivered’(도착 완료)라고 표시되는지 확인하세요.\n• 다시 보내기 전에 받는 네트워크의 잔액을 확인하세요.\n\n다음은 자금 이동과 구매의 차이입니다.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {

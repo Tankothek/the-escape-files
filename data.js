@@ -69,7 +69,8 @@ const FILES = [
  {...e(40,8,'2026-11-27',"What is token vesting?","Vesting sets when some of a project’s tokens become available. The team behind $ZDX has outlined a tool for setting that schedule.",['utility','development'],'published','zdxVesting'), x:'https://x.com/Tankothek/status/2126360416393810365', cover:'file-040.webp'},
  {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp'},
  {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp'},
- {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp'}
+ {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp'},
+ {...e(44,9,'2026-12-03',"Did your funds arrive?","Find the transfer in EscapeHub’s bridge history and check its status and the balance on the receiving network.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2128534728575697197', cover:'file-044.webp'}
 ];
 
 const SOURCES = {
@@ -178,7 +179,18 @@ Object.assign(files.find(file => file.id === '043'), {
   original: true
 });
 
+Object.assign(files.find(file => file.id === '044'), {
+  title: "Did your funds arrive?",
+  body: "Sent funds with EscapeHub’s bridge?\n• Open History and find your transfer.\n• Check if it says “Delivered.”\n• Check your balance on the receiving network before sending again.\n\nNext: moving funds vs. making a purchase.\n\n#TheEscapeFiles",
+  original: true
+});
+
 const germanFiles = {
+  "044": [
+    "Ist dein Guthaben angekommen?",
+    "Suche die Übertragung im Verlauf der EscapeHub-Bridge und prüfe ihren Status sowie dein Guthaben im Zielnetzwerk.",
+    "Du hast Guthaben mit der EscapeHub-Bridge verschoben?\n• Öffne den Verlauf („History“) und suche deine Übertragung.\n• Prüfe, ob dort „Delivered“ (zugestellt) steht.\n• Kontrolliere vor dem erneuten Senden dein Guthaben im Zielnetzwerk.\n\nAls Nächstes: Guthaben verschieben oder etwas kaufen?\n\n#TheEscapeFiles"
+  ],
   "043": [
     "Vor dem Senden prüfen",
     "Prüfe in der EscapeHub-Bridge den Sendebetrag, den geschätzten und den minimalen Empfangsbetrag sowie die geschätzten Gebühren.",
