@@ -4,15 +4,15 @@ A static visual library for GitHub Pages. No build step or backend required.
 
 ## Content
 
-30 archive entries across six topic weeks, imported from the earlier Escape Files website package dated 11 November 2026. Includes the 25 X post links supplied in that archive, official source links, and known Paragraph article links. Files 006–011 additionally include original full text and covers from the user's Week 02 package. Titles 007 and 009 were resolved from those originals. Published covers for 001–005, 012–030 were recovered from Tankothek’s original X posts.
+The archive is maintained in `data.js`. As of 3 December 2026 it contains 44 Files across nine topic weeks; Files 001–044 have published covers and share pages. New Files are added as they are published, with original text where available and editorial summaries otherwise.
 
-Original editions, editorial summaries, documented information and open questions are distinguished. Published/planned/review statuses reflect the imported archive date, not a live synchronization with X. Official fees and whitelist documentation checked 12 November 2026.
+Original editions, editorial summaries, documented information and open questions are distinguished. Published/planned/review statuses are editorially maintained, not a live synchronization with X. Official fees and whitelist documentation checked 12 November 2026.
 
 ## Features
 
-Search, topic/week/status filters, sort order, local saved files, direct file links such as `#file-007`, modal reading view, six-week index, Knowledge Base and open questions. Responsive layouts and reduced-motion preference support.
+Search, topic/week/status filters, sort order, local saved files, direct file links such as `#file-007`, modal reading view, weekly index, Knowledge Base and open questions. Responsive layouts and reduced-motion preference support.
 
-The homepage and navigation support ten languages. Archive controls and indexed File text support English and German. Original covers retain their embedded text.
+The homepage and navigation support ten languages. Archive controls and File summaries support all ten languages; complete translated texts are shown where provided. Original covers retain their embedded text.
 
 ## Hosting
 
@@ -20,11 +20,15 @@ Publish the repository root from the main branch using GitHub Pages. All files, 
 
 ## Maintenance
 
-Archive content and sources live in data.js. FILES defines the original index, WEEKS the weekly reading paths, SOURCES official references and originalEditions the six full original texts. Each edition has a unique three-digit ID. Add original covers and update the mapping when new originals become available. Review archive statuses against original publications before changing them. Knowledge Base text is in index.html with a source-check date. Never invent missing titles or links.
+Archive content and sources live in `data.js`: `FILES` is the canonical archive, `WEEKS` contains weekly article metadata, and `SOURCES` contains official references. Each edition has a unique three-digit derived ID. Add the published File, cover, thumbnail, German text (`germanFiles`) and translations (`file-locales.js`). Add the weekly Paragraph title, URL and cover only after publication. The three newest published Files are selected automatically. Never invent missing titles or links.
 
 ## File share previews
 
 Run `node tools/build-file-share.mjs` on macOS after adding a published File or updating its English title, summary, or cover. The generator uses Swift and the original covers to prepare a public link and a wide JPEG for each File under `file/<id>/`. Include the generated pages, images, and `share-files.js` with the archive update. Files awaiting a generated preview use their existing reader links.
+
+## Consistency checks
+
+Run `node tools/check-archive.mjs` before publishing. The same check runs on GitHub Actions for pushes and pull requests. It validates IDs, metadata, translations, image paths, share pages and article references without external network access. Pending weekly articles may have a null URL.
 
 ## Privacy
 

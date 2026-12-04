@@ -132,13 +132,15 @@ const formatFileDate = date => new Intl.DateTimeFormat(
 ).format(new Date(date));
 function fileText(file, language = archiveLanguage) {
   if (language === 'de') {
-    const [title, topic, body] = germanFiles[file.id];
+    const translated = germanFiles[file.id];
+    if (!translated) return file;
+    const [title, topic, body = topic] = translated;
     return {title, topic, body, original: file.original};
   }
   const translated = fileLocales[language]?.files[file.id];
   if (translated) {
-    const [title, topic] = translated;
-    return {title, topic, body: topic, original: false};
+    const [title, topic, body = topic] = translated;
+    return {title, topic, body, original: false};
   }
   return file;
 }
