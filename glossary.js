@@ -384,6 +384,12 @@ const archiveGlossaryTerms = [
     "id": "bridge-delivered",
     "file": "044",
     "week": 9
+  },
+  {
+    "english": "Token trade",
+    "id": "token-trade",
+    "file": "045",
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -531,6 +537,10 @@ const archiveGlossaryTranslations = {
     [
       "Delivered",
       "The label EscapeHub shows when the bridge reports that the transfer has reached the destination network. Check your balance on that network to see the funds there."
+    ],
+    [
+      "Token trade",
+      "An exchange in which you use one asset to buy another. In the example, the bridge moves your funds to the receiving network. A separate trade from the token’s page buys the token."
     ]
   ],
   "de": [
@@ -677,6 +687,10 @@ const archiveGlossaryTranslations = {
     [
       "Zugestellt",
       "So kennzeichnet EscapeHub eine Übertragung, die laut Bridge das Zielnetzwerk erreicht hat. Dort kannst du im Guthaben nachsehen, ob der Betrag sichtbar ist."
+    ],
+    [
+      "Token-Handel",
+      "Bei einem Handel setzt du einen Vermögenswert ein, um einen anderen zu kaufen. Im Beispiel bringt die Bridge dein Guthaben ins Zielnetzwerk. Den Token kaufst du in einem eigenen Schritt auf seiner Seite."
     ]
   ],
   "es": [
@@ -823,6 +837,10 @@ const archiveGlossaryTranslations = {
     [
       "Entregado",
       "La etiqueta que muestra EscapeHub cuando el puente informa de que la transferencia ha llegado a la red de destino. Consulta tu saldo en esa red para ver los fondos."
+    ],
+    [
+      "Operación con tokens",
+      "Un intercambio en el que usas un activo para comprar otro. En el ejemplo, el puente lleva tus fondos a la red de destino. El token se compra en una operación aparte desde su página."
     ]
   ],
   "fr": [
@@ -969,6 +987,10 @@ const archiveGlossaryTranslations = {
     [
       "Livré",
       "Le statut qu’affiche EscapeHub lorsque le pont indique que le transfert a atteint le réseau de destination. Consultez votre solde sur ce réseau pour y voir les fonds."
+    ],
+    [
+      "Échange de tokens",
+      "Une opération dans laquelle on utilise un actif pour en acheter un autre. Dans l’exemple, le pont transfère les fonds vers le réseau de destination. Le token s’achète séparément depuis sa page."
     ]
   ],
   "pt": [
@@ -1115,6 +1137,10 @@ const archiveGlossaryTranslations = {
     [
       "Entregue",
       "O status que a EscapeHub mostra quando a ponte informa que a transferência chegou à rede de destino. Consulte seu saldo nessa rede para ver os fundos."
+    ],
+    [
+      "Negociação de tokens",
+      "Uma troca em que você usa um ativo para comprar outro. No exemplo, a ponte leva os fundos à rede de destino. A compra do token é feita separadamente na página dele."
     ]
   ],
   "tr": [
@@ -1261,6 +1287,10 @@ const archiveGlossaryTranslations = {
     [
       "Teslim edildi",
       "Köprü aktarımın hedef ağa ulaştığını bildirdiğinde EscapeHub’ın gösterdiği durum. Parayı görmek için o ağdaki bakiyenizi kontrol edin."
+    ],
+    [
+      "Token alım satımı",
+      "Bir varlığı kullanarak başka bir varlık satın alma işlemi. Örnekte köprü paranızı hedef ağa taşır. Token, kendi sayfasından başlatılan ayrı bir işlemle alınır."
     ]
   ],
   "ru": [
@@ -1407,6 +1437,10 @@ const archiveGlossaryTranslations = {
     [
       "Доставлено",
       "Статус, который EscapeHub показывает, когда мост сообщает о поступлении перевода в сеть назначения. Проверьте баланс в этой сети, чтобы увидеть средства."
+    ],
+    [
+      "Сделка с токеном",
+      "Обмен, при котором один актив используется для покупки другого. В примере мост переводит средства в сеть назначения. Токен покупают отдельной сделкой на его странице."
     ]
   ],
   "zh-CN": [
@@ -1553,6 +1587,10 @@ const archiveGlossaryTranslations = {
     [
       "已送达",
       "跨链桥报告转账已到达目标网络时，EscapeHub 会显示这个状态。要查看资金，请检查该网络上的余额。"
+    ],
+    [
+      "代币交易",
+      "用一种资产购买另一种资产的操作。示例中，跨链桥把资金转到目标网络。购买代币需要在该代币的页面单独交易。"
     ]
   ],
   "ja": [
@@ -1699,6 +1737,10 @@ const archiveGlossaryTranslations = {
     [
       "到着済み",
       "資金が受取先ネットワークに届いたとブリッジが報告したときに、EscapeHub が表示する状態です。そのネットワークの残高で資金を確認できます。"
+    ],
+    [
+      "トークン取引",
+      "ある資産を使って別の資産を買うことです。この例ではブリッジで資金を受取先のネットワークに移します。トークンは、そのページから別の取引で購入します。"
     ]
   ],
   "ko": [
@@ -1845,6 +1887,10 @@ const archiveGlossaryTranslations = {
     [
       "도착 완료",
       "브리지가 대상 네트워크에 전송이 도착했다고 보고하면 EscapeHub에 표시되는 상태입니다. 해당 네트워크의 잔액에서 자금을 확인할 수 있습니다."
+    ],
+    [
+      "토큰 거래",
+      "한 자산으로 다른 자산을 사는 교환입니다. 예시에서 브리지는 자금을 받는 네트워크로 옮깁니다. 토큰은 해당 페이지에서 별도의 거래로 구매합니다."
     ]
   ]
 };

@@ -179,6 +179,11 @@ const fileLocales = {
         "¿Han llegado tus fondos?",
         "Busca la transferencia en el historial del puente de EscapeHub y comprueba su estado y el saldo en la red de destino.",
         "¿Has enviado fondos con el puente de EscapeHub?\n• Abre el historial («History») y busca tu transferencia.\n• Comprueba si aparece «Delivered» (entregado).\n• Antes de volver a enviar, revisa tu saldo en la red de destino.\n\nA continuación: mover fondos o hacer una compra.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "Mover fondos y comprar tokens",
+        "Tras usar el puente, los fondos pueden quedarse en la red de destino. La compra de un token se inicia por separado desde la página de ese token.",
+        "¿Han llegado tus fondos a través del puente de EscapeHub? Puedes dejarlos en esa red. Si quieres usarlos para comprar un token, inicia esa operación por separado desde la página del token.\n\nEl sábado: el puente paso a paso.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -411,6 +416,11 @@ const fileLocales = {
         "Vos fonds sont-ils arrivés ?",
         "Retrouvez le transfert dans l’historique du pont d’EscapeHub et vérifiez son statut ainsi que votre solde sur le réseau de destination.",
         "Vous avez envoyé des fonds avec le pont d’EscapeHub ?\n• Ouvrez l’historique (« History ») et retrouvez votre transfert.\n• Vérifiez si le statut indique « Delivered » (livré).\n• Consultez votre solde sur le réseau de destination avant de renvoyer des fonds.\n\nEnsuite : déplacer des fonds ou effectuer un achat.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "Transférer des fonds et acheter des tokens",
+        "Après le transfert, les fonds peuvent rester sur le réseau de destination. L’achat d’un token se lance séparément depuis sa page.",
+        "Vos fonds sont arrivés via le pont d’EscapeHub ? Vous pouvez les laisser sur ce réseau. Si vous voulez acheter un token avec ces fonds, lancez cette opération séparément depuis la page du token.\n\nSamedi : le pont, étape par étape.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -643,6 +653,11 @@ const fileLocales = {
         "Seus fundos chegaram?",
         "Encontre a transferência no histórico da ponte da EscapeHub e confira seu status e o saldo na rede de destino.",
         "Enviou fundos pela ponte da EscapeHub?\n• Abra o histórico («History») e localize a transferência.\n• Confira se aparece «Delivered» (entregue).\n• Antes de enviar de novo, confira seu saldo na rede de destino.\n\nA seguir: mover fundos ou fazer uma compra.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "Mover fundos e comprar tokens",
+        "Depois da transferência pela ponte, os fundos podem ficar na rede de destino. A compra de um token é iniciada separadamente na página dele.",
+        "Seus fundos chegaram pela ponte da EscapeHub? Você pode deixá-los nessa rede. Se quiser usá-los para comprar um token, inicie essa operação separadamente na página do token.\n\nSábado: a ponte, passo a passo.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -875,6 +890,11 @@ const fileLocales = {
         "Paranız ulaştı mı?",
         "EscapeHub köprüsünün geçmişinde aktarımı bulun, durumunu ve hedef ağdaki bakiyenizi kontrol edin.",
         "EscapeHub köprüsüyle para gönderdiniz mi?\n• Geçmişi (“History”) açın ve aktarımınızı bulun.\n• “Delivered” (teslim edildi) yazıp yazmadığını kontrol edin.\n• Yeniden göndermeden önce hedef ağdaki bakiyenizi kontrol edin.\n\nSırada: para aktarmak ile satın almak arasındaki fark.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "Para aktarma ve token satın alma",
+        "Köprüden aktarılan para hedef ağda kalabilir. Token satın almak için token sayfasından ayrı bir işlem başlatılır.",
+        "Paranız EscapeHub köprüsüyle ulaştı mı? Orada, o ağda bırakabilirsiniz. Bu parayla token satın almak isterseniz token sayfasından ayrı bir işlem başlatın.\n\nCumartesi: adım adım köprü kullanımı.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1107,6 +1127,11 @@ const fileLocales = {
         "Ваши средства поступили?",
         "Найдите перевод в истории моста EscapeHub и проверьте его статус и свой баланс в сети назначения.",
         "Отправили средства через мост EscapeHub?\n• Откройте историю («History») и найдите свой перевод.\n• Проверьте, указан ли статус «Delivered» (доставлено).\n• Прежде чем отправлять снова, проверьте баланс в сети назначения.\n\nДалее: чем перевод средств отличается от покупки.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "Перевод средств и покупка токенов",
+        "После перевода через мост средства могут остаться в сети назначения. Покупка токена оформляется отдельно на его странице.",
+        "Ваши средства поступили через мост EscapeHub? Их можно оставить в этой сети. Если хотите купить на них токен, начните отдельную сделку на странице этого токена.\n\nВ субботу: как пользоваться мостом шаг за шагом.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1339,6 +1364,11 @@ const fileLocales = {
         "你的资金到账了吗？",
         "在 EscapeHub 跨链桥的历史记录中找到转账，查看其状态和目标网络上的余额。",
         "通过 EscapeHub 跨链桥转出了资金？\n• 打开历史记录（“History”），找到你的转账。\n• 查看状态是否显示“Delivered”（已送达）。\n• 再次发送前，先查看目标网络上的余额。\n\n下期：转移资金和购买有什么区别？\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "转移资金与购买代币",
+        "通过跨链桥转账后，资金可以留在目标网络。购买代币时，需要在该代币的页面单独发起交易。",
+        "资金已通过 EscapeHub 跨链桥到账？你可以把它留在该网络上。如果想用这笔资金购买某个代币，需要在该代币的页面单独发起一笔交易。\n\n周六：跨链桥分步指南。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1571,6 +1601,11 @@ const fileLocales = {
         "資金は届きましたか？",
         "EscapeHub のブリッジ履歴で送金を見つけ、ステータスと受取先ネットワークの残高を確認します。",
         "EscapeHub のブリッジで資金を送りましたか？\n• 履歴（「History」）を開き、送金を探します。\n• 「Delivered」（到着済み）と表示されているか確認します。\n• 再送する前に、受取先ネットワークの残高を確認します。\n\n次回：資金の移動と購入の違い。\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "資金の移動とトークンの購入",
+        "ブリッジで移した資金は受取先のネットワークに置いておけます。トークンの購入は、そのトークンのページから別の取引として始めます。",
+        "EscapeHub のブリッジで資金が届きましたか？そのネットワークに置いたままにできます。その資金でトークンを買う場合は、そのトークンのページから別の取引を始めます。\n\n土曜日：ブリッジの使い方を順に紹介します。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1803,6 +1838,11 @@ const fileLocales = {
         "자금이 도착했나요?",
         "EscapeHub 브리지 기록에서 전송을 찾고, 상태와 받는 네트워크의 잔액을 확인하세요.",
         "EscapeHub 브리지로 자금을 보냈나요?\n• 기록(‘History’)을 열고 내 전송 내역을 찾으세요.\n• ‘Delivered’(도착 완료)라고 표시되는지 확인하세요.\n• 다시 보내기 전에 받는 네트워크의 잔액을 확인하세요.\n\n다음은 자금 이동과 구매의 차이입니다.\n\n#TheEscapeFiles"
+      ],
+      "045": [
+        "자금 이동과 토큰 구매",
+        "브리지로 옮긴 자금은 받는 네트워크에 그대로 둘 수 있습니다. 토큰을 구매하려면 해당 토큰 페이지에서 별도의 거래를 시작합니다.",
+        "EscapeHub 브리지로 자금이 도착했나요? 그 네트워크에 그대로 둘 수 있습니다. 그 자금으로 토큰을 사고 싶다면 해당 토큰 페이지에서 별도의 거래를 시작하세요.\n\n토요일에는 브리지 사용법을 단계별로 살펴봅니다.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {

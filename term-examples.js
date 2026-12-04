@@ -196,6 +196,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Still in progress","Marked as delivered"],
       ["Example: transfer to Ethereum","The history has not confirmed arrival yet.","The bridge reports arrival. Check your balance on Ethereum."]
+    ],
+    'token-trade': [
+      ["Keep asset A","Trade A for B"],
+      ["Fictional example after bridging","Your wallet still holds asset A on the receiving network.","After the trade, your wallet holds the purchased asset B on that network."]
     ]
   },
   de: {
@@ -395,6 +399,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Noch in Bearbeitung","Als zugestellt markiert"],
       ["Beispiel: Übertragung nach Ethereum","Der Verlauf zeigt noch keine bestätigte Ankunft.","Die Bridge meldet die Ankunft. Prüfe dein Guthaben auf Ethereum."]
+    ],
+    'token-trade': [
+      ["Guthaben A behalten","A gegen B tauschen"],
+      ["Fiktives Beispiel nach der Übertragung","In deiner Wallet liegt weiterhin Guthaben A im Zielnetzwerk.","Nach dem Tausch liegt der gekaufte Vermögenswert B in deiner Wallet im Zielnetzwerk."]
     ]
   },
   es: {
@@ -594,6 +602,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Aún en curso","Marcada como entregada"],
       ["Ejemplo: transferencia a Ethereum","El historial aún no confirma la llegada.","El puente informa de la llegada. Consulta tu saldo en Ethereum."]
+    ],
+    'token-trade': [
+      ["Conservar el activo A","Cambiar A por B"],
+      ["Ejemplo ficticio tras usar el puente","Tu cartera sigue teniendo el activo A en la red de destino.","Tras el intercambio, tu cartera tiene el activo B comprado en esa red."]
     ]
   },
   fr: {
@@ -793,6 +805,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Toujours en cours","Indiqué comme livré"],
       ["Exemple : transfert vers Ethereum","L’historique ne confirme pas encore l’arrivée.","Le pont signale l’arrivée. Consultez votre solde sur Ethereum."]
+    ],
+    'token-trade': [
+      ["Garder l’actif A","Échanger A contre B"],
+      ["Exemple fictif après le transfert","Votre portefeuille détient toujours l’actif A sur le réseau de destination.","Après l’échange, votre portefeuille détient l’actif B acheté sur ce réseau."]
     ]
   },
   pt: {
@@ -992,6 +1008,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Ainda em andamento","Marcada como entregue"],
       ["Exemplo: transferência para o Ethereum","O histórico ainda não confirma a chegada.","A ponte informa a chegada. Confira seu saldo no Ethereum."]
+    ],
+    'token-trade': [
+      ["Manter o ativo A","Trocar A por B"],
+      ["Exemplo fictício após a transferência","Sua carteira ainda tem o ativo A na rede de destino.","Após a troca, sua carteira tem o ativo B comprado nessa rede."]
     ]
   },
   tr: {
@@ -1191,6 +1211,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Hâlâ sürüyor","Teslim edildi olarak işaretlendi"],
       ["Örnek: Ethereum ağına aktarım","Geçmişte henüz varış onayı görünmüyor.","Köprü varışı bildiriyor. Ethereum ağındaki bakiyenizi kontrol edin."]
+    ],
+    'token-trade': [
+      ["A varlığını tut","A’yı B ile takas et"],
+      ["Aktarımdan sonra kurgusal örnek","Cüzdanınız A varlığını hedef ağda tutmaya devam eder.","Takastan sonra satın aldığınız B varlığı o ağdaki cüzdanınızda görünür."]
     ]
   },
   ru: {
@@ -1390,6 +1414,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["Ещё выполняется","Отмечен как доставленный"],
       ["Пример: перевод в Ethereum","История пока не подтверждает поступление.","Мост сообщает о поступлении. Проверьте баланс в сети Ethereum."]
+    ],
+    'token-trade': [
+      ["Оставить актив A","Обменять A на B"],
+      ["Условный пример после перевода","В кошельке по-прежнему находится актив A в сети назначения.","После обмена в кошельке появляется купленный актив B в этой сети."]
     ]
   },
   'zh-CN': {
@@ -1589,6 +1617,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["仍在处理中","标记为已送达"],
       ["示例：转账到 Ethereum","历史记录尚未确认到账。","跨链桥报告已送达。请查看 Ethereum 上的余额。"]
+    ],
+    'token-trade': [
+      ["保留资产 A","用 A 换取 B"],
+      ["跨链后的虚构示例","钱包在目标网络上仍持有资产 A。","交易后，钱包在该网络上持有购得的资产 B。"]
     ]
   },
   ja: {
@@ -1788,6 +1820,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["まだ処理中","到着済みと表示"],
       ["例：Ethereum への送金","履歴ではまだ到着が確認されていません。","ブリッジが到着を報告しています。Ethereum の残高を確認してください。"]
+    ],
+    'token-trade': [
+      ["資産 A をそのまま持つ","A を B に交換する"],
+      ["ブリッジ後の架空の例","受取先のネットワークで、ウォレットに資産 A が残ります。","交換後、そのネットワークのウォレットに購入した資産 B が入ります。"]
     ]
   },
   ko: {
@@ -1987,6 +2023,10 @@ const termExampleTranslations = {
     'bridge-delivered': [
       ["아직 진행 중","도착 완료로 표시"],
       ["예시: Ethereum으로 전송","기록에서 아직 도착이 확인되지 않았습니다.","브리지가 도착을 보고했습니다. Ethereum 잔액을 확인하세요."]
+    ],
+    'token-trade': [
+      ["자산 A 보유하기","A를 B로 교환하기"],
+      ["브리지 전송 후 가상 예시","지갑에는 받는 네트워크의 자산 A가 그대로 남습니다.","거래 후에는 해당 네트워크의 지갑에 구매한 자산 B가 들어옵니다."]
     ]
   }
 };

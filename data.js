@@ -70,7 +70,8 @@ const FILES = [
  {...e(41,9,'2026-11-30',"What is a crypto bridge?","A crypto bridge moves funds between supported networks. EscapeHub’s bridge works in the browser and on Android.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127447567600427393', cover:'file-041.webp', body: "Your funds are on one crypto network, but the app you need is on another. What now?\n\nEscapeHub’s bridge moves funds between supported networks. It works in your browser or on Android.\n\nNext: choosing the right network.\n\n#TheEscapeFiles", original: true},
  {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp', body: "In this EscapeHub bridge example, both fields say ETH. Look at the network name below: “You send” shows Base, and “You receive” shows Ethereum. Check both before sending.\n\nNext: reading the estimate.\n\n#TheEscapeFiles", original: true},
  {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp', body: "Before you tap “Bridge” in EscapeHub, check:\n• You send: amount going out\n• You receive · estimate: expected amount\n• Min. received: minimum in the preview\n• Estimated fees: expected cost\n\nNext: did your funds arrive?\n\n#TheEscapeFiles", original: true},
- {...e(44,9,'2026-12-03',"Did your funds arrive?","Find the transfer in EscapeHub’s bridge history and check its status and the balance on the receiving network.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2128534728575697197', cover:'file-044.webp', body: "Sent funds with EscapeHub’s bridge?\n• Open History and find your transfer.\n• Check if it says “Delivered.”\n• Check your balance on the receiving network before sending again.\n\nNext: moving funds vs. making a purchase.\n\n#TheEscapeFiles", original: true}
+ {...e(44,9,'2026-12-03',"Did your funds arrive?","Find the transfer in EscapeHub’s bridge history and check its status and the balance on the receiving network.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2128534728575697197', cover:'file-044.webp', body: "Sent funds with EscapeHub’s bridge?\n• Open History and find your transfer.\n• Check if it says “Delivered.”\n• Check your balance on the receiving network before sending again.\n\nNext: moving funds vs. making a purchase.\n\n#TheEscapeFiles", original: true},
+ {...e(45,9,'2026-12-04',"Moving isn’t buying.","After bridging, the funds can stay on the receiving network. Buying a token starts a separate trade from that token’s page.",['multichain','networks','trading'],'published','home'), x:'https://x.com/Tankothek/status/2128897121105629556', cover:'file-045.webp', body: "Funds arrived via EscapeHub’s bridge? You can leave them on that network. If you want to buy a token with those funds, that’s a separate trade you start from its page.\n\nSaturday: the bridge, step by step.\n\n#TheEscapeFiles", original: true}
 ];
 
 const SOURCES = {
@@ -107,6 +108,11 @@ const files = FILES.map(f => {
 });
 
 const germanFiles = {
+  "045": [
+    "Guthaben verschieben und Token kaufen",
+    "Nach der Übertragung kann das Guthaben im Zielnetzwerk bleiben. Einen Token kaufst du separat auf seiner Seite.",
+    "Dein Guthaben ist über die EscapeHub-Bridge angekommen? Du kannst es in diesem Netzwerk lassen. Wenn du damit einen Token kaufen willst, startest du den Kauf separat auf der Seite des Tokens.\n\nAm Samstag: die Bridge Schritt für Schritt.\n\n#TheEscapeFiles"
+  ],
   "044": [
     "Ist dein Guthaben angekommen?",
     "Suche die Übertragung im Verlauf der EscapeHub-Bridge und prüfe ihren Status sowie dein Guthaben im Zielnetzwerk.",
