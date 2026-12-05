@@ -390,6 +390,24 @@ const archiveGlossaryTerms = [
     "id": "token-trade",
     "file": "045",
     "week": 9
+  },
+  {
+    "english": "Source and destination networks",
+    "id": "bridge-networks",
+    "file": "042",
+    "week": 9
+  },
+  {
+    "english": "Bridge quote",
+    "id": "bridge-quote",
+    "file": "043",
+    "week": 9
+  },
+  {
+    "english": "Beta version",
+    "id": "beta-version",
+    "file": null,
+    "week": 9
   }
 ];
 const archiveGlossaryTranslations = {
@@ -541,6 +559,18 @@ const archiveGlossaryTranslations = {
     [
       "Token trade",
       "An exchange in which you use one asset to buy another. In the example, the bridge moves your funds to the receiving network. A separate trade from the token’s page buys the token."
+    ],
+    [
+      "Source and destination networks",
+      "The source network is where the funds start. The destination network is where they are supposed to arrive."
+    ],
+    [
+      "Bridge quote",
+      "The bridge’s proposed terms for a specific transfer. The preview can show the expected amount, the minimum amount and estimated fees."
+    ],
+    [
+      "Beta version",
+      "A version of an app that people can try while it is still being tested. Their feedback helps the team find what needs fixing before wider release."
     ]
   ],
   "de": [
@@ -691,6 +721,18 @@ const archiveGlossaryTranslations = {
     [
       "Token-Handel",
       "Bei einem Handel setzt du einen Vermögenswert ein, um einen anderen zu kaufen. Im Beispiel bringt die Bridge dein Guthaben ins Zielnetzwerk. Den Token kaufst du in einem eigenen Schritt auf seiner Seite."
+    ],
+    [
+      "Start- und Zielnetzwerk",
+      "Im Startnetzwerk liegt das Guthaben vor der Übertragung. Im Zielnetzwerk soll es ankommen."
+    ],
+    [
+      "Bridge-Angebot",
+      "Die von der Bridge angezeigten Bedingungen für eine konkrete Übertragung. Die Vorschau kann den erwarteten Betrag, den Mindestbetrag und die geschätzten Gebühren zeigen."
+    ],
+    [
+      "Beta-Version",
+      "Eine App-Version, die man während der Testphase ausprobieren kann. Rückmeldungen helfen dem Team dabei, Fehler vor einer breiteren Veröffentlichung zu finden."
     ]
   ],
   "es": [
@@ -841,6 +883,18 @@ const archiveGlossaryTranslations = {
     [
       "Operación con tokens",
       "Un intercambio en el que usas un activo para comprar otro. En el ejemplo, el puente lleva tus fondos a la red de destino. El token se compra en una operación aparte desde su página."
+    ],
+    [
+      "Red de origen y red de destino",
+      "La red de origen es donde están los fondos al principio. La red de destino es donde deben llegar."
+    ],
+    [
+      "Cotización del puente",
+      "Las condiciones que propone el puente para una transferencia concreta. La vista previa puede mostrar el importe esperado, el mínimo y las comisiones estimadas."
+    ],
+    [
+      "Versión beta",
+      "Una versión de la aplicación que se puede probar durante la fase de pruebas. Los comentarios ayudan al equipo a detectar fallos antes de un lanzamiento más amplio."
     ]
   ],
   "fr": [
@@ -991,6 +1045,18 @@ const archiveGlossaryTranslations = {
     [
       "Échange de tokens",
       "Une opération dans laquelle on utilise un actif pour en acheter un autre. Dans l’exemple, le pont transfère les fonds vers le réseau de destination. Le token s’achète séparément depuis sa page."
+    ],
+    [
+      "Réseaux de départ et de destination",
+      "Le réseau de départ est celui où se trouvent les fonds au début. Le réseau de destination est celui où ils doivent arriver."
+    ],
+    [
+      "Offre de transfert du pont",
+      "Les conditions proposées par le pont pour un transfert précis. L’aperçu peut indiquer le montant attendu, le minimum et les frais estimés."
+    ],
+    [
+      "Version bêta",
+      "Une version de l’application que l’on peut essayer pendant les tests. Les retours aident l’équipe à repérer les problèmes avant une diffusion plus large."
     ]
   ],
   "pt": [
@@ -1141,6 +1207,18 @@ const archiveGlossaryTranslations = {
     [
       "Negociação de tokens",
       "Uma troca em que você usa um ativo para comprar outro. No exemplo, a ponte leva os fundos à rede de destino. A compra do token é feita separadamente na página dele."
+    ],
+    [
+      "Redes de origem e destino",
+      "A rede de origem é onde os fundos estão no início. A rede de destino é onde devem chegar."
+    ],
+    [
+      "Cotação da ponte",
+      "As condições propostas pela ponte para uma transferência específica. A prévia pode mostrar o valor esperado, o mínimo e as taxas estimadas."
+    ],
+    [
+      "Versão beta",
+      "Uma versão do aplicativo que pode ser experimentada durante os testes. O retorno dos usuários ajuda a equipe a identificar falhas antes de um lançamento mais amplo."
     ]
   ],
   "tr": [
@@ -1291,6 +1369,18 @@ const archiveGlossaryTranslations = {
     [
       "Token alım satımı",
       "Bir varlığı kullanarak başka bir varlık satın alma işlemi. Örnekte köprü paranızı hedef ağa taşır. Token, kendi sayfasından başlatılan ayrı bir işlemle alınır."
+    ],
+    [
+      "Kaynak ağ ve hedef ağ",
+      "Kaynak ağ, paranın başlangıçta bulunduğu ağdır. Hedef ağ, paranın ulaşması beklenen ağdır."
+    ],
+    [
+      "Köprü teklifi",
+      "Köprünün belirli bir aktarım için sunduğu koşullardır. Önizleme beklenen tutarı, asgari tutarı ve tahmini ücretleri gösterebilir."
+    ],
+    [
+      "Beta sürümü",
+      "Test aşamasında denenebilen uygulama sürümüdür. Geri bildirimler ekibin daha geniş yayından önce sorunları saptamasına yardımcı olur."
     ]
   ],
   "ru": [
@@ -1441,6 +1531,18 @@ const archiveGlossaryTranslations = {
     [
       "Сделка с токеном",
       "Обмен, при котором один актив используется для покупки другого. В примере мост переводит средства в сеть назначения. Токен покупают отдельной сделкой на его странице."
+    ],
+    [
+      "Сети отправления и назначения",
+      "В сети отправления средства находятся до перевода. В сеть назначения они должны поступить."
+    ],
+    [
+      "Предварительный расчёт моста",
+      "Условия, которые мост предлагает для конкретного перевода. В расчёте могут быть указаны ожидаемая и минимальная суммы, а также предполагаемые комиссии."
+    ],
+    [
+      "Бета-версия",
+      "Версия приложения, которую можно попробовать во время тестирования. Отзывы помогают команде найти ошибки до более широкого выпуска."
     ]
   ],
   "zh-CN": [
@@ -1591,6 +1693,18 @@ const archiveGlossaryTranslations = {
     [
       "代币交易",
       "用一种资产购买另一种资产的操作。示例中，跨链桥把资金转到目标网络。购买代币需要在该代币的页面单独交易。"
+    ],
+    [
+      "来源网络和目标网络",
+      "来源网络是资金原先所在的网络。目标网络是资金应该到达的网络。"
+    ],
+    [
+      "跨链报价",
+      "跨链桥为某笔转账给出的条件。预览可显示预计到账金额、最低到账金额和预估费用。"
+    ],
+    [
+      "测试版",
+      "应用在测试期间供人试用的版本。反馈能帮助团队在更广泛发布前找出问题。"
     ]
   ],
   "ja": [
@@ -1741,6 +1855,18 @@ const archiveGlossaryTranslations = {
     [
       "トークン取引",
       "ある資産を使って別の資産を買うことです。この例ではブリッジで資金を受取先のネットワークに移します。トークンは、そのページから別の取引で購入します。"
+    ],
+    [
+      "送信元と受取先のネットワーク",
+      "送信元は資金が最初にあるネットワークです。受取先は資金が届く予定のネットワークです。"
+    ],
+    [
+      "ブリッジの見積もり条件",
+      "特定の送金に対してブリッジが提示する条件です。受取見込み額、最低受取額、見積手数料などを確認できます。"
+    ],
+    [
+      "ベータ版",
+      "テスト中に試せるアプリのバージョンです。利用者の意見は、広く公開する前に問題を見つけるのに役立ちます。"
     ]
   ],
   "ko": [
@@ -1891,6 +2017,18 @@ const archiveGlossaryTranslations = {
     [
       "토큰 거래",
       "한 자산으로 다른 자산을 사는 교환입니다. 예시에서 브리지는 자금을 받는 네트워크로 옮깁니다. 토큰은 해당 페이지에서 별도의 거래로 구매합니다."
+    ],
+    [
+      "출발 네트워크와 도착 네트워크",
+      "출발 네트워크는 자금이 처음에 있는 곳입니다. 도착 네트워크는 자금이 도착할 곳입니다."
+    ],
+    [
+      "브리지 견적",
+      "브리지가 특정 전송에 제시하는 조건입니다. 미리보기에서 예상 수령액, 최소 수령액, 예상 수수료를 볼 수 있습니다."
+    ],
+    [
+      "베타 버전",
+      "테스트 단계에서 써 볼 수 있는 앱 버전입니다. 사용자 의견은 더 널리 공개하기 전에 문제를 찾는 데 도움이 됩니다."
     ]
   ]
 };

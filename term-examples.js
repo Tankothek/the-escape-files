@@ -200,6 +200,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Keep asset A","Trade A for B"],
       ["Fictional example after bridging","Your wallet still holds asset A on the receiving network.","After the trade, your wallet holds the purchased asset B on that network."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Which network receives the funds?","Ethereum receives them.","Base receives them."]
+    ],
+    'bridge-quote': [
+      ["Preview for 0.01 ETH","Preview for 0.02 ETH"],
+      ["Fictional quote on the same route","Estimated receipt: 0.0098 ETH.","Estimated receipt: 0.0197 ETH."]
+    ],
+    'beta-version': [
+      ["Try the beta","Open the public release"],
+      ["Fictional app test","You can test the new screen and report bugs.","You see the version currently released to everyone."]
     ]
   },
   de: {
@@ -403,6 +415,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Guthaben A behalten","A gegen B tauschen"],
       ["Fiktives Beispiel nach der Übertragung","In deiner Wallet liegt weiterhin Guthaben A im Zielnetzwerk.","Nach dem Tausch liegt der gekaufte Vermögenswert B in deiner Wallet im Zielnetzwerk."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Welches Netzwerk empfängt das Guthaben?","Es kommt auf Ethereum an.","Es kommt auf Base an."]
+    ],
+    'bridge-quote': [
+      ["Vorschau für 0,01 ETH","Vorschau für 0,02 ETH"],
+      ["Fiktives Angebot für dieselbe Route","Voraussichtlicher Empfang: 0,0098 ETH.","Voraussichtlicher Empfang: 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Beta ausprobieren","Öffentliche Version öffnen"],
+      ["Fiktiver App-Test","Du kannst die neue Ansicht ausprobieren und Fehler melden.","Du siehst die Version, die derzeit für alle veröffentlicht ist."]
     ]
   },
   es: {
@@ -606,6 +630,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Conservar el activo A","Cambiar A por B"],
       ["Ejemplo ficticio tras usar el puente","Tu cartera sigue teniendo el activo A en la red de destino.","Tras el intercambio, tu cartera tiene el activo B comprado en esa red."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["¿Qué red recibe los fondos?","Los recibe Ethereum.","Los recibe Base."]
+    ],
+    'bridge-quote': [
+      ["Vista previa para 0,01 ETH","Vista previa para 0,02 ETH"],
+      ["Cotización ficticia para la misma ruta","Importe esperado: 0,0098 ETH.","Importe esperado: 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Probar la beta","Abrir la versión pública"],
+      ["Prueba ficticia de una aplicación","Puedes probar la nueva pantalla e informar de fallos.","Ves la versión publicada para todo el mundo."]
     ]
   },
   fr: {
@@ -809,6 +845,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Garder l’actif A","Échanger A contre B"],
       ["Exemple fictif après le transfert","Votre portefeuille détient toujours l’actif A sur le réseau de destination.","Après l’échange, votre portefeuille détient l’actif B acheté sur ce réseau."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Quel réseau reçoit les fonds ?","Ethereum les reçoit.","Base les reçoit."]
+    ],
+    'bridge-quote': [
+      ["Aperçu pour 0,01 ETH","Aperçu pour 0,02 ETH"],
+      ["Offre fictive pour le même itinéraire","Montant attendu : 0,0098 ETH.","Montant attendu : 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Essayer la bêta","Ouvrir la version publique"],
+      ["Test fictif d’une application","Vous pouvez essayer le nouvel écran et signaler des bugs.","Vous voyez la version actuellement disponible pour tout le monde."]
     ]
   },
   pt: {
@@ -1012,6 +1060,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Manter o ativo A","Trocar A por B"],
       ["Exemplo fictício após a transferência","Sua carteira ainda tem o ativo A na rede de destino.","Após a troca, sua carteira tem o ativo B comprado nessa rede."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Qual rede recebe os fundos?","O Ethereum recebe os fundos.","A Base recebe os fundos."]
+    ],
+    'bridge-quote': [
+      ["Prévia para 0,01 ETH","Prévia para 0,02 ETH"],
+      ["Cotação fictícia para a mesma rota","Valor esperado: 0,0098 ETH.","Valor esperado: 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Experimentar a beta","Abrir a versão pública"],
+      ["Teste fictício de aplicativo","Você pode testar a nova tela e relatar falhas.","Você vê a versão atual disponível para todos."]
     ]
   },
   tr: {
@@ -1215,6 +1275,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["A varlığını tut","A’yı B ile takas et"],
       ["Aktarımdan sonra kurgusal örnek","Cüzdanınız A varlığını hedef ağda tutmaya devam eder.","Takastan sonra satın aldığınız B varlığı o ağdaki cüzdanınızda görünür."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Para hangi ağa ulaşır?","Ethereum ağına ulaşır.","Base ağına ulaşır."]
+    ],
+    'bridge-quote': [
+      ["0,01 ETH için önizleme","0,02 ETH için önizleme"],
+      ["Aynı rota için kurgusal teklif","Beklenen alım: 0,0098 ETH.","Beklenen alım: 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Beta sürümünü dene","Herkese açık sürümü aç"],
+      ["Kurgusal uygulama testi","Yeni ekranı deneyebilir ve sorun bildirebilirsiniz.","Şu anda herkese sunulan sürümü görürsünüz."]
     ]
   },
   ru: {
@@ -1418,6 +1490,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["Оставить актив A","Обменять A на B"],
       ["Условный пример после перевода","В кошельке по-прежнему находится актив A в сети назначения.","После обмена в кошельке появляется купленный актив B в этой сети."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["Какая сеть получит средства?","Средства поступят в Ethereum.","Средства поступят в Base."]
+    ],
+    'bridge-quote': [
+      ["Расчёт для 0,01 ETH","Расчёт для 0,02 ETH"],
+      ["Условный расчёт по одному маршруту","Ожидается 0,0098 ETH.","Ожидается 0,0197 ETH."]
+    ],
+    'beta-version': [
+      ["Попробовать бета-версию","Открыть общедоступную версию"],
+      ["Условный тест приложения","Можно проверить новый экран и сообщить об ошибках.","Показана версия, выпущенная для всех пользователей."]
     ]
   },
   'zh-CN': {
@@ -1621,6 +1705,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["保留资产 A","用 A 换取 B"],
       ["跨链后的虚构示例","钱包在目标网络上仍持有资产 A。","交易后，钱包在该网络上持有购得的资产 B。"]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["哪个网络接收资金？","Ethereum 接收资金。","Base 接收资金。"]
+    ],
+    'bridge-quote': [
+      ["预览 0.01 ETH","预览 0.02 ETH"],
+      ["同一路线的虚构报价","预计到账 0.0098 ETH。","预计到账 0.0197 ETH。"]
+    ],
+    'beta-version': [
+      ["试用测试版","打开公开版"],
+      ["虚构的应用测试","可以试用新界面并报告问题。","你看到的是当前向所有用户发布的版本。"]
     ]
   },
   ja: {
@@ -1824,6 +1920,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["資産 A をそのまま持つ","A を B に交換する"],
       ["ブリッジ後の架空の例","受取先のネットワークで、ウォレットに資産 A が残ります。","交換後、そのネットワークのウォレットに購入した資産 B が入ります。"]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["どのネットワークで受け取る？","Ethereum で受け取ります。","Base で受け取ります。"]
+    ],
+    'bridge-quote': [
+      ["0.01 ETH のプレビュー","0.02 ETH のプレビュー"],
+      ["同じ経路での架空の見積もり","受取見込みは 0.0098 ETH。","受取見込みは 0.0197 ETH。"]
+    ],
+    'beta-version': [
+      ["ベータ版を試す","一般公開版を開く"],
+      ["架空のアプリテスト","新しい画面を試して不具合を報告できます。","現在すべての利用者に公開されている版が表示されます。"]
     ]
   },
   ko: {
@@ -2027,6 +2135,18 @@ const termExampleTranslations = {
     'token-trade': [
       ["자산 A 보유하기","A를 B로 교환하기"],
       ["브리지 전송 후 가상 예시","지갑에는 받는 네트워크의 자산 A가 그대로 남습니다.","거래 후에는 해당 네트워크의 지갑에 구매한 자산 B가 들어옵니다."]
+    ],
+    'bridge-networks': [
+      ["Base → Ethereum","Ethereum → Base"],
+      ["어느 네트워크가 자금을 받나요?","Ethereum에서 받습니다.","Base에서 받습니다."]
+    ],
+    'bridge-quote': [
+      ["0.01 ETH 미리보기","0.02 ETH 미리보기"],
+      ["같은 경로의 가상 견적","예상 수령액은 0.0098 ETH입니다.","예상 수령액은 0.0197 ETH입니다."]
+    ],
+    'beta-version': [
+      ["베타 버전 사용해 보기","공개 버전 열기"],
+      ["가상의 앱 테스트","새 화면을 시험하고 오류를 알릴 수 있습니다.","현재 모두에게 공개된 버전이 표시됩니다."]
     ]
   }
 };
