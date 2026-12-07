@@ -184,6 +184,11 @@ const fileLocales = {
         "Mover fondos y comprar tokens",
         "Tras usar el puente, los fondos pueden quedarse en la red de destino. La compra de un token se inicia por separado desde la página de ese token.",
         "¿Han llegado tus fondos a través del puente de EscapeHub? Puedes dejarlos en esa red. Si quieres usarlos para comprar un token, inicia esa operación por separado desde la página del token.\n\nEl sábado: el puente paso a paso.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "¿Quién revisa el código?",
+        "En una auditoría de software, especialistas revisan una parte definida del software y documentan sus hallazgos en un informe.",
+        "¿Qué significa «audited» en EscapeHub? Especialistas revisan una parte concreta del software en busca de problemas y explican en un informe lo que encontraron.\n\nA continuación: qué revisó Hacken.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -233,7 +238,8 @@ const fileLocales = {
       "Semana de lanzamiento: primeros pasos",
       "Acceso oficial",
       "Proyecto destacado: $ZDX",
-      "Puentes cripto"
+      "Puentes cripto",
+      "Auditorías de software"
     ]
   },
   "fr": {
@@ -421,6 +427,11 @@ const fileLocales = {
         "Transférer des fonds et acheter des tokens",
         "Après le transfert, les fonds peuvent rester sur le réseau de destination. L’achat d’un token se lance séparément depuis sa page.",
         "Vos fonds sont arrivés via le pont d’EscapeHub ? Vous pouvez les laisser sur ce réseau. Si vous voulez acheter un token avec ces fonds, lancez cette opération séparément depuis la page du token.\n\nSamedi : le pont, étape par étape.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "Qui vérifie le code ?",
+        "Lors d’un audit logiciel, des spécialistes examinent une partie définie du logiciel et consignent leurs constats dans un rapport.",
+        "Que signifie « audited » pour EscapeHub ? Des spécialistes examinent une partie précise du logiciel à la recherche de problèmes et expliquent leurs constats dans un rapport.\n\nEnsuite : ce que Hacken a examiné.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -470,7 +481,8 @@ const fileLocales = {
       "Semaine de lancement : premiers pas",
       "Accès officiel",
       "Zoom sur le projet $ZDX",
-      "Ponts crypto"
+      "Ponts crypto",
+      "Audits logiciels"
     ]
   },
   "pt": {
@@ -658,6 +670,11 @@ const fileLocales = {
         "Mover fundos e comprar tokens",
         "Depois da transferência pela ponte, os fundos podem ficar na rede de destino. A compra de um token é iniciada separadamente na página dele.",
         "Seus fundos chegaram pela ponte da EscapeHub? Você pode deixá-los nessa rede. Se quiser usá-los para comprar um token, inicie essa operação separadamente na página do token.\n\nSábado: a ponte, passo a passo.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "Quem revisa o código?",
+        "Em uma auditoria de software, especialistas analisam uma parte definida do software e registram as conclusões em um relatório.",
+        "O que significa «audited» para a EscapeHub? Especialistas analisam uma parte específica do software em busca de problemas e explicam em um relatório o que encontraram.\n\nA seguir: o que a Hacken analisou.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -707,7 +724,8 @@ const fileLocales = {
       "Semana de lançamento: primeiros passos",
       "Acesso oficial",
       "Projeto em destaque: $ZDX",
-      "Pontes cripto"
+      "Pontes cripto",
+      "Auditorias de software"
     ]
   },
   "tr": {
@@ -895,6 +913,11 @@ const fileLocales = {
         "Para aktarma ve token satın alma",
         "Köprüden aktarılan para hedef ağda kalabilir. Token satın almak için token sayfasından ayrı bir işlem başlatılır.",
         "Paranız EscapeHub köprüsüyle ulaştı mı? Orada, o ağda bırakabilirsiniz. Bu parayla token satın almak isterseniz token sayfasından ayrı bir işlem başlatın.\n\nCumartesi: adım adım köprü kullanımı.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "Kodu kim inceler?",
+        "Yazılım denetiminde uzmanlar yazılımın belirli bir bölümünü inceler ve bulgularını rapora yazar.",
+        "EscapeHub için “audited” ne anlama geliyor? Uzmanlar, yazılımın belirli bir bölümünde sorun arar ve bulduklarını bir raporda açıklar.\n\nSırada: Hacken neleri inceledi?\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -944,7 +967,8 @@ const fileLocales = {
       "Lansman haftası: ilk adımlar",
       "Resmî erişim",
       "Proje incelemesi: $ZDX",
-      "Kripto köprüleri"
+      "Kripto köprüleri",
+      "Yazılım denetimleri"
     ]
   },
   "ru": {
@@ -1132,6 +1156,11 @@ const fileLocales = {
         "Перевод средств и покупка токенов",
         "После перевода через мост средства могут остаться в сети назначения. Покупка токена оформляется отдельно на его странице.",
         "Ваши средства поступили через мост EscapeHub? Их можно оставить в этой сети. Если хотите купить на них токен, начните отдельную сделку на странице этого токена.\n\nВ субботу: как пользоваться мостом шаг за шагом.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "Кто проверяет код?",
+        "Во время аудита специалисты проверяют определённую часть программы и описывают результаты в отчёте.",
+        "Что значит «audited» для EscapeHub? Специалисты проверяют определённую часть программы на наличие проблем и описывают в отчёте, что нашли.\n\nДалее: что проверила Hacken.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1181,7 +1210,8 @@ const fileLocales = {
       "Неделя запуска: первые шаги",
       "Официальный доступ",
       "Обзор проекта $ZDX",
-      "Криптомосты"
+      "Криптомосты",
+      "Аудиты программного обеспечения"
     ]
   },
   "zh-CN": {
@@ -1369,6 +1399,11 @@ const fileLocales = {
         "转移资金与购买代币",
         "通过跨链桥转账后，资金可以留在目标网络。购买代币时，需要在该代币的页面单独发起交易。",
         "资金已通过 EscapeHub 跨链桥到账？你可以把它留在该网络上。如果想用这笔资金购买某个代币，需要在该代币的页面单独发起一笔交易。\n\n周六：跨链桥分步指南。\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "谁来检查代码？",
+        "软件审计由专家检查软件的指定部分，并在报告中记录发现。",
+        "对 EscapeHub 来说，“audited”（经过审计）是什么意思？专家检查软件的某一部分是否存在问题，并在报告中说明他们的发现。\n\n下期：Hacken 检查了什么？\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1418,7 +1453,8 @@ const fileLocales = {
       "上线周：入门指南",
       "官方入口",
       "项目聚焦：$ZDX",
-      "跨链桥"
+      "跨链桥",
+      "软件审计"
     ]
   },
   "ja": {
@@ -1606,6 +1642,11 @@ const fileLocales = {
         "資金の移動とトークンの購入",
         "ブリッジで移した資金は受取先のネットワークに置いておけます。トークンの購入は、そのトークンのページから別の取引として始めます。",
         "EscapeHub のブリッジで資金が届きましたか？そのネットワークに置いたままにできます。その資金でトークンを買う場合は、そのトークンのページから別の取引を始めます。\n\n土曜日：ブリッジの使い方を順に紹介します。\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "誰がコードをチェックするのか？",
+        "ソフトウェア監査では、専門家が決められた範囲のソフトウェアを調べ、結果を報告書にまとめます。",
+        "EscapeHub にとって「audited」（監査済み）とはどういう意味でしょうか？ 専門家がソフトウェアの特定の部分に問題がないか調べ、見つけたことを報告書で説明します。\n\n次回は Hacken が何を調べたのかを紹介します。\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1655,7 +1696,8 @@ const fileLocales = {
       "ローンチ週：最初のステップ",
       "公式アクセス",
       "プロジェクト特集：$ZDX",
-      "暗号資産のブリッジ"
+      "暗号資産のブリッジ",
+      "ソフトウェア監査"
     ]
   },
   "ko": {
@@ -1843,6 +1885,11 @@ const fileLocales = {
         "자금 이동과 토큰 구매",
         "브리지로 옮긴 자금은 받는 네트워크에 그대로 둘 수 있습니다. 토큰을 구매하려면 해당 토큰 페이지에서 별도의 거래를 시작합니다.",
         "EscapeHub 브리지로 자금이 도착했나요? 그 네트워크에 그대로 둘 수 있습니다. 그 자금으로 토큰을 사고 싶다면 해당 토큰 페이지에서 별도의 거래를 시작하세요.\n\n토요일에는 브리지 사용법을 단계별로 살펴봅니다.\n\n#TheEscapeFiles"
+      ],
+      "046": [
+        "누가 코드를 검사하나요?",
+        "소프트웨어 감사에서는 전문가가 소프트웨어의 정해진 부분을 살피고 결과를 보고서에 기록합니다.",
+        "EscapeHub에서 ‘audited’(감사를 받음)는 무슨 뜻일까요? 전문가가 소프트웨어의 특정 부분에 문제가 있는지 검사하고, 발견한 내용을 보고서에서 설명합니다.\n\n다음은 Hacken이 무엇을 검사했는지 알아봅니다.\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1892,7 +1939,8 @@ const fileLocales = {
       "출시 주간: 첫걸음",
       "공식 접속 방법",
       "프로젝트 집중 조명: $ZDX",
-      "암호화폐 브리지"
+      "암호화폐 브리지",
+      "소프트웨어 감사"
     ]
   }
 };

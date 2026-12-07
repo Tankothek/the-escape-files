@@ -212,6 +212,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Try the beta","Open the public release"],
       ["Fictional app test","You can test the new screen and report bugs.","You see the version currently released to everyone."]
+    ],
+    'software-audit': [
+      ["Review payment code","Review sign-in code"],
+      ["Fictional review","The team checks the payment code for problems.","The team checks the sign-in code for problems."]
+    ],
+    'audit-report': [
+      ["Read the findings","Read the follow-up"],
+      ["Fictional audit report","The reviewers recorded an issue with how the app checks permissions.","The reviewers retested the fix and marked this issue resolved."]
     ]
   },
   de: {
@@ -427,6 +435,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Beta ausprobieren","Öffentliche Version öffnen"],
       ["Fiktiver App-Test","Du kannst die neue Ansicht ausprobieren und Fehler melden.","Du siehst die Version, die derzeit für alle veröffentlicht ist."]
+    ],
+    'software-audit': [
+      ["Zahlungscode prüfen","Anmeldecode prüfen"],
+      ["Fiktive Prüfung","Das Team sucht nach Problemen im Code für Zahlungen.","Das Team sucht nach Problemen im Code für die Anmeldung."]
+    ],
+    'audit-report': [
+      ["Feststellungen lesen","Nachprüfung lesen"],
+      ["Fiktiver Auditbericht","Die Prüfer haben ein Problem bei der Kontrolle von Berechtigungen festgehalten.","Die Prüfer haben die Korrektur getestet und das Problem als behoben markiert."]
     ]
   },
   es: {
@@ -642,6 +658,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Probar la beta","Abrir la versión pública"],
       ["Prueba ficticia de una aplicación","Puedes probar la nueva pantalla e informar de fallos.","Ves la versión publicada para todo el mundo."]
+    ],
+    'software-audit': [
+      ["Revisar el código de pagos","Revisar el código de inicio de sesión"],
+      ["Revisión ficticia","El equipo busca problemas en el código de pagos.","El equipo busca problemas en el código de inicio de sesión."]
+    ],
+    'audit-report': [
+      ["Leer los hallazgos","Leer la revisión posterior"],
+      ["Informe de auditoría ficticio","Los revisores detectaron un problema al comprobar los permisos.","Los revisores probaron la corrección y marcaron el problema como resuelto."]
     ]
   },
   fr: {
@@ -857,6 +881,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Essayer la bêta","Ouvrir la version publique"],
       ["Test fictif d’une application","Vous pouvez essayer le nouvel écran et signaler des bugs.","Vous voyez la version actuellement disponible pour tout le monde."]
+    ],
+    'software-audit': [
+      ["Examiner le code de paiement","Examiner le code de connexion"],
+      ["Examen fictif","L’équipe cherche des problèmes dans le code de paiement.","L’équipe cherche des problèmes dans le code de connexion."]
+    ],
+    'audit-report': [
+      ["Lire les constats","Lire la vérification suivante"],
+      ["Rapport d’audit fictif","Les spécialistes ont relevé un problème dans la vérification des autorisations.","Ils ont testé la correction et indiqué que le problème était résolu."]
     ]
   },
   pt: {
@@ -1072,6 +1104,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Experimentar a beta","Abrir a versão pública"],
       ["Teste fictício de aplicativo","Você pode testar a nova tela e relatar falhas.","Você vê a versão atual disponível para todos."]
+    ],
+    'software-audit': [
+      ["Analisar o código de pagamentos","Analisar o código de login"],
+      ["Revisão fictícia","A equipe procura problemas no código de pagamentos.","A equipe procura problemas no código de login."]
+    ],
+    'audit-report': [
+      ["Ler as constatações","Ler a nova verificação"],
+      ["Relatório de auditoria fictício","A equipe registrou um problema na verificação de permissões.","A equipe testou a correção e marcou o problema como resolvido."]
     ]
   },
   tr: {
@@ -1287,6 +1327,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Beta sürümünü dene","Herkese açık sürümü aç"],
       ["Kurgusal uygulama testi","Yeni ekranı deneyebilir ve sorun bildirebilirsiniz.","Şu anda herkese sunulan sürümü görürsünüz."]
+    ],
+    'software-audit': [
+      ["Ödeme kodunu incele","Oturum açma kodunu incele"],
+      ["Kurgusal inceleme","Ekip ödeme kodunda sorun arar.","Ekip oturum açma kodunda sorun arar."]
+    ],
+    'audit-report': [
+      ["Bulguları oku","Sonraki kontrolü oku"],
+      ["Kurgusal denetim raporu","Uzmanlar izin denetiminde bir sorun kaydetti.","Uzmanlar düzeltmeyi test etti ve sorunu çözüldü olarak işaretledi."]
     ]
   },
   ru: {
@@ -1502,6 +1550,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["Попробовать бета-версию","Открыть общедоступную версию"],
       ["Условный тест приложения","Можно проверить новый экран и сообщить об ошибках.","Показана версия, выпущенная для всех пользователей."]
+    ],
+    'software-audit': [
+      ["Проверить код платежей","Проверить код входа"],
+      ["Условная проверка","Команда ищет проблемы в коде платежей.","Команда ищет проблемы в коде входа."]
+    ],
+    'audit-report': [
+      ["Прочитать результаты","Прочитать итоги повторной проверки"],
+      ["Условный отчёт об аудите","Специалисты зафиксировали проблему при проверке разрешений.","Специалисты проверили исправление и отметили проблему как устранённую."]
     ]
   },
   'zh-CN': {
@@ -1717,6 +1773,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["试用测试版","打开公开版"],
       ["虚构的应用测试","可以试用新界面并报告问题。","你看到的是当前向所有用户发布的版本。"]
+    ],
+    'software-audit': [
+      ["检查支付代码","检查登录代码"],
+      ["虚构的审计示例","团队检查支付代码有没有问题。","团队检查登录代码有没有问题。"]
+    ],
+    'audit-report': [
+      ["阅读审计发现","阅读复查结果"],
+      ["虚构的审计报告","审计人员记录了权限检查中的一个问题。","审计人员测试了修复，并将该问题标记为已解决。"]
     ]
   },
   ja: {
@@ -1932,6 +1996,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["ベータ版を試す","一般公開版を開く"],
       ["架空のアプリテスト","新しい画面を試して不具合を報告できます。","現在すべての利用者に公開されている版が表示されます。"]
+    ],
+    'software-audit': [
+      ["決済コードを確認","ログインコードを確認"],
+      ["架空の監査","チームが決済コードの問題を探します。","チームがログインコードの問題を探します。"]
+    ],
+    'audit-report': [
+      ["指摘事項を読む","再確認の結果を読む"],
+      ["架空の監査報告書","権限の確認方法に問題があると記録されました。","修正を試し、その問題は解決済みと記録されました。"]
     ]
   },
   ko: {
@@ -2147,6 +2219,14 @@ const termExampleTranslations = {
     'beta-version': [
       ["베타 버전 사용해 보기","공개 버전 열기"],
       ["가상의 앱 테스트","새 화면을 시험하고 오류를 알릴 수 있습니다.","현재 모두에게 공개된 버전이 표시됩니다."]
+    ],
+    'software-audit': [
+      ["결제 코드 점검","로그인 코드 점검"],
+      ["가상의 감사","팀이 결제 코드에서 문제를 찾습니다.","팀이 로그인 코드에서 문제를 찾습니다."]
+    ],
+    'audit-report': [
+      ["발견 사항 읽기","재점검 결과 읽기"],
+      ["가상의 감사 보고서","점검자가 권한 확인 과정에서 문제를 기록했습니다.","점검자가 수정 사항을 시험하고 문제를 해결됨으로 표시했습니다."]
     ]
   }
 };

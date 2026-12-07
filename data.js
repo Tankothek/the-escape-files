@@ -7,7 +7,8 @@ const WEEKS = {
   6:{title:'Launch Week: First Steps',article:'Getting started with EscapeHub',articleUrl:'https://paragraph.com/@tankothek-2c2d/getting-started-with-escapehub', articleCover:'article-cover-getting-started-with-escapehub.jpg'},
   7:{title:'Official Access',article:'How to Get Help with EscapeHub',articleUrl:'https://paragraph.com/@tankothek-2c2d/how-to-get-help-with-escapehub', articleCover:'article-cover-how-to-get-help-with-escapehub.jpg'},
   8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'},
-  9:{title:'Crypto Bridges',article:"EscapeHub Bridge: What to Check Before and After You Send",articleUrl:'https://paragraph.com/@tankothek-2c2d/escapehub-bridge-what-to-check-before-and-after-you-send',articleCover:'article-cover-escapehub-bridge.jpg'}
+  9:{title:'Crypto Bridges',article:"EscapeHub Bridge: What to Check Before and After You Send",articleUrl:'https://paragraph.com/@tankothek-2c2d/escapehub-bridge-what-to-check-before-and-after-you-send',articleCover:'article-cover-escapehub-bridge.jpg'},
+  10:{title:"Software Audits",articleUrl:null}
 };
 
 const XIDS = [
@@ -71,10 +72,12 @@ const FILES = [
  {...e(42,9,'2026-12-01',"Choose the right network.","In EscapeHub’s bridge, check the network under both ETH fields: Base for sending and Ethereum for receiving.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2127809967164190823', cover:'file-042.webp', body: "In this EscapeHub bridge example, both fields say ETH. Look at the network name below: “You send” shows Base, and “You receive” shows Ethereum. Check both before sending.\n\nNext: reading the estimate.\n\n#TheEscapeFiles", original: true},
  {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp', body: "Before you tap “Bridge” in EscapeHub, check:\n• You send: amount going out\n• You receive · estimate: expected amount\n• Min. received: minimum in the preview\n• Estimated fees: expected cost\n\nNext: did your funds arrive?\n\n#TheEscapeFiles", original: true},
  {...e(44,9,'2026-12-03',"Did your funds arrive?","Find the transfer in EscapeHub’s bridge history and check its status and the balance on the receiving network.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2128534728575697197', cover:'file-044.webp', body: "Sent funds with EscapeHub’s bridge?\n• Open History and find your transfer.\n• Check if it says “Delivered.”\n• Check your balance on the receiving network before sending again.\n\nNext: moving funds vs. making a purchase.\n\n#TheEscapeFiles", original: true},
- {...e(45,9,'2026-12-04',"Moving isn’t buying.","After bridging, the funds can stay on the receiving network. Buying a token starts a separate trade from that token’s page.",['multichain','networks','trading'],'published','home'), x:'https://x.com/Tankothek/status/2128897121105629556', cover:'file-045.webp', body: "Funds arrived via EscapeHub’s bridge? You can leave them on that network. If you want to buy a token with those funds, that’s a separate trade you start from its page.\n\nSaturday: the bridge, step by step.\n\n#TheEscapeFiles", original: true}
+ {...e(45,9,'2026-12-04',"Moving isn’t buying.","After bridging, the funds can stay on the receiving network. Buying a token starts a separate trade from that token’s page.",['multichain','networks','trading'],'published','home'), x:'https://x.com/Tankothek/status/2128897121105629556', cover:'file-045.webp', body: "Funds arrived via EscapeHub’s bridge? You can leave them on that network. If you want to buy a token with those funds, that’s a separate trade you start from its page.\n\nSaturday: the bridge, step by step.\n\n#TheEscapeFiles", original: true},
+ {...e(46,10,'2026-12-07',"Who checks the code?","A software audit is an expert review of a defined part of the software. A report records what the reviewers found.",['development'],'published','hackenEscapeToken'), x:'https://x.com/Tankothek/status/2129984289576202494', cover:'file-046.webp', body: "What does “audited” mean for EscapeHub? Specialists check a specific part of the software for problems and explain what they found in a report.\n\nNext: what Hacken checked.\n\n#TheEscapeFiles", original: true}
 ];
 
 const SOURCES = {
+ hackenEscapeToken:{name:'Hacken: ESCAPE Token Audit',url:'https://hacken.io/audits/escape/sca-escape-escape-token-jul2025/'},
  zdxVesting:{name:'ZDX Hub specification announcement',url:'https://x.com/zerdexmarket/status/2124371074959941636'},
  zdxServices:{name:'ZDX Services',url:'https://zdxhub.io/'},
  firstGraduation:{name:'EscapeHub: First Token Graduation',url:'https://x.com/escape_hub/status/2123870004148072536'},
@@ -108,6 +111,11 @@ const files = FILES.map(f => {
 });
 
 const germanFiles = {
+  "046": [
+    "Wer prüft den Code?",
+    "Bei einem Software-Audit untersuchen Fachleute einen festgelegten Teil der Software. Ein Bericht hält ihre Ergebnisse fest.",
+    "Was bedeutet „audited“ bei EscapeHub? Fachleute prüfen einen bestimmten Teil der Software auf Probleme und erklären in einem Bericht, was sie gefunden haben.\n\nAls Nächstes: Was Hacken geprüft hat.\n\n#TheEscapeFiles"
+  ],
   "045": [
     "Guthaben verschieben und Token kaufen",
     "Nach der Übertragung kann das Guthaben im Zielnetzwerk bleiben. Einen Token kaufst du separat auf seiner Seite.",

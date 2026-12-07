@@ -408,6 +408,18 @@ const archiveGlossaryTerms = [
     "id": "beta-version",
     "file": null,
     "week": 9
+  },
+  {
+    "english": "Software audit",
+    "id": "software-audit",
+    "file": "046",
+    "week": 10
+  },
+  {
+    "english": "Audit report",
+    "id": "audit-report",
+    "file": "046",
+    "week": 10
   }
 ];
 const archiveGlossaryTranslations = {
@@ -571,6 +583,14 @@ const archiveGlossaryTranslations = {
     [
       "Beta version",
       "A version of an app that people can try while it is still being tested. Their feedback helps the team find what needs fixing before wider release."
+    ],
+    [
+      "Software audit",
+      "A structured review in which specialists look for problems in a defined part of the software. Coverage is limited to the parts and versions that were reviewed."
+    ],
+    [
+      "Audit report",
+      "A document that records what was reviewed and what the reviewers found. It can also show whether a reported issue was checked again after a fix."
     ]
   ],
   "de": [
@@ -733,6 +753,14 @@ const archiveGlossaryTranslations = {
     [
       "Beta-Version",
       "Eine App-Version, die man während der Testphase ausprobieren kann. Rückmeldungen helfen dem Team dabei, Fehler vor einer breiteren Veröffentlichung zu finden."
+    ],
+    [
+      "Software-Audit",
+      "Eine systematische Prüfung, bei der Fachleute einen festgelegten Teil der Software auf Probleme untersuchen. Die Aussage gilt für die geprüften Teile und Versionen."
+    ],
+    [
+      "Auditbericht",
+      "Das Dokument hält fest, was geprüft und was dabei festgestellt wurde. Es kann auch zeigen, ob ein gemeldetes Problem nach einer Korrektur erneut geprüft wurde."
     ]
   ],
   "es": [
@@ -895,6 +923,14 @@ const archiveGlossaryTranslations = {
     [
       "Versión beta",
       "Una versión de la aplicación que se puede probar durante la fase de pruebas. Los comentarios ayudan al equipo a detectar fallos antes de un lanzamiento más amplio."
+    ],
+    [
+      "Auditoría de software",
+      "Una revisión sistemática en la que especialistas buscan problemas en una parte definida del software. Abarca las partes y versiones revisadas."
+    ],
+    [
+      "Informe de auditoría",
+      "Documento que recoge qué se revisó y qué encontraron los especialistas. También puede indicar si volvieron a revisar un problema tras corregirlo."
     ]
   ],
   "fr": [
@@ -1057,6 +1093,14 @@ const archiveGlossaryTranslations = {
     [
       "Version bêta",
       "Une version de l’application que l’on peut essayer pendant les tests. Les retours aident l’équipe à repérer les problèmes avant une diffusion plus large."
+    ],
+    [
+      "Audit logiciel",
+      "Un examen structuré dans lequel des spécialistes recherchent des problèmes dans une partie définie du logiciel. Il porte sur les parties et versions examinées."
+    ],
+    [
+      "Rapport d’audit",
+      "Un document qui indique ce qui a été examiné et les constats des spécialistes. Il peut aussi préciser si un problème a été vérifié de nouveau après une correction."
     ]
   ],
   "pt": [
@@ -1219,6 +1263,14 @@ const archiveGlossaryTranslations = {
     [
       "Versão beta",
       "Uma versão do aplicativo que pode ser experimentada durante os testes. O retorno dos usuários ajuda a equipe a identificar falhas antes de um lançamento mais amplo."
+    ],
+    [
+      "Auditoria de software",
+      "Uma revisão estruturada em que especialistas procuram problemas em uma parte definida do software. Ela abrange as partes e versões examinadas."
+    ],
+    [
+      "Relatório de auditoria",
+      "Um documento que registra o que foi analisado e o que os especialistas encontraram. Também pode mostrar se um problema foi verificado novamente depois de uma correção."
     ]
   ],
   "tr": [
@@ -1381,6 +1433,14 @@ const archiveGlossaryTranslations = {
     [
       "Beta sürümü",
       "Test aşamasında denenebilen uygulama sürümüdür. Geri bildirimler ekibin daha geniş yayından önce sorunları saptamasına yardımcı olur."
+    ],
+    [
+      "Yazılım denetimi",
+      "Uzmanların yazılımın belirli bir bölümünde sorun aradığı sistemli bir inceleme. Denetim incelenen bölümleri ve sürümleri kapsar."
+    ],
+    [
+      "Denetim raporu",
+      "Nelerin incelendiğini ve uzmanların neler bulduğunu kaydeden belge. Bir sorun giderildikten sonra yeniden kontrol edilip edilmediğini de gösterebilir."
     ]
   ],
   "ru": [
@@ -1543,6 +1603,14 @@ const archiveGlossaryTranslations = {
     [
       "Бета-версия",
       "Версия приложения, которую можно попробовать во время тестирования. Отзывы помогают команде найти ошибки до более широкого выпуска."
+    ],
+    [
+      "Аудит программного обеспечения",
+      "Систематическая проверка, при которой специалисты ищут проблемы в определённой части программы. Аудит охватывает проверенные части и версии."
+    ],
+    [
+      "Отчёт об аудите",
+      "Документ, где описано, что проверили и что нашли специалисты. В нём также могут указать, проверили ли проблему повторно после исправления."
     ]
   ],
   "zh-CN": [
@@ -1705,6 +1773,14 @@ const archiveGlossaryTranslations = {
     [
       "测试版",
       "应用在测试期间供人试用的版本。反馈能帮助团队在更广泛发布前找出问题。"
+    ],
+    [
+      "软件审计",
+      "专家按计划检查软件的指定部分，寻找问题。审计范围限于已检查的部分和版本。"
+    ],
+    [
+      "审计报告",
+      "记录审计范围和审计发现的文档。报告也可能说明某个问题修复后是否复查过。"
     ]
   ],
   "ja": [
@@ -1867,6 +1943,14 @@ const archiveGlossaryTranslations = {
     [
       "ベータ版",
       "テスト中に試せるアプリのバージョンです。利用者の意見は、広く公開する前に問題を見つけるのに役立ちます。"
+    ],
+    [
+      "ソフトウェア監査",
+      "専門家がソフトウェアの決められた部分を体系的に調べ、問題を探します。対象は実際に確認した部分とバージョンです。"
+    ],
+    [
+      "監査報告書",
+      "確認した範囲と見つけたことを記録した文書です。修正後に問題を再確認したかどうかが書かれることもあります。"
     ]
   ],
   "ko": [
@@ -2029,6 +2113,14 @@ const archiveGlossaryTranslations = {
     [
       "베타 버전",
       "테스트 단계에서 써 볼 수 있는 앱 버전입니다. 사용자 의견은 더 널리 공개하기 전에 문제를 찾는 데 도움이 됩니다."
+    ],
+    [
+      "소프트웨어 감사",
+      "전문가가 소프트웨어의 정해진 부분을 체계적으로 점검해 문제를 찾는 과정입니다. 확인한 부분과 버전이 감사 범위에 포함됩니다."
+    ],
+    [
+      "감사 보고서",
+      "무엇을 점검하고 무엇을 발견했는지 기록한 문서입니다. 문제를 수정한 뒤 다시 확인했는지도 담을 수 있습니다."
     ]
   ]
 };
