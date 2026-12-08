@@ -73,7 +73,8 @@ const FILES = [
  {...e(43,9,'2026-12-02',"Check before you send.","Review the amount you send, the estimated and minimum amounts you receive, and the estimated fees in EscapeHub’s bridge.",['multichain','networks','fees'],'published','home'), x:'https://x.com/Tankothek/status/2128172341327016302', cover:'file-043.webp', body: "Before you tap “Bridge” in EscapeHub, check:\n• You send: amount going out\n• You receive · estimate: expected amount\n• Min. received: minimum in the preview\n• Estimated fees: expected cost\n\nNext: did your funds arrive?\n\n#TheEscapeFiles", original: true},
  {...e(44,9,'2026-12-03',"Did your funds arrive?","Find the transfer in EscapeHub’s bridge history and check its status and the balance on the receiving network.",['multichain','networks'],'published','home'), x:'https://x.com/Tankothek/status/2128534728575697197', cover:'file-044.webp', body: "Sent funds with EscapeHub’s bridge?\n• Open History and find your transfer.\n• Check if it says “Delivered.”\n• Check your balance on the receiving network before sending again.\n\nNext: moving funds vs. making a purchase.\n\n#TheEscapeFiles", original: true},
  {...e(45,9,'2026-12-04',"Moving isn’t buying.","After bridging, the funds can stay on the receiving network. Buying a token starts a separate trade from that token’s page.",['multichain','networks','trading'],'published','home'), x:'https://x.com/Tankothek/status/2128897121105629556', cover:'file-045.webp', body: "Funds arrived via EscapeHub’s bridge? You can leave them on that network. If you want to buy a token with those funds, that’s a separate trade you start from its page.\n\nSaturday: the bridge, step by step.\n\n#TheEscapeFiles", original: true},
- {...e(46,10,'2026-12-07',"Who checks the code?","A software audit is an expert review of a defined part of the software. A report records what the reviewers found.",['development'],'published','hackenEscapeToken'), x:'https://x.com/Tankothek/status/2129984289576202494', cover:'file-046.webp', body: "What does “audited” mean for EscapeHub? Specialists check a specific part of the software for problems and explain what they found in a report.\n\nNext: what Hacken checked.\n\n#TheEscapeFiles", original: true}
+ {...e(46,10,'2026-12-07',"Who checks the code?","A software audit is an expert review of a defined part of the software. A report records what the reviewers found.",['development'],'published','hackenEscapeToken'), x:'https://x.com/Tankothek/status/2129984289576202494', cover:'file-046.webp', body: "What does “audited” mean for EscapeHub? Specialists check a specific part of the software for problems and explain what they found in a report.\n\nNext: what Hacken checked.\n\n#TheEscapeFiles", original: true},
+ {...e(47,10,'2026-12-08',"What was checked?","Hacken reviewed the code for the ESCAPE token ($ESC) on Ethereum. The cross-network bridge is outside the scope of this report.",['development'],'published','hackenEscapeToken'), x:'https://x.com/Tankothek/status/2130346668004663368', cover:'file-047.webp', body: "Hacken checked the code for $ESC, EscapeHub’s own cryptocurrency, on the Ethereum network. The report doesn’t cover the bridge that moves funds between networks.\n\nNext: which version?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles", original: true}
 ];
 
 const SOURCES = {
@@ -111,6 +112,11 @@ const files = FILES.map(f => {
 });
 
 const germanFiles = {
+  "047": [
+    "Was wurde geprüft?",
+    "Hacken hat den Code des ESCAPE-Tokens ($ESC) auf Ethereum geprüft. Die Bridge zwischen Netzwerken liegt außerhalb dieses Prüfberichts.",
+    "Hacken hat den Code für $ESC, die eigene Kryptowährung von EscapeHub, im Ethereum-Netzwerk geprüft. Die Bridge, die Guthaben zwischen Netzwerken verschiebt, ist in diesem Bericht nicht erfasst.\n\nAls Nächstes: Welche Version?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
+  ],
   "046": [
     "Wer prüft den Code?",
     "Bei einem Software-Audit untersuchen Fachleute einen festgelegten Teil der Software. Ein Bericht hält ihre Ergebnisse fest.",

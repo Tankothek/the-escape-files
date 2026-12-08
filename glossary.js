@@ -420,6 +420,18 @@ const archiveGlossaryTerms = [
     "id": "audit-report",
     "file": "046",
     "week": 10
+  },
+  {
+    "english": "Audit scope",
+    "id": "audit-scope",
+    "file": "047",
+    "week": 10
+  },
+  {
+    "english": "$ESC",
+    "id": "escape-token",
+    "file": "047",
+    "week": 10
   }
 ];
 const archiveGlossaryTranslations = {
@@ -591,6 +603,14 @@ const archiveGlossaryTranslations = {
     [
       "Audit report",
       "A document that records what was reviewed and what the reviewers found. It can also show whether a reported issue was checked again after a fix."
+    ],
+    [
+      "Audit scope",
+      "The list of components and versions that an audit covers. Check it to see which questions that report can answer."
+    ],
+    [
+      "$ESC",
+      "The symbol for EscapeHub’s ESCAPE token. The Hacken report in File 047 refers to this token’s code on Ethereum."
     ]
   ],
   "de": [
@@ -761,6 +781,14 @@ const archiveGlossaryTranslations = {
     [
       "Auditbericht",
       "Das Dokument hält fest, was geprüft und was dabei festgestellt wurde. Es kann auch zeigen, ob ein gemeldetes Problem nach einer Korrektur erneut geprüft wurde."
+    ],
+    [
+      "Prüfumfang",
+      "Die Liste der Teile und Versionen, die ein Audit abdeckt. Sie zeigt dir, welche Fragen der Bericht beantworten kann."
+    ],
+    [
+      "$ESC",
+      "Das Kürzel für den ESCAPE-Token von EscapeHub. Der Hacken-Bericht in File 047 bezieht sich auf den Code dieses Tokens auf Ethereum."
     ]
   ],
   "es": [
@@ -931,6 +959,14 @@ const archiveGlossaryTranslations = {
     [
       "Informe de auditoría",
       "Documento que recoge qué se revisó y qué encontraron los especialistas. También puede indicar si volvieron a revisar un problema tras corregirlo."
+    ],
+    [
+      "Alcance de la auditoría",
+      "Lista de componentes y versiones que abarca una auditoría. Sirve para saber qué preguntas puede responder el informe."
+    ],
+    [
+      "$ESC",
+      "Símbolo del token ESCAPE de EscapeHub. El informe de Hacken del File 047 se refiere al código de ese token en Ethereum."
     ]
   ],
   "fr": [
@@ -1101,6 +1137,14 @@ const archiveGlossaryTranslations = {
     [
       "Rapport d’audit",
       "Un document qui indique ce qui a été examiné et les constats des spécialistes. Il peut aussi préciser si un problème a été vérifié de nouveau après une correction."
+    ],
+    [
+      "Périmètre de l’audit",
+      "La liste des composants et des versions couverts par un audit. Elle indique à quelles questions le rapport peut répondre."
+    ],
+    [
+      "$ESC",
+      "Le symbole du token ESCAPE d’EscapeHub. Le rapport de Hacken cité dans le File 047 porte sur le code de ce token sur Ethereum."
     ]
   ],
   "pt": [
@@ -1271,6 +1315,14 @@ const archiveGlossaryTranslations = {
     [
       "Relatório de auditoria",
       "Um documento que registra o que foi analisado e o que os especialistas encontraram. Também pode mostrar se um problema foi verificado novamente depois de uma correção."
+    ],
+    [
+      "Escopo da auditoria",
+      "A lista de componentes e versões que uma auditoria cobre. Ela mostra quais perguntas o relatório pode responder."
+    ],
+    [
+      "$ESC",
+      "Símbolo do token ESCAPE da EscapeHub. O relatório da Hacken no File 047 se refere ao código desse token na Ethereum."
     ]
   ],
   "tr": [
@@ -1441,6 +1493,14 @@ const archiveGlossaryTranslations = {
     [
       "Denetim raporu",
       "Nelerin incelendiğini ve uzmanların neler bulduğunu kaydeden belge. Bir sorun giderildikten sonra yeniden kontrol edilip edilmediğini de gösterebilir."
+    ],
+    [
+      "Denetim kapsamı",
+      "Denetimin kapsadığı bileşenlerin ve sürümlerin listesi. Raporun hangi sorulara yanıt verebildiğini gösterir."
+    ],
+    [
+      "$ESC",
+      "EscapeHub’ın ESCAPE tokeninin simgesi. File 047’deki Hacken raporu bu tokenin Ethereum ağındaki koduyla ilgilidir."
     ]
   ],
   "ru": [
@@ -1611,6 +1671,14 @@ const archiveGlossaryTranslations = {
     [
       "Отчёт об аудите",
       "Документ, где описано, что проверили и что нашли специалисты. В нём также могут указать, проверили ли проблему повторно после исправления."
+    ],
+    [
+      "Объём аудита",
+      "Список компонентов и версий, которые охватывает аудит. Он показывает, на какие вопросы отвечает отчёт."
+    ],
+    [
+      "$ESC",
+      "Обозначение токена ESCAPE от EscapeHub. Отчёт Hacken из File 047 касается кода этого токена в сети Ethereum."
     ]
   ],
   "zh-CN": [
@@ -1781,6 +1849,14 @@ const archiveGlossaryTranslations = {
     [
       "审计报告",
       "记录审计范围和审计发现的文档。报告也可能说明某个问题修复后是否复查过。"
+    ],
+    [
+      "审计范围",
+      "审计涵盖的组件和版本清单。它能告诉你这份报告可以回答哪些问题。"
+    ],
+    [
+      "$ESC",
+      "EscapeHub 的 ESCAPE 代币符号。File 047 中的 Hacken 报告审查 Ethereum 上这个代币的代码。"
     ]
   ],
   "ja": [
@@ -1951,6 +2027,14 @@ const archiveGlossaryTranslations = {
     [
       "監査報告書",
       "確認した範囲と見つけたことを記録した文書です。修正後に問題を再確認したかどうかが書かれることもあります。"
+    ],
+    [
+      "監査範囲",
+      "監査対象の構成要素とバージョンの一覧です。報告書でどの疑問を確認できるかが分かります。"
+    ],
+    [
+      "$ESC",
+      "EscapeHub の ESCAPE トークンを示す記号です。File 047 の Hacken 報告書は Ethereum 上のこのトークンのコードを対象としています。"
     ]
   ],
   "ko": [
@@ -2121,6 +2205,14 @@ const archiveGlossaryTranslations = {
     [
       "감사 보고서",
       "무엇을 점검하고 무엇을 발견했는지 기록한 문서입니다. 문제를 수정한 뒤 다시 확인했는지도 담을 수 있습니다."
+    ],
+    [
+      "감사 범위",
+      "감사가 다루는 구성 요소와 버전의 목록입니다. 보고서에서 어떤 질문의 답을 확인할 수 있는지 보여줍니다."
+    ],
+    [
+      "$ESC",
+      "EscapeHub의 ESCAPE 토큰을 뜻하는 기호입니다. File 047의 Hacken 보고서는 Ethereum에 있는 이 토큰의 코드를 다룹니다."
     ]
   ]
 };

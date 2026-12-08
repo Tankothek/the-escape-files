@@ -189,6 +189,11 @@ const fileLocales = {
         "¿Quién revisa el código?",
         "En una auditoría de software, especialistas revisan una parte definida del software y documentan sus hallazgos en un informe.",
         "¿Qué significa «audited» en EscapeHub? Especialistas revisan una parte concreta del software en busca de problemas y explican en un informe lo que encontraron.\n\nA continuación: qué revisó Hacken.\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "¿Qué se revisó?",
+        "Hacken revisó en Ethereum el código del token ESCAPE ($ESC). El puente entre redes queda fuera del alcance de este informe.",
+        "Hacken revisó el código de $ESC, la criptomoneda de EscapeHub, en la red Ethereum. El informe no abarca el puente que mueve fondos entre redes.\n\nA continuación: ¿qué versión?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -432,6 +437,11 @@ const fileLocales = {
         "Qui vérifie le code ?",
         "Lors d’un audit logiciel, des spécialistes examinent une partie définie du logiciel et consignent leurs constats dans un rapport.",
         "Que signifie « audited » pour EscapeHub ? Des spécialistes examinent une partie précise du logiciel à la recherche de problèmes et expliquent leurs constats dans un rapport.\n\nEnsuite : ce que Hacken a examiné.\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "Qu’est-ce qui a été vérifié ?",
+        "Hacken a examiné le code du token ESCAPE ($ESC) sur Ethereum. Le pont entre réseaux est hors du périmètre de ce rapport.",
+        "Hacken a examiné le code de $ESC, la cryptomonnaie d’EscapeHub, sur le réseau Ethereum. Le rapport ne couvre pas le pont qui transfère les fonds entre réseaux.\n\nEnsuite : quelle version ?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -675,6 +685,11 @@ const fileLocales = {
         "Quem revisa o código?",
         "Em uma auditoria de software, especialistas analisam uma parte definida do software e registram as conclusões em um relatório.",
         "O que significa «audited» para a EscapeHub? Especialistas analisam uma parte específica do software em busca de problemas e explicam em um relatório o que encontraram.\n\nA seguir: o que a Hacken analisou.\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "O que foi analisado?",
+        "A Hacken revisou o código do token ESCAPE ($ESC) na Ethereum. A ponte entre redes está fora do escopo desse relatório.",
+        "A Hacken analisou o código de $ESC, a criptomoeda da EscapeHub, na rede Ethereum. O relatório não abrange a ponte que transfere fundos entre redes.\n\nA seguir: qual versão?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -918,6 +933,11 @@ const fileLocales = {
         "Kodu kim inceler?",
         "Yazılım denetiminde uzmanlar yazılımın belirli bir bölümünü inceler ve bulgularını rapora yazar.",
         "EscapeHub için “audited” ne anlama geliyor? Uzmanlar, yazılımın belirli bir bölümünde sorun arar ve bulduklarını bir raporda açıklar.\n\nSırada: Hacken neleri inceledi?\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "Neler incelendi?",
+        "Hacken, Ethereum ağındaki ESCAPE tokeninin ($ESC) kodunu inceledi. Ağlar arası köprü bu raporun kapsamı dışında.",
+        "Hacken, EscapeHub’ın kendi kripto parası olan $ESC’nin kodunu Ethereum ağında inceledi. Rapor, ağlar arasında para taşıyan köprüyü kapsamıyor.\n\nSırada: hangi sürüm?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1161,6 +1181,11 @@ const fileLocales = {
         "Кто проверяет код?",
         "Во время аудита специалисты проверяют определённую часть программы и описывают результаты в отчёте.",
         "Что значит «audited» для EscapeHub? Специалисты проверяют определённую часть программы на наличие проблем и описывают в отчёте, что нашли.\n\nДалее: что проверила Hacken.\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "Что проверили?",
+        "Hacken проверила код токена ESCAPE ($ESC) в сети Ethereum. Межсетевой мост находится за пределами этого отчёта.",
+        "Hacken проверила код $ESC, собственной криптовалюты EscapeHub, в сети Ethereum. Отчёт не охватывает мост, который переводит средства между сетями.\n\nДалее: какую версию проверили?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1404,6 +1429,11 @@ const fileLocales = {
         "谁来检查代码？",
         "软件审计由专家检查软件的指定部分，并在报告中记录发现。",
         "对 EscapeHub 来说，“audited”（经过审计）是什么意思？专家检查软件的某一部分是否存在问题，并在报告中说明他们的发现。\n\n下期：Hacken 检查了什么？\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "检查了什么？",
+        "Hacken 审查了 Ethereum 上的 ESCAPE 代币（$ESC）代码。跨链桥不在本报告的范围内。",
+        "Hacken 在 Ethereum 网络上审查了 EscapeHub 自有加密货币 $ESC 的代码。报告不涵盖在不同网络间转移资金的跨链桥。\n\n下期：审查的是哪个版本？\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1647,6 +1677,11 @@ const fileLocales = {
         "誰がコードをチェックするのか？",
         "ソフトウェア監査では、専門家が決められた範囲のソフトウェアを調べ、結果を報告書にまとめます。",
         "EscapeHub にとって「audited」（監査済み）とはどういう意味でしょうか？ 専門家がソフトウェアの特定の部分に問題がないか調べ、見つけたことを報告書で説明します。\n\n次回は Hacken が何を調べたのかを紹介します。\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "何がチェックされたのか？",
+        "Hacken は Ethereum 上の ESCAPE トークン（$ESC）のコードを確認しました。ネットワーク間のブリッジはこの報告書の対象外です。",
+        "Hacken は Ethereum ネットワーク上で、EscapeHub 独自の暗号資産である $ESC のコードを確認しました。この報告書はネットワーク間で資金を移すブリッジを対象としていません。\n\n次回：どのバージョンが対象だったのでしょうか？\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {
@@ -1890,6 +1925,11 @@ const fileLocales = {
         "누가 코드를 검사하나요?",
         "소프트웨어 감사에서는 전문가가 소프트웨어의 정해진 부분을 살피고 결과를 보고서에 기록합니다.",
         "EscapeHub에서 ‘audited’(감사를 받음)는 무슨 뜻일까요? 전문가가 소프트웨어의 특정 부분에 문제가 있는지 검사하고, 발견한 내용을 보고서에서 설명합니다.\n\n다음은 Hacken이 무엇을 검사했는지 알아봅니다.\n\n#TheEscapeFiles"
+      ],
+      "047": [
+        "무엇을 검사했나요?",
+        "Hacken은 Ethereum의 ESCAPE 토큰($ESC) 코드를 살폈습니다. 네트워크 간 브리지는 이 보고서의 범위에 포함되지 않습니다.",
+        "Hacken은 Ethereum 네트워크에서 EscapeHub의 자체 암호화폐인 $ESC의 코드를 검사했습니다. 이 보고서에는 네트워크 간에 자금을 옮기는 브리지가 포함되지 않습니다.\n\n다음은 어떤 버전을 검사했는지 알아봅니다.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ]
     },
     "labels": {

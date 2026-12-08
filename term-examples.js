@@ -220,6 +220,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Read the findings","Read the follow-up"],
       ["Fictional audit report","The reviewers recorded an issue with how the app checks permissions.","The reviewers retested the fix and marked this issue resolved."]
+    ],
+    'audit-scope': [
+      ["Open the token code","Open the bridge"],
+      ["Scope in the File 047 report","Hacken reviewed the token code.","The bridge is outside this report’s scope."]
+    ],
+    'escape-token': [
+      ["Find $ESC","Find ETH"],
+      ["Compare the two symbols","$ESC identifies the ESCAPE token.","ETH identifies Ether, Ethereum’s native currency."]
     ]
   },
   de: {
@@ -443,6 +451,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Feststellungen lesen","Nachprüfung lesen"],
       ["Fiktiver Auditbericht","Die Prüfer haben ein Problem bei der Kontrolle von Berechtigungen festgehalten.","Die Prüfer haben die Korrektur getestet und das Problem als behoben markiert."]
+    ],
+    'audit-scope': [
+      ["Token-Code auswählen","Bridge auswählen"],
+      ["Prüfumfang des Berichts in File 047","Hacken hat den Token-Code geprüft.","Die Bridge liegt außerhalb dieses Prüfumfangs."]
+    ],
+    'escape-token': [
+      ["$ESC nachschlagen","ETH nachschlagen"],
+      ["Zwei Kürzel im Vergleich","$ESC steht für den ESCAPE-Token.","ETH steht für Ether, die eigene Währung von Ethereum."]
     ]
   },
   es: {
@@ -666,6 +682,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Leer los hallazgos","Leer la revisión posterior"],
       ["Informe de auditoría ficticio","Los revisores detectaron un problema al comprobar los permisos.","Los revisores probaron la corrección y marcaron el problema como resuelto."]
+    ],
+    'audit-scope': [
+      ["Elegir el código del token","Elegir el puente"],
+      ["Alcance del informe en el File 047","Hacken revisó el código del token.","El puente queda fuera del alcance del informe."]
+    ],
+    'escape-token': [
+      ["Consultar $ESC","Consultar ETH"],
+      ["Comparación de dos símbolos","$ESC identifica el token ESCAPE.","ETH identifica el éter, la moneda nativa de Ethereum."]
     ]
   },
   fr: {
@@ -889,6 +913,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Lire les constats","Lire la vérification suivante"],
       ["Rapport d’audit fictif","Les spécialistes ont relevé un problème dans la vérification des autorisations.","Ils ont testé la correction et indiqué que le problème était résolu."]
+    ],
+    'audit-scope': [
+      ["Choisir le code du token","Choisir le pont"],
+      ["Périmètre du rapport du File 047","Hacken a examiné le code du token.","Le pont est hors du périmètre du rapport."]
+    ],
+    'escape-token': [
+      ["Consulter $ESC","Consulter ETH"],
+      ["Comparaison de deux symboles","$ESC désigne le token ESCAPE.","ETH désigne l’ether, la monnaie native d’Ethereum."]
     ]
   },
   pt: {
@@ -1112,6 +1144,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Ler as constatações","Ler a nova verificação"],
       ["Relatório de auditoria fictício","A equipe registrou um problema na verificação de permissões.","A equipe testou a correção e marcou o problema como resolvido."]
+    ],
+    'audit-scope': [
+      ["Escolher o código do token","Escolher a ponte"],
+      ["Escopo do relatório do File 047","A Hacken analisou o código do token.","A ponte está fora do escopo desse relatório."]
+    ],
+    'escape-token': [
+      ["Consultar $ESC","Consultar ETH"],
+      ["Comparação entre dois símbolos","$ESC identifica o token ESCAPE.","ETH identifica o ether, a moeda nativa da Ethereum."]
     ]
   },
   tr: {
@@ -1335,6 +1375,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Bulguları oku","Sonraki kontrolü oku"],
       ["Kurgusal denetim raporu","Uzmanlar izin denetiminde bir sorun kaydetti.","Uzmanlar düzeltmeyi test etti ve sorunu çözüldü olarak işaretledi."]
+    ],
+    'audit-scope': [
+      ["Token kodunu seç","Köprüyü seç"],
+      ["File 047’deki raporun kapsamı","Hacken token kodunu inceledi.","Köprü bu raporun kapsamı dışında."]
+    ],
+    'escape-token': [
+      ["$ESC simgesini incele","ETH simgesini incele"],
+      ["İki simgeyi karşılaştır","$ESC, ESCAPE tokenini gösterir.","ETH, Ethereum’un yerel para birimi Ether’i gösterir."]
     ]
   },
   ru: {
@@ -1558,6 +1606,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["Прочитать результаты","Прочитать итоги повторной проверки"],
       ["Условный отчёт об аудите","Специалисты зафиксировали проблему при проверке разрешений.","Специалисты проверили исправление и отметили проблему как устранённую."]
+    ],
+    'audit-scope': [
+      ["Выбрать код токена","Выбрать мост"],
+      ["Объём отчёта из File 047","Hacken проверила код токена.","Мост не входит в объём этого отчёта."]
+    ],
+    'escape-token': [
+      ["Посмотреть $ESC","Посмотреть ETH"],
+      ["Сравнение двух обозначений","$ESC обозначает токен ESCAPE.","ETH обозначает эфир, основную валюту Ethereum."]
     ]
   },
   'zh-CN': {
@@ -1781,6 +1837,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["阅读审计发现","阅读复查结果"],
       ["虚构的审计报告","审计人员记录了权限检查中的一个问题。","审计人员测试了修复，并将该问题标记为已解决。"]
+    ],
+    'audit-scope': [
+      ["查看代币代码","查看跨链桥"],
+      ["File 047 中报告的审计范围","Hacken 审查了代币代码。","跨链桥不在该报告的范围内。"]
+    ],
+    'escape-token': [
+      ["查看 $ESC","查看 ETH"],
+      ["比较这两个符号","$ESC 代表 ESCAPE 代币。","ETH 代表以太币，即 Ethereum 的原生货币。"]
     ]
   },
   ja: {
@@ -2004,6 +2068,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["指摘事項を読む","再確認の結果を読む"],
       ["架空の監査報告書","権限の確認方法に問題があると記録されました。","修正を試し、その問題は解決済みと記録されました。"]
+    ],
+    'audit-scope': [
+      ["トークンのコードを選ぶ","ブリッジを選ぶ"],
+      ["File 047 の報告書の監査範囲","Hacken はトークンのコードを調べました。","ブリッジはこの報告書の対象外です。"]
+    ],
+    'escape-token': [
+      ["$ESC を調べる","ETH を調べる"],
+      ["2 つの記号を比較する","$ESC は ESCAPE トークンを示します。","ETH は Ethereum のネイティブ通貨であるイーサを示します。"]
     ]
   },
   ko: {
@@ -2227,6 +2299,14 @@ const termExampleTranslations = {
     'audit-report': [
       ["발견 사항 읽기","재점검 결과 읽기"],
       ["가상의 감사 보고서","점검자가 권한 확인 과정에서 문제를 기록했습니다.","점검자가 수정 사항을 시험하고 문제를 해결됨으로 표시했습니다."]
+    ],
+    'audit-scope': [
+      ["토큰 코드 선택","브리지 선택"],
+      ["File 047 보고서의 감사 범위","Hacken은 토큰 코드를 검사했습니다.","브리지는 이 보고서의 범위에 들어가지 않습니다."]
+    ],
+    'escape-token': [
+      ["$ESC 찾아보기","ETH 찾아보기"],
+      ["두 기호 비교","$ESC는 ESCAPE 토큰을 뜻합니다.","ETH는 Ethereum의 기본 통화인 이더를 뜻합니다."]
     ]
   }
 };
