@@ -196,7 +196,8 @@ const fileLocales = {
         "Hacken revisó el código de $ESC, la criptomoneda de EscapeHub, en la red Ethereum. El informe no abarca el puente que mueve fondos entre redes.\n\nA continuación: ¿qué versión?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["Comprueba la versión del código", "Compara la versión revisada que figura en el informe con la que está en uso."],
-      "049": ["¿Qué se corrigió?", "El informe final de Hacken marca los dos hallazgos como corregidos e indica la versión actualizada."]
+      "049": ["¿Qué se corrigió?", "El informe final de Hacken marca los dos hallazgos como corregidos e indica la versión actualizada."],
+      "050": ["La auditoría de un vistazo", "El informe público de Hacken sobre $ESC muestra el alcance de la revisión, la versión del código examinada y los hallazgos que se marcaron como corregidos.", "El informe público de Hacken sobre $ESC facilita seguir el trabajo de EscapeHub. Muestra qué se comprobó, qué versión se revisó y qué se marcó como corregido.\n\nEl sábado veremos el informe con más detalle.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semana",
@@ -446,7 +447,8 @@ const fileLocales = {
         "Hacken a examiné le code de $ESC, la cryptomonnaie d’EscapeHub, sur le réseau Ethereum. Le rapport ne couvre pas le pont qui transfère les fonds entre réseaux.\n\nEnsuite : quelle version ?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["Vérifie la version du code", "Compare la version examinée indiquée dans le rapport à celle qui est utilisée."],
-      "049": ["Qu’est-ce qui a été corrigé ?", "Le rapport final de Hacken indique que les deux problèmes ont été corrigés et précise la version mise à jour."]
+      "049": ["Qu’est-ce qui a été corrigé ?", "Le rapport final de Hacken indique que les deux problèmes ont été corrigés et précise la version mise à jour."],
+      "050": ["L’audit en un coup d’œil", "Le rapport public de Hacken sur $ESC indique le périmètre de l’audit, la version du code examinée et les problèmes signalés comme corrigés.", "Le rapport public de Hacken sur $ESC permet de mieux suivre le travail d’EscapeHub. Il indique ce qui a été vérifié, la version examinée et les points signalés comme corrigés.\n\nSamedi, nous examinerons le rapport de plus près.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semaine",
@@ -696,7 +698,8 @@ const fileLocales = {
         "A Hacken analisou o código de $ESC, a criptomoeda da EscapeHub, na rede Ethereum. O relatório não abrange a ponte que transfere fundos entre redes.\n\nA seguir: qual versão?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["Confira a versão do código", "Compare a versão analisada no relatório com a versão em uso."],
-      "049": ["O que foi corrigido?", "O relatório final da Hacken marca os dois problemas como corrigidos e indica a versão atualizada."]
+      "049": ["O que foi corrigido?", "O relatório final da Hacken marca os dois problemas como corrigidos e indica a versão atualizada."],
+      "050": ["A auditoria em resumo", "O relatório público da Hacken sobre o $ESC mostra o escopo da auditoria, a versão do código analisada e os problemas marcados como corrigidos.", "O relatório público da Hacken sobre o $ESC facilita acompanhar o trabalho da EscapeHub. Ele mostra o que foi verificado, qual versão foi analisada e o que foi marcado como corrigido.\n\nNo sábado, vamos examinar o relatório mais de perto.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semana",
@@ -946,7 +949,8 @@ const fileLocales = {
         "Hacken, EscapeHub’ın kendi kripto parası olan $ESC’nin kodunu Ethereum ağında inceledi. Rapor, ağlar arasında para taşıyan köprüyü kapsamıyor.\n\nSırada: hangi sürüm?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["Kod sürümünü kontrol edin", "Raporda incelenen sürümle kullanımda olan sürümü karşılaştırın."],
-      "049": ["Neler düzeltildi?", "Hacken’in nihai raporu iki bulguyu da düzeltilmiş olarak işaretliyor ve güncel sürümü belirtiyor."]
+      "049": ["Neler düzeltildi?", "Hacken’in nihai raporu iki bulguyu da düzeltilmiş olarak işaretliyor ve güncel sürümü belirtiyor."],
+      "050": ["Denetime genel bakış", "Hacken’in herkese açık $ESC raporu, denetimin kapsamını, incelenen kod sürümünü ve giderildi olarak işaretlenen bulguları gösteriyor.", "Hacken’in herkese açık $ESC raporu, EscapeHub’ın çalışmalarını takip etmeyi kolaylaştırıyor. Raporda nelerin kontrol edildiği, hangi sürümün incelendiği ve nelerin giderildi olarak işaretlendiği belirtiliyor.\n\nCumartesi günü rapora daha yakından bakacağız.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Hafta",
@@ -1196,7 +1200,8 @@ const fileLocales = {
         "Hacken проверила код $ESC, собственной криптовалюты EscapeHub, в сети Ethereum. Отчёт не охватывает мост, который переводит средства между сетями.\n\nДалее: какую версию проверили?\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["Проверьте версию кода", "Сравните проверенную версию из отчёта с той, которая используется сейчас."],
-      "049": ["Что исправили?", "В итоговом отчёте Hacken оба замечания отмечены как исправленные и указана обновлённая версия."]
+      "049": ["Что исправили?", "В итоговом отчёте Hacken оба замечания отмечены как исправленные и указана обновлённая версия."],
+      "050": ["Кратко об аудите", "В открытом отчёте Hacken о $ESC указаны область проверки, проверенная версия кода и замечания, отмеченные как исправленные.", "Открытый отчёт Hacken о $ESC помогает следить за работой EscapeHub. В нём указано, что проверили, какую версию изучили и что отметили как исправленное.\n\nВ субботу подробнее разберём отчёт.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Неделя",
@@ -1446,7 +1451,8 @@ const fileLocales = {
         "Hacken 在 Ethereum 网络上审查了 EscapeHub 自有加密货币 $ESC 的代码。报告不涵盖在不同网络间转移资金的跨链桥。\n\n下期：审查的是哪个版本？\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["核对代码版本", "将报告中审查的版本与当前使用的版本进行比较。"],
-      "049": ["修复了什么？", "Hacken 的最终报告将两项发现标为已修复，并列出了更新后的版本。"]
+      "049": ["修复了什么？", "Hacken 的最终报告将两项发现标为已修复，并列出了更新后的版本。"],
+      "050": ["审计一览", "Hacken 的 $ESC 公开报告列出了审计范围、审查的代码版本和标记为已修复的问题。", "Hacken 发布的 $ESC 公开报告让人更容易了解 EscapeHub 的工作进展。报告说明了检查了哪些内容、审查了哪个版本，以及哪些问题被标记为已修复。\n\n周六，我们将详细解读这份报告。\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "周",
@@ -1696,7 +1702,8 @@ const fileLocales = {
         "Hacken は Ethereum ネットワーク上で、EscapeHub 独自の暗号資産である $ESC のコードを確認しました。この報告書はネットワーク間で資金を移すブリッジを対象としていません。\n\n次回：どのバージョンが対象だったのでしょうか？\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["コードのバージョンを確認", "報告書に記載された監査対象のバージョンを、現在使用中のバージョンと比較します。"],
-      "049": ["何が修正された？", "Hacken の最終報告書には、2 件の指摘事項が修正済みであることと、更新後のバージョンが記載されています。"]
+      "049": ["何が修正された？", "Hacken の最終報告書には、2 件の指摘事項が修正済みであることと、更新後のバージョンが記載されています。"],
+      "050": ["監査の概要", "Hacken が公開した $ESC の報告書には、監査の範囲、確認したコードのバージョン、修正済みとされた指摘事項が記載されています。", "Hacken が公開した $ESC の報告書を読むと、EscapeHub の取り組みを把握しやすくなります。何を確認したか、どのバージョンを調べたか、何が修正済みとされたかが分かります。\n\n土曜日は、この報告書を詳しく見ていきます。\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "週",
@@ -1946,7 +1953,8 @@ const fileLocales = {
         "Hacken은 Ethereum 네트워크에서 EscapeHub의 자체 암호화폐인 $ESC의 코드를 검사했습니다. 이 보고서에는 네트워크 간에 자금을 옮기는 브리지가 포함되지 않습니다.\n\n다음은 어떤 버전을 검사했는지 알아봅니다.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"
       ],
       "048": ["코드 버전 확인하기", "보고서에 적힌 검토 버전과 현재 사용 중인 버전을 비교하세요."],
-      "049": ["무엇이 수정됐나요?", "Hacken 최종 보고서는 두 지적 사항을 모두 수정 완료로 표시하고 업데이트된 버전을 명시합니다."]
+      "049": ["무엇이 수정됐나요?", "Hacken 최종 보고서는 두 지적 사항을 모두 수정 완료로 표시하고 업데이트된 버전을 명시합니다."],
+      "050": ["감사 한눈에 보기", "Hacken의 공개 $ESC 보고서에는 감사 범위와 검토한 코드 버전, 수정 완료로 표시된 지적 사항이 나와 있습니다.", "Hacken의 공개 $ESC 보고서를 보면 EscapeHub의 작업을 더 쉽게 파악할 수 있습니다. 무엇을 확인했는지, 어떤 버전을 검토했는지, 무엇이 수정 완료로 표시됐는지 알 수 있습니다.\n\n토요일에는 이 보고서를 자세히 살펴봅니다.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "주차",
