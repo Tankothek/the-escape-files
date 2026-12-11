@@ -2310,3 +2310,24 @@ const termExampleTranslations = {
     ]
   }
 };
+
+termExampleTranslations["en"]["code-version"] = [["Same version", "Different version"], ["Code version", "Version 2 in use and reviewed", "Version 3 in use, version 2 reviewed"]];
+termExampleTranslations["en"]["audit-finding"] = [["Open", "Fixed"], ["Audit finding", "The report still lists the issue as open.", "The report records a fix for this issue."]];
+termExampleTranslations["de"]["code-version"] = [["Gleiche Version", "Andere Version"], ["Codeversion", "Version 2 läuft und wurde geprüft.", "Version 3 läuft, geprüft wurde Version 2."]];
+termExampleTranslations["de"]["audit-finding"] = [["Offen", "Behoben"], ["Audit-Feststellung", "Im Bericht ist der Punkt weiterhin offen.", "Der Bericht hält eine Korrektur für diesen Punkt fest."]];
+termExampleTranslations["es"]["code-version"] = [["Misma versión", "Otra versión"], ["Versión del código", "Se usa y se revisó la versión 2.", "Se usa la versión 3 y se revisó la 2."]];
+termExampleTranslations["es"]["audit-finding"] = [["Abierto", "Corregido"], ["Hallazgo de auditoría", "El punto sigue abierto en el informe.", "El informe registra una corrección."]];
+termExampleTranslations["fr"]["code-version"] = [["Même version", "Version différente"], ["Version du code", "La version 2 est utilisée et a été examinée.", "La version 3 est utilisée, mais la 2 a été examinée."]];
+termExampleTranslations["fr"]["audit-finding"] = [["Ouvert", "Corrigé"], ["Constat d’audit", "Le point reste ouvert dans le rapport.", "Le rapport consigne une correction."]];
+termExampleTranslations["pt"]["code-version"] = [["Mesma versão", "Versão diferente"], ["Versão do código", "A versão 2 está em uso e foi analisada.", "A versão 3 está em uso, mas a 2 foi analisada."]];
+termExampleTranslations["pt"]["audit-finding"] = [["Em aberto", "Corrigido"], ["Achado de auditoria", "O item ainda está em aberto no relatório.", "O relatório registra uma correção."]];
+termExampleTranslations["tr"]["code-version"] = [["Aynı sürüm", "Farklı sürüm"], ["Kod sürümü", "Sürüm 2 kullanılıyor ve incelendi.", "Sürüm 3 kullanılıyor, sürüm 2 incelendi."]];
+termExampleTranslations["tr"]["audit-finding"] = [["Açık", "Düzeltildi"], ["Denetim bulgusu", "Raporda sorun hâlâ açık.", "Raporda bir düzeltme kaydedildi."]];
+termExampleTranslations["ru"]["code-version"] = [["Та же версия", "Другая версия"], ["Версия кода", "Версия 2 используется и проверена.", "Используется версия 3, а проверена версия 2."]];
+termExampleTranslations["ru"]["audit-finding"] = [["Открыто", "Исправлено"], ["Замечание аудита", "В отчёте замечание остаётся открытым.", "В отчёте указано исправление."]];
+termExampleTranslations["zh-CN"]["code-version"] = [["同一版本", "不同版本"], ["代码版本", "使用并审查了版本 2。", "正在使用版本 3，审查的是版本 2。"]];
+termExampleTranslations["zh-CN"]["audit-finding"] = [["待处理", "已修复"], ["审计发现", "报告中该问题仍待处理。", "报告记录了该问题的修复。"]];
+termExampleTranslations["ja"]["code-version"] = [["同じ版", "異なる版"], ["コードのバージョン", "使用中で監査済みなのはバージョン2です。", "使用中はバージョン3で、監査対象はバージョン2です。"]];
+termExampleTranslations["ja"]["audit-finding"] = [["未解決", "修正済み"], ["監査の指摘事項", "報告書では未解決です。", "報告書に修正が記録されています。"]];
+termExampleTranslations["ko"]["code-version"] = [["같은 버전", "다른 버전"], ["코드 버전", "버전 2를 사용하고 검토했습니다.", "사용 중인 것은 버전 3이고 검토한 것은 버전 2입니다."]];
+termExampleTranslations["ko"]["audit-finding"] = [["미해결", "수정 완료"], ["감사 지적 사항", "보고서에 아직 미해결로 표시됩니다.", "보고서에 수정이 기록되어 있습니다."]];

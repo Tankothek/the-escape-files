@@ -2220,3 +2220,27 @@ for (const term of archiveGlossaryTerms) glossaryTerms.push([term.english, term.
 for (const [language, definitions] of Object.entries(archiveGlossaryTranslations)) {
   glossaryTranslations[language].push(...definitions);
 }
+
+glossaryTerms.push(["Code version", "code-version", "048", 10]);
+glossaryTranslations["en"].push(["Code version", "An identifier for a specific state of software code."]);
+glossaryTranslations["de"].push(["Codeversion", "Eine Kennzeichnung für einen bestimmten Stand des Softwarecodes."]);
+glossaryTranslations["es"].push(["Versión del código", "Identificador de un estado concreto del código."]);
+glossaryTranslations["fr"].push(["Version du code", "Identifiant d’un état précis du code."]);
+glossaryTranslations["pt"].push(["Versão do código", "Identificador de um estado específico do código."]);
+glossaryTranslations["tr"].push(["Kod sürümü", "Yazılım kodunun belirli bir durumunu gösteren tanımlayıcı."]);
+glossaryTranslations["ru"].push(["Версия кода", "Обозначение определённого состояния программного кода."]);
+glossaryTranslations["zh-CN"].push(["代码版本", "标识软件代码特定状态的编号或名称。"]);
+glossaryTranslations["ja"].push(["コードのバージョン", "ソフトウェアコードの特定の状態を示す識別子。"]);
+glossaryTranslations["ko"].push(["코드 버전", "소프트웨어 코드의 특정 상태를 나타내는 식별자."]);
+
+glossaryTerms.push(["Audit finding", "audit-finding", "049", 10]);
+glossaryTranslations["en"].push(["Audit finding", "A problem or observation recorded by reviewers in an audit report."]);
+glossaryTranslations["de"].push(["Audit-Feststellung", "Ein Problem oder eine Beobachtung, die das Prüfteam im Auditbericht festhält."]);
+glossaryTranslations["es"].push(["Hallazgo de auditoría", "Problema u observación que el equipo incluye en su informe."]);
+glossaryTranslations["fr"].push(["Constat d’audit", "Problème ou observation consigné dans le rapport."]);
+glossaryTranslations["pt"].push(["Achado de auditoria", "Problema ou observação registrada pela equipe no relatório."]);
+glossaryTranslations["tr"].push(["Denetim bulgusu", "Raporda belirtilen bir sorun veya gözlem."]);
+glossaryTranslations["ru"].push(["Замечание аудита", "Проблема или наблюдение, зафиксированные в отчёте."]);
+glossaryTranslations["zh-CN"].push(["审计发现", "审计团队在报告中记录的问题或观察结果。"]);
+glossaryTranslations["ja"].push(["監査の指摘事項", "監査報告書に記録された問題や所見。"]);
+glossaryTranslations["ko"].push(["감사 지적 사항", "감사팀이 보고서에 기록한 문제나 관찰 결과."]);
