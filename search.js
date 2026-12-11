@@ -34,7 +34,7 @@ function localizeSiteSearch(language) {
   const sections = [
     ['#weeksGrid article', 'h3', '#weeks h2'],
     ['#weeksGrid .week-feature-article', '.week-feature-title', '#weeks h2'],
-    ['#glossaryExamples details', 'summary', '#glossaryExamplesTitle'],
+    ['#glossaryExamples details', 'summary', '#glossaryTitle'],
     ['#learn details', 'summary', '#learnTitle']
   ];
   for (const [selector, heading, category] of sections) {

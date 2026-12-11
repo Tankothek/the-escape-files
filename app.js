@@ -459,6 +459,9 @@ function updateViewFromUrl() {
 
   const target = document.getElementById(section.slice(1));
   const details = target?.closest('details') || target?.querySelector(':scope > details');
+  if (details?.matches('.term-example[hidden]')) {
+    $('#glossaryExamples').dispatchEvent(new Event('glossary-reveal'));
+  }
   const openedDetails = !file && details && !details.open;
   if (openedDetails) details.open = true;
   if (switchedView || openedDetails || articlesBookmark) {
