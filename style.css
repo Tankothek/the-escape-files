@@ -1243,3 +1243,70 @@ details[open] > .disclosure-summary::after {
     );
   }
 }
+
+.front-actions {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin:0 auto 16px;
+}
+.front-action {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:44px;
+  padding:8px 15px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--surface);
+  color:var(--ink);
+  font-size:.875rem;
+  font-weight:650;
+  text-align:center;
+}
+.front-action[hidden] { display:none; }
+.front-action-primary { border-color:#a47c40; background:#28231f; color:#ffd074; }
+.front-action:hover, .front-action:focus-visible { border-color:#ffd074; }
+.front-recap { max-width:860px; margin:4px auto 16px; }
+.front-recap a {
+  display:flex;
+  gap:clamp(10px,2vw,20px);
+  align-items:center;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--surface);
+}
+.front-recap a:hover, .front-recap a:focus-visible { border-color:#b88c4e; }
+.front-recap img {
+  flex:0 0 auto;
+  width:clamp(76px,17vw,160px);
+  aspect-ratio:16 / 9;
+  object-fit:cover;
+  border-radius:7px;
+}
+.front-recap-label { color:#ffd074; font-size:.75rem; font-weight:650; }
+.front-recap h2 { font-size:clamp(.95rem,2vw,1.25rem); letter-spacing:0; margin:3px 0; overflow-wrap:anywhere; }
+.front-recap p { color:var(--muted); font-size:.82rem; margin:5px 0 0; line-height:1.45; }
+.front-recap-arrow { color:#ffd074; margin-inline-start:auto; }
+.reader-glossary { margin:18px 0; }
+.reader-glossary h3 { margin:0 0 6px; color:var(--muted); font-size:.85rem; letter-spacing:0; }
+.reader-glossary ul { display:flex; flex-wrap:wrap; gap:6px; list-style:none; margin:0; padding:0; }
+.reader-glossary a {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:44px;
+  padding:5px 10px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:#ffd074;
+  font-size:.85rem;
+}
+.reader-glossary a:hover, .reader-glossary a:focus-visible { border-color:#b88c4e; }
+@media (max-width:480px) {
+  .front-actions > a { flex:1 1 124px; }
+  .front-recap a { align-items:flex-start; }
+}

@@ -15,6 +15,19 @@ const homepageTranslations = {
   ko: ['홈','주간 분석','지식 베이스','EscapeHub에서 토큰을 만들고, 찾고, 구매하는 방법.','추천 Escape File','파일 열기','아카이브로 이동','언어','파일 검색']
 };
 
+const frontNavigationCopy = {
+  en: ['New here? Start here', 'Read the latest File', 'Latest weekly article', 'This week’s Files cover {topic}.'],
+  de: ['Neu hier? Hier starten', 'Neuestes File lesen', 'Neuester Wochenartikel', 'Die Files dieser Woche erklären das Thema „{topic}“.'],
+  es: ['¿Es tu primera visita? Empieza aquí', 'Lee el File más reciente', 'Último artículo semanal', 'Los Files de la semana tratan el tema «{topic}».'],
+  fr: ['Première visite ? Commencez ici', 'Lire le dernier File', 'Dernier article de la semaine', 'Les Files de la semaine explorent le thème « {topic} ».'],
+  pt: ['Novo por aqui? Comece aqui', 'Leia o File mais recente', 'Artigo semanal mais recente', 'Os Files da semana exploram o tema “{topic}”.'],
+  tr: ['Burada yeni misiniz? Buradan başlayın', 'En yeni File’ı okuyun', 'Son haftalık makale', 'Haftanın Files konusu: {topic}.'],
+  ru: ['Впервые здесь? Начните отсюда', 'Читать последний File', 'Последняя статья недели', 'Выпуски этой недели посвящены теме «{topic}».'],
+  'zh-CN': ['第一次来？从这里开始', '阅读最新一期', '最新周刊文章', '本周各期围绕“{topic}”展开。'],
+  ja: ['初めての方はこちら', '最新のFileを読む', '最新の週次記事', '今週のFileでは「{topic}」を取り上げます。'],
+  ko: ['처음이라면 여기서 시작하세요', '최신 File 읽기', '최신 주간 기사', '이번 주 File은 ‘{topic}’을 주제로 다룹니다.']
+};
+
 const featureFiles = files.filter(file => file.status === 'published')
   .sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))
   .slice(0, 3);
@@ -512,6 +525,36 @@ const aboutTranslations = {
 const aboutNodes = [...document.querySelectorAll('[data-about]')]
   .map(node => ({ node, english: node.textContent }));
 
+function renderFrontNavigation(language) {
+  const [guide, latestFile, recap, intro] = frontNavigationCopy[language];
+  $('#frontGuideLabel').textContent = guide;
+  $('#frontFileLabel').textContent = latestFile;
+  const file = featureFiles[0];
+  const fileLink = $('#frontLatestFile');
+  fileLink.hidden = !file;
+  if (file) {
+    fileLink.href = '#file-' + file.id;
+    fileLink.dataset.open = file.id;
+  }
+
+  const card = $('#frontLatestArticle');
+  const latest = Object.entries(WEEKS).reverse().find(([, week]) => weeklyArticle(week).url);
+  card.hidden = !latest;
+  if (!latest) return;
+  const [week, details] = latest;
+  const article = weeklyArticle(details);
+  const title = weekTitle(Number(week));
+  card.innerHTML = `<a href="${escapeHTML(article.url)}">
+    ${article.cover ? `<img src="${escapeHTML(article.cover)}" alt="" loading="lazy" decoding="async">` : ''}
+    <div>
+      <span class="front-recap-label">${escapeHTML(recap)} · ${escapeHTML(strings().week)} ${weekNumber(week)}</span>
+      <h2 lang="${escapeHTML(article.lang)}">${escapeHTML(article.title)}</h2>
+      <p>${escapeHTML(intro.replace('{topic}', title))}</p>
+    </div>
+    <span class="front-recap-arrow" aria-hidden="true">↗</span>
+  </a>`;
+}
+
 function applyHomepageLanguage(code) {
   homepageLanguage = Object.hasOwn(homepageTranslations, code) ? code : 'en';
   document.documentElement.lang = homepageLanguage;
@@ -539,6 +582,7 @@ function applyHomepageLanguage(code) {
   }
   renderLearn(homepageLanguage);
   setArchiveLanguage(homepageLanguage);
+  renderFrontNavigation(homepageLanguage);
   localizeSiteSearch(homepageLanguage);
   renderFeatureText();
   setFeature(featureIndex);

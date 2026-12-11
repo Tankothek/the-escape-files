@@ -371,6 +371,36 @@ desktopReader.addEventListener('change', () => {
   if ($('#reader').open && desktopReader.matches) fitDesktopReader();
 });
 
+const readerGlossaryOverrides = {
+  '050': ['audit-scope', 'code-version', 'audit-finding']
+};
+
+function renderReaderGlossary(file, title, body) {
+  const [labels, ...definitions] = glossaryTranslations[archiveLanguage];
+  const editorialTerms = readerGlossaryOverrides[file.id];
+  const wordKey = value => cleanSearch(value).replace(/[^\p{L}\p{N}$]+/gu, ' ').trim();
+  const content = ' ' + wordKey([title, file.topic, body].join(' ')) + ' ';
+  const terms = glossaryTerms.map(([english, id, relatedFile = id], index) => {
+    const [label] = definitions[index];
+    const matchesText = [label, english].some(name => {
+      const key = wordKey(name);
+      return key.length >= 3 && content.includes(' ' + key + ' ');
+    });
+    return {id, label, relatedFile, matchesText};
+  });
+  const related = editorialTerms
+    ? editorialTerms.map(id => terms.find(term => term.id === id)).filter(Boolean)
+    : [
+        ...terms.filter(term => term.relatedFile === file.id),
+        ...terms.filter(term => term.relatedFile !== file.id && term.matchesText)
+      ].slice(0,4);
+  if (!related.length) return '';
+  return `<nav class="reader-glossary" aria-label="${escapeHTML(labels[0])}">
+    <h3>${escapeHTML(labels[0])}</h3>
+    <ul>${related.map(({id, label}) => `<li><a href="#term-${escapeHTML(id)}" data-reader-term>${escapeHTML(label)} <span aria-hidden="true">→</span></a></li>`).join('')}</ul>
+  </nav>`;
+}
+
 function renderReader(file) {
   if (!file) return;
   const viewer = $('#coverViewer');
@@ -424,6 +454,7 @@ function renderReader(file) {
   ${cover}
   <div class="reader-text">
     <p>${escapeHTML(readerBody)}</p>
+    ${renderReaderGlossary(file, title, readerBody)}
     ${contacts ? `<ul class="reader-contacts" role="list">${contacts}</ul>` : ''}
     <div class="reader-links">${externalLink(file.x,copy.post)}
       ${externalLink(source?.url,sourceLabel)}
@@ -536,6 +567,19 @@ function resetArchive() {
 }
 
 document.addEventListener('click', event => {
+  const readerTerm = event.target.closest('[data-reader-term]');
+  if (readerTerm && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+    const target = document.getElementById(readerTerm.hash.slice(1));
+    if (target) {
+      event.preventDefault();
+      history.pushState(null, '', readerTerm.hash);
+      updateViewFromUrl();
+      target.scrollIntoView({block:'start'});
+      (target.matches('summary') ? target : target.querySelector('summary'))?.focus({preventScroll:true});
+      return;
+    }
+  }
+
   const readerStep = event.target.closest('[data-reader-step]');
   if (readerStep) {
     event.preventDefault();
