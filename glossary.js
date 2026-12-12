@@ -2244,3 +2244,39 @@ glossaryTranslations["ru"].push(["Замечание аудита", "Пробл�
 glossaryTranslations["zh-CN"].push(["审计发现", "审计团队在报告中记录的问题或观察结果。"]);
 glossaryTranslations["ja"].push(["監査の指摘事項", "監査報告書に記録された問題や所見。"]);
 glossaryTranslations["ko"].push(["감사 지적 사항", "감사팀이 보고서에 기록한 문제나 관찰 결과."]);
+
+glossaryTerms.push(["Total token supply", "token-total-supply", null, 10]);
+glossaryTranslations["en"].push(["Total token supply", "The number of token units that exist. Creating new units raises it. Transferring existing units leaves it unchanged."]);
+glossaryTranslations["de"].push(["Token-Gesamtmenge", "Die Anzahl aller vorhandenen Einheiten eines Tokens. Neue Einheiten erhöhen die Menge. Beim Senden vorhandener Einheiten bleibt sie gleich."]);
+glossaryTranslations["es"].push(["Cantidad total de tokens", "Número de unidades de un token que existen. Crear unidades aumenta el total. Transferir unidades existentes lo deja igual."]);
+glossaryTranslations["fr"].push(["Quantité totale de jetons", "Nombre d’unités d’un jeton qui existent. Créer des unités augmente le total. Transférer des unités existantes le laisse inchangé."]);
+glossaryTranslations["pt"].push(["Quantidade total de tokens", "Número de unidades de um token que existem. Criar unidades aumenta o total. Transferir unidades existentes mantém o total."]);
+glossaryTranslations["tr"].push(["Toplam token arzı", "Bir tokenin mevcut birim sayısıdır. Yeni birimler üretmek toplamı artırır. Mevcut birimleri göndermek toplamı değiştirmez."]);
+glossaryTranslations["ru"].push(["Общее количество токенов", "Количество всех существующих единиц токена. Выпуск новых единиц увеличивает его. Передача уже выпущенных единиц его не меняет."]);
+glossaryTranslations["zh-CN"].push(["代币总量", "某种代币现有的单位总数。创建新单位会增加总量，转移已有单位则不会改变总量。"]);
+glossaryTranslations["ja"].push(["トークンの総供給量", "存在するトークンの単位数です。新たに発行すると増え、すでにある単位を送っても変わりません。"]);
+glossaryTranslations["ko"].push(["토큰 총공급량", "현재 존재하는 토큰의 전체 수량입니다. 새 토큰을 만들면 늘어나고, 기존 토큰을 보내면 그대로 유지됩니다."]);
+
+glossaryTerms.push(["Admin permissions", "admin-permissions", null, 10]);
+glossaryTranslations["en"].push(["Admin permissions", "The rights a program gives selected accounts to use particular management functions, such as changing a setting."]);
+glossaryTranslations["de"].push(["Verwaltungsrechte", "Rechte, die ein Programm bestimmten Konten für Verwaltungsaufgaben gibt, etwa für das Ändern einer Einstellung."]);
+glossaryTranslations["es"].push(["Permisos de administración", "Derechos que un programa otorga a ciertas cuentas para tareas de gestión, como cambiar un ajuste."]);
+glossaryTranslations["fr"].push(["Droits d’administration", "Droits accordés par un programme à certains comptes pour des tâches de gestion, comme modifier un réglage."]);
+glossaryTranslations["pt"].push(["Permissões de administração", "Direitos que um programa concede a certas contas para tarefas de gestão, como alterar uma configuração."]);
+glossaryTranslations["tr"].push(["Yönetici izinleri", "Bir programın, ayar değiştirmek gibi yönetim işlemleri için belirli hesaplara verdiği yetkilerdir."]);
+glossaryTranslations["ru"].push(["Права администратора", "Права, которые программа даёт отдельным аккаунтам для управления, например для изменения настроек."]);
+glossaryTranslations["zh-CN"].push(["管理权限", "程序授予特定账户的权利，可用于更改设置等管理操作。"]);
+glossaryTranslations["ja"].push(["管理権限", "設定の変更など、特定の管理操作のために、プログラムが指定したアカウントに与える権限です。"]);
+glossaryTranslations["ko"].push(["관리 권한", "설정 변경 같은 관리 기능을 사용할 수 있도록 프로그램이 특정 계정에 부여하는 권한입니다."]);
+
+glossaryTerms.push(["Transfer pause", "token-transfer-pause", null, 10]);
+glossaryTranslations["en"].push(["Transfer pause", "A function in some token programs that temporarily blocks covered transfers until they are enabled again."]);
+glossaryTranslations["de"].push(["Übertragungspause", "Eine Funktion in manchen Token-Programmen, die bestimmte Übertragungen vorübergehend sperrt, bis sie wieder freigegeben werden."]);
+glossaryTranslations["es"].push(["Pausa de transferencias", "Función en algunos programas de tokens que bloquea temporalmente ciertas transferencias hasta que se habilitan de nuevo."]);
+glossaryTranslations["fr"].push(["Pause des transferts", "Fonction de certains programmes de jetons qui bloque temporairement certains transferts jusqu’à leur réactivation."]);
+glossaryTranslations["pt"].push(["Pausa nas transferências", "Função de alguns programas de tokens que bloqueia temporariamente certas transferências até que voltem a ser permitidas."]);
+glossaryTranslations["tr"].push(["Transferleri duraklatma", "Bazı token programlarında belirli transferleri yeniden izin verilene kadar geçici olarak durduran işlevdir."]);
+glossaryTranslations["ru"].push(["Приостановка переводов", "Функция некоторых программ токенов, которая временно блокирует определённые переводы до их возобновления."]);
+glossaryTranslations["zh-CN"].push(["暂停转账", "某些代币程序的功能，可暂时阻止受影响的转账，直至转账功能恢复。"]);
+glossaryTranslations["ja"].push(["送金の一時停止", "一部のトークンのプログラムで、対象となる送金を再開されるまで一時的に止める機能です。"]);
+glossaryTranslations["ko"].push(["전송 일시 중지", "일부 토큰 프로그램에서 해당 전송을 다시 허용할 때까지 잠시 막는 기능입니다."]);

@@ -8,7 +8,7 @@ const WEEKS = {
   7:{title:'Official Access',article:'How to Get Help with EscapeHub',articleUrl:'https://paragraph.com/@tankothek-2c2d/how-to-get-help-with-escapehub', articleCover:'article-cover-how-to-get-help-with-escapehub.jpg'},
   8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'},
   9:{title:'Crypto Bridges',article:"EscapeHub Bridge: What to Check Before and After You Send",articleUrl:'https://paragraph.com/@tankothek-2c2d/escapehub-bridge-what-to-check-before-and-after-you-send',articleCover:'article-cover-escapehub-bridge.jpg'},
-  10:{title:"Software Audits",articleUrl:null}
+  10:{title:"Software Audits",article:"What You Can Learn From EscapeHub’s $ESC Audit",articleUrl:"https://paragraph.com/@tankothek-2c2d/what-you-can-learn-from-escapehub-s-dollaresc-audit",articleCover:"article-cover-escapehub-esc-audit.jpg"}
 };
 
 const XIDS = [
