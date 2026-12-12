@@ -50,16 +50,14 @@ function localizeSiteSearch(language) {
       });
     }
   }
-  for (const [index, item] of [...document.querySelectorAll('#knowledge .knowledge-grid article')].entries()) {
-    item.id = 'knowledge-topic-' + (index + 1);
-    siteSearchItems.push({
-      href:'#' + item.id,
-      title:item.querySelector('h3').textContent,
-      text:item.textContent,
-      excerpt:item.querySelector('p').textContent,
-      group:$('#knowledge h2').textContent
-    });
-  }
+  const docs = $('#escapehubDocs');
+  const documentationTitle = docs.querySelector('[data-label="documentation"]').textContent;
+  siteSearchItems.push({
+    href:'#' + docs.id,
+    title:documentationTitle,
+    text:documentationTitle,
+    group:$('#knowledge .eyebrow').textContent
+  });
   siteSearchItems = siteSearchItems.map(item => ({...item,
     searchableTitle:cleanSearch(item.title + ' ' + item.group),
     searchableText:cleanSearch(item.text)
