@@ -5,7 +5,7 @@ const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({
 const externalLink = (url, label, {newTab = true} = {}) => {
   if (!url) return '';
   const linkTarget = newTab ? ' target="_blank" rel="noopener noreferrer"' : ' rel="noreferrer"';
-  return `<a href="${escapeHTML(url)}"${linkTarget}>${escapeHTML(label)} <span aria-hidden="true">${newTab ? '↗︎' : '→'}</span></a>`;
+  return `<a href="${escapeHTML(url)}"${linkTarget}>${escapeHTML(label)}</a>`;
 };
 const weekNumber = number => String(number).padStart(2, '0');
 
@@ -101,6 +101,13 @@ const guideLabels = {
 const guidePaths = [[27, 28, 29, 30], [11, 1, 4, 18], [12, 6, 16, 21]];
 const readingOrder = files.filter(file => file.status !== 'planned').sort((a, b) => a.n - b.n);
 const lastReadKey = 'escape-files-last-read';
+const completedKey = 'escape-files-read';
+const publishedIds = new Set(files.filter(file => file.status === 'published').map(file => file.id));
+let completed = new Set();
+try {
+  const entries = JSON.parse(localStorage.getItem(completedKey) || '[]');
+  if (Array.isArray(entries)) completed = new Set(entries.filter(id => publishedIds.has(id)));
+} catch {}
 let lastReadId;
 try { lastReadId = localStorage.getItem(lastReadKey); } catch {}
 
@@ -115,8 +122,18 @@ function renderLastRead() {
   const container = $('#lastRead');
   container.hidden = !file;
   if (!file) return;
-  const [, label] = glossaryTranslations[archiveLanguage][0];
-  container.innerHTML = `<h3>${label}</h3>${fileLink(file, '#' + file.id + ' · ' + fileText(file).title)}`;
+  container.innerHTML = `<a href="#file-${file.id}" data-open="${file.id}">
+    <strong>${escapeHTML(magCopy().resume)}</strong> <span>${file.id} · ${escapeHTML(fileText(file).title)}</span>
+  </a>`;
+}
+
+function readerControls(file) {
+  const marked = saved.has(file.id);
+  const done = completed.has(file.id);
+  const copy = strings();
+  const labels = magCopy();
+  return `<button type="button" data-save="${file.id}" aria-pressed="${marked}"><span aria-hidden="true">${marked ? '♥' : '♡'}</span>${escapeHTML(marked ? copy.unsave : copy.save)}</button>
+    ${publishedIds.has(file.id) ? `<button type="button" data-complete="${file.id}" aria-pressed="${done}"><span aria-hidden="true">${done ? '✓' : '○'}</span>${escapeHTML(done ? labels.read : labels.markRead)}</button>` : ''}`;
 }
 
 function renderGlossary() {
@@ -179,6 +196,8 @@ function setArchiveLanguage(language) {
   document.querySelectorAll('[data-archive]').forEach(node => {
     node.textContent = copy[node.dataset.archive];
   });
+  $('.filters [data-filter="read"]').textContent = magCopy().read;
+  $('.filters [data-filter="unread"]').textContent = magCopy().unread;
   $('.filters').setAttribute('aria-label',copy.view);
   $('#close').setAttribute('aria-label',copy.close);
   const [newest, oldest] = sortLabels[archiveLanguage];
@@ -217,7 +236,8 @@ function fileCard(file) {
       <button class="bookmark" data-save="${file.id}" aria-label="${marked ? copy.unsave : copy.save} · ${copy.file} ${file.id}" aria-pressed="${marked}">${marked ? '♥' : '♡'}</button></div>
       <h3><button class="title-button" data-open="${file.id}">${escapeHTML(title)}</button></h3>
       <p>${escapeHTML(topic)}</p>
-      <div class="card-foot"><time datetime="${file.date}">${formatFileDate(file.date)}</time><button data-open="${file.id}">${copy.open} ↗</button></div>
+      <div class="card-foot"><time datetime="${file.date}">${formatFileDate(file.date)}</time>
+        ${completed.has(file.id) ? `<span class="complete-note">✓ ${escapeHTML(magCopy().read)}</span>` : ''}<button data-open="${file.id}">${copy.open}</button></div>
     </div>
   </article>`;
 }
@@ -235,6 +255,8 @@ function renderArchive() {
   const week = $('#week').value;
   const topic = $('#topic').value;
   const shown = files.filter(file => {
+    if (filter === 'read' && !completed.has(file.id)) return false;
+    if (filter === 'unread' && (!publishedIds.has(file.id) || completed.has(file.id))) return false;
     if (filter === 'saved' && !saved.has(file.id)) return false;
     if (week !== 'all' && Number(week) !== file.week) return false;
     if (topic !== 'all' && !file.tags.includes(topic)) return false;
@@ -248,7 +270,7 @@ function renderArchive() {
   $('#empty').hidden = Boolean(shown.length);
   $('#results').textContent = strings().range(shown.length, files.length);
   $('#savedCount').textContent = saved.size;
-  document.querySelectorAll('[data-filter]').forEach(button =>
+  document.querySelectorAll('.filters [data-filter]').forEach(button =>
     button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
 }
 
@@ -372,7 +394,8 @@ desktopReader.addEventListener('change', () => {
 });
 
 const readerGlossaryOverrides = {
-  '050': ['audit-scope', 'code-version', 'audit-finding']
+  '050': ['audit-scope', 'code-version', 'audit-finding'],
+  '051': ['022', 'usdc', 'eth', 'sol']
 };
 
 function renderReaderGlossary(file, title, body) {
@@ -454,6 +477,8 @@ function renderReader(file) {
   ${cover}
   <div class="reader-text">
     <p>${escapeHTML(readerBody)}</p>
+    <div class="reader-controls">${readerControls(file)}</div>
+    <div class="sr-only" id="readerStatus" role="status"></div>
     ${renderReaderGlossary(file, title, readerBody)}
     ${contacts ? `<ul class="reader-contacts" role="list">${contacts}</ul>` : ''}
     <div class="reader-links">${externalLink(file.x,copy.post)}
@@ -509,8 +534,10 @@ function updateViewFromUrl() {
 
   let navigationSection = section;
   if (target?.closest('#weeks')) navigationSection = '#weeks';
-  else if (target?.closest('.glossary')) navigationSection = '#glossaryTitle';
-  document.querySelectorAll('.site-nav a').forEach(link => {
+  else if (target?.closest('#knowledge')) navigationSection = '#glossaryTitle';
+  else if (target?.closest('#learn')) navigationSection = '#learn';
+  else if (target?.closest('.front, #guide')) navigationSection = '#start';
+  document.querySelectorAll('#navLinks a').forEach(link => {
     const isCurrent = link.hash === navigationSection;
     link.classList.toggle('nav-current', isCurrent);
     if (isCurrent) link.setAttribute('aria-current','location');
@@ -603,6 +630,20 @@ document.addEventListener('click', event => {
     openFile(open.dataset.open);
   }
 
+  const complete = event.target.closest('[data-complete]');
+  if (complete) {
+    const id = complete.dataset.complete;
+    if (completed.has(id)) completed.delete(id);
+    else completed.add(id);
+    try { localStorage.setItem(completedKey, JSON.stringify([...completed])); } catch {}
+    $('.reader-controls').innerHTML = readerControls(fileAtHash());
+    $('[data-complete]').focus({preventScroll:true});
+    $('#readerStatus').textContent = completed.has(id) ? magCopy().read : magCopy().unread;
+    renderProgress();
+    renderArchive();
+    return;
+  }
+
   const bookmark = event.target.closest('[data-save]');
   if (bookmark) {
     const id = bookmark.dataset.save;
@@ -610,7 +651,14 @@ document.addEventListener('click', event => {
     else saved.add(id);
     try { localStorage.setItem('escape-files-saved',JSON.stringify([...saved])); } catch {}
     renderArchive();
-    (document.querySelector(`[data-save="${id}"]`) || document.querySelector('[data-filter="saved"]')).focus({preventScroll:true});
+    $('#homeSavedCount').textContent = saved.size;
+    if (bookmark.closest('#reader')) {
+      $('.reader-controls').innerHTML = readerControls(fileAtHash());
+      $('#reader [data-save]').focus({preventScroll:true});
+      $('#readerStatus').textContent = saved.has(id) ? strings().stored : strings().removed;
+      return;
+    }
+    (document.querySelector(`#library [data-save="${id}"]`) || document.querySelector('.filters [data-filter="saved"]')).focus({preventScroll:true});
     const toast = $('#toast');
     toast.textContent = saved.has(id) ? strings().stored : strings().removed;
     toast.classList.add('show');
@@ -620,6 +668,10 @@ document.addEventListener('click', event => {
 
   const view = event.target.closest('[data-filter]');
   if (view) {
+    if (view.hasAttribute('data-home-filter')) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      resetArchive();
+    }
     filter = view.dataset.filter;
     renderArchive();
   }

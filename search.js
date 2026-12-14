@@ -50,6 +50,11 @@ function localizeSiteSearch(language) {
       });
     }
   }
+  for (const id of ['weeklyChallenge','dailyTerm','quickQuiz']) {
+    const node = document.getElementById(id);
+    siteSearchItems.push({href:'#' + id, title:node.querySelector('.kicker').textContent,
+      text:node.textContent, excerpt:node.querySelector('h2,h3').textContent, group:homepageTranslations[language][0]});
+  }
   const docs = $('#escapehubDocs');
   const documentationTitle = docs.querySelector('[data-label="documentation"]').textContent;
   siteSearchItems.push({

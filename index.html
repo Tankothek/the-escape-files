@@ -17,31 +17,45 @@
 <meta name="twitter:image:alt" content="The Escape Files. How to create, discover and buy tokens on EscapeHub.">
 <style>html.preparing-language body { visibility: hidden; }</style>
 <script>
+  try {
+    if (localStorage.getItem('tankothek-theme') === 'light') document.documentElement.dataset.theme = 'light';
+  } catch {}
   document.documentElement.classList.add('preparing-language');
   document.addEventListener('DOMContentLoaded', () => {
     document.documentElement.classList.remove('preparing-language');
   }, {once:true});
 </script>
-<link rel="stylesheet" href="style.css?v=63"></head><body>
+<link rel="stylesheet" href="style.css?v=64">
+<link rel="stylesheet" href="magazine.css?v=1"></head><body>
 <a class="skip" href="#library" data-label="skip">Skip to archive</a>
 <header id="start" class="masthead" tabindex="-1">
   <nav class="site-nav" aria-label="Navigation">
+    <a class="wordmark" href="#start">
+      <img src="brand-t.webp" alt="" width="68" height="68">
+      <span>THE ESCAPE FILES<small>by Tankothek</small></span>
+    </a>
     <button type="button" class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">
-      <span class="nav-toggle-icon" aria-hidden="true"></span><span id="navToggleLabel">Menu</span>
+      <span aria-hidden="true"></span><span class="sr-only" id="navToggleLabel">Menu</span>
     </button>
     <div class="nav-links" id="navLinks">
-      <a class="nav-current" href="#start"><span class="nav-icon nav-home" aria-hidden="true">⌂</span><span data-label="home">Home</span></a>
-      <a href="#library" data-reset-archive><span class="nav-icon"><span class="portal-icon portal-files" aria-hidden="true"><span class="portal-file-front"><span class="portal-file-mark"></span></span></span></span><span data-archive="all">All files</span></a>
-      <a href="#weeks"><span class="nav-icon"><span class="portal-icon portal-weeks" aria-hidden="true"><span class="calendar-page"><span class="calendar-dates"></span></span></span></span><span data-label="weeks">Weekly analyses</span></a>
-      <a href="#knowledge"><span class="nav-icon"><span class="portal-icon portal-knowledge" aria-hidden="true"><span class="book-page book-page-left"></span><span class="book-page book-page-right"></span></span></span><span data-label="knowledge">Knowledge Base</span></a>
-      <a href="#glossaryTitle"><span class="nav-icon nav-glossary" aria-hidden="true"></span><span id="glossaryNav">Glossary</span></a>
-      <a href="#learn"><span class="nav-icon nav-question" aria-hidden="true">?</span><span id="learnNav">Questions &amp; answers</span></a>
+      <a class="nav-current" href="#start" data-label="home">Home</a>
+      <a href="#library" data-reset-archive data-archive="all">All files</a>
+      <a href="#weeks" data-label="weeks">Weekly analyses</a>
+      <a href="#glossaryTitle" id="glossaryNav">Glossary</a>
+      <a href="#learn" id="learnNav">Questions &amp; answers</a>
     </div>
     <div class="nav-tools">
       <button type="button" id="openSiteSearch" class="site-search-trigger" aria-label="Search website" aria-haspopup="dialog">
         <span class="search-symbol" aria-hidden="true"></span>
       </button>
+      <button type="button" id="themeSwitch" aria-label="Light mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></g>
+          <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+        </svg>
+      </button>
       <label class="language-picker">
+      <span aria-hidden="true" id="languageCode">EN</span>
       <select id="language" aria-label="Language">
         <option value="en">🇬🇧 English</option><option value="de">🇩🇪 Deutsch</option>
         <option value="es">🇪🇸 Español</option><option value="fr">🇫🇷 Français</option>
@@ -56,37 +70,39 @@
 <main>
 <div id="homeView">
   <section class="front" aria-labelledby="front-title">
-    <div class="front-hero">
-      <canvas class="hero-scene" aria-hidden="true"></canvas>
-      <div class="front-title">
-        <a class="hero-logo-link" href="https://escapehub.ai/" target="_blank" rel="noopener noreferrer">
-          <img class="hero-mark" src="escapehub-logo.svg" width="76" height="76" alt="EscapeHub">
-        </a>
-        <div><h1 id="front-title">THE <em>ESCAPE FILES</em></h1>
-        <p data-label="subtitle">How to create, discover and buy tokens on EscapeHub.</p></div>
+    <article class="lead-story" id="leadStory">
+      <div class="lead-scene"><img id="leadImage" fetchpriority="high" alt=""></div>
+      <div class="lead-body">
+        <p class="kicker" id="leadDate"></p>
+        <h1 id="front-title"></h1>
+        <p id="leadSummary"></p>
+        <div class="lead-actions">
+          <a class="gold-link" id="frontLatestFile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"><path d="M12 6C8 3 5 3 2 4v15c3-1 6-1 10 2 4-3 7-3 10-2V4c-3-1-6-1-10 2v15"/></svg><span id="frontFileLabel"></span></a>
+          <a href="#guide" id="frontGuideLabel"></a>
+        </div>
+        <div id="lastRead" class="last-read" hidden></div>
       </div>
-    </div>
-    <div class="front-actions">
-      <a class="front-action front-action-primary" href="#guide"><span id="frontGuideLabel"></span><span aria-hidden="true">↓</span></a>
-      <a class="front-action" id="frontLatestFile"><span id="frontFileLabel"></span><span aria-hidden="true">→</span></a>
-    </div>
-    <article class="featured" id="featured" aria-labelledby="featuredTitle">
-      <a class="featured-slide" draggable="false">
-        <div class="featured-cover"><img alt="" fetchpriority="high" draggable="false"></div>
-        <div class="featured-copy"><div class="eyebrow" data-label="featured">Featured Escape File</div>
-        <h2 id="featuredTitle"></h2><p></p><span class="featured-arrow" aria-hidden="true">→</span></div>
-      </a>
     </article>
-    <div class="feature-pages" id="featurePages"></div>
-    <div id="frontLatestArticle" class="front-recap" hidden></div>
+    <div class="front-grid">
+      <article id="frontLatestArticle" class="weekly-editorial" hidden></article>
+      <section id="quickQuiz" class="quick-quiz" aria-labelledby="quickHeading"></section>
+    </div>
+    <div id="progressStrip" class="progress-strip"></div>
+    <div class="discovery">
+      <section id="featured" aria-labelledby="featuredTitle">
+        <div class="discovery-title"><h2 id="featuredTitle"></h2><a href="#library" data-reset-archive data-archive="all">All files</a></div>
+        <div id="focusList"></div>
+      </section>
+      <section id="dailyTerm" class="daily-term" aria-labelledby="dailyTermTitle"></section>
+    </div>
   </section>
 <section id="guide" class="library extra-section" aria-labelledby="guideTitle">
   <div class="section-head"><h2 id="guideTitle">Start here</h2></div>
-  <div id="lastRead" class="last-read" hidden></div>
   <div class="weeks-grid" id="guidePaths"></div>
 </section>
 <section id="weeks" lang="en" class="library extra-section">
   <div class="section-head"><h2 data-archive="weeks">Weekly analyses</h2></div>
+  <div id="weeklyChallenge" class="weekly-challenge"></div>
   <div id="weeksGrid" class="week-timeline"></div>
 </section>
 <section id="knowledge" lang="en" class="library extra-section" aria-labelledby="glossaryTitle">
@@ -100,7 +116,6 @@
   <p class="knowledge-documentation">
     <a id="escapehubDocs" href="https://presale.escapehub.ai/learn/" target="_blank" rel="noopener noreferrer">
       <span data-label="documentation">Official EscapeHub documentation</span>
-      <span aria-hidden="true">↗</span>
     </a>
   </p>
 </section>
@@ -111,7 +126,7 @@
   <h3 id="learnQuestionsTitle">Quick answers</h3>
   <div class="learn-list" id="learnList"></div>
 </section>
-<section id="about" class="about"><div><div class="eyebrow" data-about="aboutLabel">BEHIND THE LIBRARY</div><h2><span data-about="aboutTitle">Less noise.</span><br><em data-about="aboutAccent">More understanding.</em></h2></div><div><p data-about="aboutIntro">The Escape Files is an independent editorial series by Tankothek, exploring the ideas and mechanics behind EscapeHub through concise explanations and visual stories.</p><p data-about="aboutArchive">The library combines original editions and archive summaries from the series. It is not live product documentation. Details may have changed since publication. Visit EscapeHub for current official information.</p><a href="https://escapehub.ai" target="_blank" rel="noopener noreferrer" data-about="aboutLink">Visit EscapeHub ↗</a></div></section>
+<section id="about" class="about"><div><div class="eyebrow" data-about="aboutLabel">BEHIND THE LIBRARY</div><h2><span data-about="aboutTitle">Less noise.</span><br><em data-about="aboutAccent">More understanding.</em></h2></div><div><p data-about="aboutIntro">The Escape Files is an independent editorial series by Tankothek, exploring the ideas and mechanics behind EscapeHub through concise explanations and visual stories.</p><p data-about="aboutArchive">The library combines original editions and archive summaries from the series. It is not live product documentation. Details may have changed since publication. Visit EscapeHub for current official information.</p><a href="https://escapehub.ai" target="_blank" rel="noopener noreferrer" data-about="aboutLink">Visit EscapeHub</a></div></section>
 </div>
 <section id="library" lang="en" class="library" aria-labelledby="archiveTitle" hidden>
   <div class="section-head"><h2 id="archiveTitle" tabindex="-1" data-archive="archive">Escape Files archive</h2></div>
@@ -122,6 +137,8 @@
   </div>
   <div class="filters" role="group" aria-label="Archive view">
     <button data-filter="all" data-archive="all" aria-pressed="true">All files</button>
+    <button data-filter="unread" aria-pressed="false"></button>
+    <button data-filter="read" aria-pressed="false"></button>
     <button data-filter="saved" aria-pressed="false">♡ <span data-archive="saved">Saved</span> <span id="savedCount">0</span></button>
   </div>
   <div class="select-filters">
@@ -144,6 +161,10 @@
   </p>
 </footer>
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></button>
+<dialog id="weekQuiz" aria-labelledby="weekQuizTitle">
+  <button type="button" id="closeQuiz" class="close" autofocus aria-label="Close"><span aria-hidden="true">×</span></button>
+  <div id="weekQuizBody"></div>
+</dialog>
 <dialog lang="en" id="reader" aria-labelledby="readerTitle"><button id="close" autofocus class="close" aria-label="Close file"><span aria-hidden="true">×</span></button><div id="readerScroll"><div id="readerContent"></div></div><nav class="reader-pagination"></nav></dialog>
 <dialog id="coverViewer" class="cover-viewer" aria-label="Enlarge cover">
   <button type="button" id="closeCover" class="close" aria-label="Close image" autofocus><span aria-hidden="true">×</span></button>
@@ -162,4 +183,4 @@
   <p id="siteSearchStatus" class="site-search-status" role="status"></p>
   <ul id="siteSearchResults"></ul>
 </dialog>
-<div id="toast" role="status"></div><script src="data.js?v=35"></script><script src="file-locales.js?v=24"></script><script src="glossary.js?v=14"></script><script src="term-examples.js?v=13"></script><script src="examples.js?v=5"></script><script src="share-files.js?v=59f10c1f"></script><script src="app.js?v=47"></script><script src="learn.js?v=5"></script><script src="search.js?v=6"></script><script src="home.js?v=31"></script><script src="banner.js?v=5" defer></script><script src="scroll-reveal.js?v=3" defer></script></body></html>
+<div id="toast" role="status"></div><script src="data.js?v=35"></script><script src="file-locales.js?v=24"></script><script src="glossary.js?v=14"></script><script src="term-examples.js?v=13"></script><script src="examples.js?v=5"></script><script src="share-files.js?v=59f10c1f"></script><script src="app.js?v=48"></script><script src="learn.js?v=5"></script><script src="search.js?v=7"></script><script src="magazine-content.js?v=1"></script><script src="magazine.js?v=1"></script><script src="home.js?v=32"></script><script src="scroll-reveal.js?v=3" defer></script></body></html>

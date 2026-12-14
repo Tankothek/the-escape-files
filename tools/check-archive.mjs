@@ -46,3 +46,44 @@ for(const [n,w] of Object.entries(WEEKS)){
 }
 assert.equal(Object.keys(fileLocales).length,8,'Expected eight additional languages');
 console.log('Archive checks passed: '+files.length+' Files, '+Object.keys(WEEKS).length+' weeks.');
+
+// The homepage is selected from the archive, with optional per-edition artwork.
+const {magazineStrings,leadEditions,recapHeadlines,quizTopics,weeklyQuestions,
+       glossaryTerms,glossaryTranslations,termExampleTranslations} = runInNewContext(
+  ['magazine-content.js','glossary.js','term-examples.js'].map(read).join('\n') +
+  '\n;({magazineStrings,leadEditions,recapHeadlines,quizTopics,weeklyQuestions,' +
+  'glossaryTerms,glossaryTranslations,termExampleTranslations})', {}, {timeout:5000});
+const terms = new Set(glossaryTerms.map(t => t[1]));
+assert.equal(terms.size,glossaryTerms.length,'Duplicate glossary key');
+for (const [id,entry] of Object.entries(leadEditions)) {
+  assert(ids.has(id),'Unknown lead File '+id);
+  if (entry.image) assert(exists(entry.image),'Missing lead artwork '+id);
+  if (entry.term) assert(terms.has(entry.term),'Unknown quick quiz term '+id);
+}
+for (const [week,keys] of Object.entries(quizTopics)) {
+  assert(WEEKS[week] && keys.length===5 && new Set(keys).size===5 && keys.every(id=>terms.has(id)), 'Invalid quiz terms for week '+week);
+}
+for (const lang of ['en','de',...Object.keys(fileLocales)]) {
+  const ui = magazineStrings[lang];
+  assert(Object.keys(magazineStrings.en).every(key => nonempty(ui[key])), 'Missing interface copy '+lang);
+  assert.equal(glossaryTranslations[lang].length,terms.size+1,'Incomplete glossary '+lang);
+  for (const id of terms) {
+    if (['001','006','016'].includes(id)) continue; // Dedicated components in examples.js
+    assert(termExampleTranslations[lang][id]?.[0]?.length>=2, 'Missing activity '+id+' / '+lang);
+  }
+  for (const [id,entry] of Object.entries(leadEditions)) {
+    if (!entry.copy) continue;
+    const row=entry.copy[lang];
+    assert(row?.length===6 && row.slice(1).every(nonempty) && entry.term, 'Incomplete lead '+id+' / '+lang);
+  }
+  for (const [week,headlines] of Object.entries(recapHeadlines)) {
+    assert(WEEKS[week] && nonempty(headlines[lang]),'Missing recap '+week+' / '+lang);
+  }
+  for (const [week,set] of Object.entries(weeklyQuestions)) {
+    assert(WEEKS[week] && set.correct.length===5 && set.correct.every(c=>c===0||c===1), 'Invalid answers '+week);
+    const rows=set[lang];
+    assert(rows?.length===5 && rows.every(q=>q.length===4 && q.every(nonempty) && q[1]!==q[2]) &&
+      new Set(rows.map(q=>q[0])).size===5, 'Invalid weekly quiz '+week+' / '+lang);
+  }
+}
+console.log('Magazine checks passed: 10 languages, '+terms.size+' terms and matching activities.');

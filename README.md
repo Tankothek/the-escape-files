@@ -33,3 +33,12 @@ Run `node tools/check-archive.mjs` before publishing. The same check runs on Git
 ## Privacy
 
 Saved files stay in browser localStorage on the current device. The footer uses a shared [Hits](https://hits.sh/) counter for page visits from the date it was added. No account system or submission forms. Google Fonts provides typography, with system fallbacks. External links use separate tabs.
+
+## Magazine homepage
+
+The newest published File leads the page. The three newest Files remain in focus. The latest published weekly article is selected independently. Keep the existing File poster and original article cover intact. Optional presentation data lives in `magazine-content.js`.
+
+- `leadEditions["NNN"]` can set `image` to a wide text-free WebP (about 2.45:1, with the subject in the right half) and `term` to the ID of an interactive glossary example. Without a separate illustration, the current File cover is used. Each optional localized `copy` row contains the heading continuation, teaser, quick question, incorrect choice, correct choice and explanation. The main heading comes from the translated File.
+- `recapHeadlines[week]` gives a concise localized headline. The link still points to the original article in `WEEKS`.
+- `quizTopics[week]` selects five distinct relevant glossary IDs. A quiz can use those definitions directly. For a tailored weekly quiz, provide `weeklyQuestions[week]` with five questions per language in the same order and a shared zero-based answer key. Use verified, published material only.
+- Bump the relevant script versions in `index.html`. Run `node tools/check-archive.mjs` before publishing. The term of the day rotates on the Vienna calendar. Read markers, last opened File, theme and saved items stay in browser storage.
