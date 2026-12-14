@@ -543,6 +543,7 @@ function updateViewFromUrl() {
     if (isCurrent) link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
   });
+  window.tankothekStats?.view();
 }
 
 function openFile(id) {
@@ -568,6 +569,7 @@ async function shareFile(button) {
   if (typeof navigator.share === 'function') {
     try {
       await navigator.share({title:'File ' + file.id + ' · ' + file.title, url:url.href});
+      window.tankothekStats?.event('file_share', {file:file.id, method:'share'});
       return;
     } catch (error) {
       if (error.name === 'AbortError') return;
@@ -576,6 +578,7 @@ async function shareFile(button) {
   const controls = button.closest('.reader-share');
   try {
     await navigator.clipboard.writeText(url.href);
+    window.tankothekStats?.event('file_share', {file:file.id, method:'copy'});
     controls.querySelector('[role="status"]').textContent = shareLabels[archiveLanguage][2];
   } catch {
     const input = controls.querySelector('input');
@@ -635,6 +638,7 @@ document.addEventListener('click', event => {
     const id = complete.dataset.complete;
     if (completed.has(id)) completed.delete(id);
     else completed.add(id);
+    window.tankothekStats?.event(completed.has(id) ? 'file_read' : 'file_unread', {file:id});
     try { localStorage.setItem(completedKey, JSON.stringify([...completed])); } catch {}
     $('.reader-controls').innerHTML = readerControls(fileAtHash());
     $('[data-complete]').focus({preventScroll:true});
@@ -649,6 +653,7 @@ document.addEventListener('click', event => {
     const id = bookmark.dataset.save;
     if (saved.has(id)) saved.delete(id);
     else saved.add(id);
+    window.tankothekStats?.event(saved.has(id) ? 'file_save' : 'file_unsave', {file:id});
     try { localStorage.setItem('escape-files-saved',JSON.stringify([...saved])); } catch {}
     renderArchive();
     $('#homeSavedCount').textContent = saved.size;

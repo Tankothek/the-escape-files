@@ -95,8 +95,7 @@ const aboutTranslations = {
     "aboutArchive": "Das Archiv enthält Originalausgaben und Zusammenfassungen. Einzelne Angaben können sich seit der Veröffentlichung geändert haben. Aktuelle offizielle Informationen findest du bei EscapeHub.",
     "aboutLink": "Zu EscapeHub",
     "footerNote": "Unabhängiges Archiv von Tankothek",
-    "footerBack": "Zurück zum Archiv ↑",
-    "footerVisits": "Seitenbesuche"
+    "footerBack": "Zurück zum Archiv ↑"
   },
   "es": {
     "aboutLabel": "Sobre el archivo",
@@ -106,8 +105,7 @@ const aboutTranslations = {
     "aboutArchive": "El archivo reúne ediciones originales y resúmenes. Algunos detalles pueden haber cambiado desde su publicación. Consulta EscapeHub para obtener información oficial actualizada.",
     "aboutLink": "Visitar EscapeHub",
     "footerNote": "Archivo independiente de Tankothek",
-    "footerBack": "Volver al archivo ↑",
-    "footerVisits": "Visitas a la página"
+    "footerBack": "Volver al archivo ↑"
   },
   "fr": {
     "aboutLabel": "À propos des archives",
@@ -117,8 +115,7 @@ const aboutTranslations = {
     "aboutArchive": "Les archives réunissent des éditions originales et des résumés. Certains détails peuvent avoir changé depuis leur publication. Consultez EscapeHub pour obtenir les informations officielles à jour.",
     "aboutLink": "Consulter EscapeHub",
     "footerNote": "Archives indépendantes de Tankothek",
-    "footerBack": "Retour aux archives ↑",
-    "footerVisits": "Visites de la page"
+    "footerBack": "Retour aux archives ↑"
   },
   "pt": {
     "aboutLabel": "Sobre o acervo",
@@ -128,8 +125,7 @@ const aboutTranslations = {
     "aboutArchive": "O acervo reúne edições originais e resumos. Alguns detalhes podem ter mudado desde a publicação. Consulte a EscapeHub para obter informações oficiais atualizadas.",
     "aboutLink": "Visitar a EscapeHub",
     "footerNote": "Acervo independente da Tankothek",
-    "footerBack": "Voltar ao acervo ↑",
-    "footerVisits": "Visitas à página"
+    "footerBack": "Voltar ao acervo ↑"
   },
   "tr": {
     "aboutLabel": "Arşiv hakkında",
@@ -139,8 +135,7 @@ const aboutTranslations = {
     "aboutArchive": "Arşiv, özgün sayıları ve özetleri bir araya getirir. Bazı ayrıntılar yayımlandıktan sonra değişmiş olabilir. Güncel resmî bilgiler için EscapeHub’a bakın.",
     "aboutLink": "EscapeHub’ı ziyaret edin",
     "footerNote": "Tankothek’in bağımsız arşivi",
-    "footerBack": "Arşive dön ↑",
-    "footerVisits": "Sayfa ziyaretleri"
+    "footerBack": "Arşive dön ↑"
   },
   "ru": {
     "aboutLabel": "Об архиве",
@@ -150,8 +145,7 @@ const aboutTranslations = {
     "aboutArchive": "В архиве собраны оригинальные выпуски и краткие пересказы. Некоторые детали могли измениться после публикации. Актуальная официальная информация доступна на сайте EscapeHub.",
     "aboutLink": "Перейти на сайт EscapeHub",
     "footerNote": "Независимый архив Tankothek",
-    "footerBack": "Вернуться к архиву ↑",
-    "footerVisits": "Посещения страницы"
+    "footerBack": "Вернуться к архиву ↑"
   },
   "zh-CN": {
     "aboutLabel": "关于档案",
@@ -161,8 +155,7 @@ const aboutTranslations = {
     "aboutArchive": "档案收录了原版内容及摘要。部分细节可能在发布后有所变动。最新官方信息请查阅 EscapeHub。",
     "aboutLink": "访问 EscapeHub",
     "footerNote": "Tankothek 独立档案",
-    "footerBack": "返回档案 ↑",
-    "footerVisits": "页面访问次数"
+    "footerBack": "返回档案 ↑"
   },
   "ja": {
     "aboutLabel": "アーカイブについて",
@@ -172,8 +165,7 @@ const aboutTranslations = {
     "aboutArchive": "アーカイブには、オリジナル記事と要約を収録しています。公開後に内容が変更されている場合があります。最新の公式情報は EscapeHub をご覧ください。",
     "aboutLink": "EscapeHub を見る",
     "footerNote": "Tankothek の独立アーカイブ",
-    "footerBack": "アーカイブに戻る ↑",
-    "footerVisits": "ページ訪問数"
+    "footerBack": "アーカイブに戻る ↑"
   },
   "ko": {
     "aboutLabel": "아카이브 소개",
@@ -183,8 +175,7 @@ const aboutTranslations = {
     "aboutArchive": "아카이브에는 원본과 요약이 담겨 있습니다. 게시 후 일부 내용이 달라졌을 수 있습니다. 최신 공식 정보는 EscapeHub에서 확인하세요.",
     "aboutLink": "EscapeHub 방문",
     "footerNote": "Tankothek의 독립 아카이브",
-    "footerBack": "아카이브로 돌아가기 ↑",
-    "footerVisits": "페이지 방문 수"
+    "footerBack": "아카이브로 돌아가기 ↑"
   }
 };
 const aboutNodes = [...document.querySelectorAll('[data-about]')]
@@ -217,6 +208,7 @@ function applyHomepageLanguage(code) {
   setArchiveLanguage(homepageLanguage);
   renderFrontNavigation();
   localizeSiteSearch(homepageLanguage);
+  window.tankothekStats?.language();
 }
 
 languagePicker.addEventListener('change', () => {

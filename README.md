@@ -32,7 +32,29 @@ Run `node tools/check-archive.mjs` before publishing. The same check runs on Git
 
 ## Privacy
 
-Saved files stay in browser localStorage on the current device. The footer uses a shared [Hits](https://hits.sh/) counter for page visits from the date it was added. No account system or submission forms. Google Fonts provides typography, with system fallbacks. External links use separate tabs.
+Reading progress, bookmarks, theme, language and the most recent File are stored in the browser. The independent public counter has been removed. Google Fonts provides typography with system fallbacks.
+
+### Optional analytics
+
+The footer opens the privacy settings in the selected language. Only explicit consent loads Umami Cloud on the production site. The choice lasts up to 180 days on this device. Declining or withdrawing leaves all site features available. To exclude your own visits, decline on each device. Dashboard access stays with the Umami account. Keep sharing disabled and never put private links, API keys, credentials or exported reports in this public repository.
+
+Keep `site-insights.js` after `home.js` when updating the archive. Do not add a second tracker to the page or to the share redirects. The public website ID only routes incoming events. Search strings, URL parameters, individual quiz answers and existing saved lists are excluded. The external referring site is used when available. Location is approximate and browser language is separate from the selected site language.
+
+In Umami, use **Events → Properties**. Each event includes `site_language`. File IDs use three digits. Weeks and scores are numbers.
+
+| Event | When it counts |
+| --- | --- |
+| `site_language` | Initial site language or a subsequent switch |
+| `file_open` | A File becomes visible. Source is the page at the start of measurement (entry), home, archive or reader navigation |
+| `file_read`, `file_unread`, `file_save`, `file_unsave` | An explicit change in read or bookmark status |
+| `file_share` | A share action resolves or the link is copied |
+| `term_open`, `term_example` | A glossary entry opens, then the first interaction with its example per opening |
+| `article_click` | A link to a published weekly article is clicked |
+| `quick_quiz_complete` | The single question is answered, scoring 0 or 1 |
+| `weekly_quiz_start` | A new attempt, including a retry or switching weeks |
+| `weekly_quiz_complete` | The final answer is submitted. The score and total are sent once per attempt |
+
+Pageviews cover transitions between home, archive and individual Files. Content re-renders and language changes do not add pageviews. Counts cover consenting visits from installation onward. Blocked requests and visits without consent are excluded.
 
 ## Magazine homepage
 

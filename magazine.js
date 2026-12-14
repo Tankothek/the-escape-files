@@ -185,7 +185,7 @@ function feedback(q, selected) {
   return `<p class="quiz-feedback" tabindex="-1" role="status"><strong>${escapeHTML(selected === q.correct ? copy.correct : copy.incorrect)}</strong> ${escapeHTML(q.why)}</p>`;
 }
 
-let quickSelection;
+let quickSelection, quickCorrect;
 function renderQuickQuiz(file) {
   const extra = leadEditions[file.id];
   const copy = magCopy();
@@ -203,6 +203,7 @@ function renderQuickQuiz(file) {
     const keyset = [...new Set(keys)].slice(0,5);
     q = glossaryQuestion(keyset, chosen ? 0 : (file.n - 1) % 5, file.week);
   }
+  quickCorrect = q.correct;
   const quick = $('#quickQuiz');
   const done = quickSelection !== undefined;
   quick.innerHTML = `<p class="kicker">${escapeHTML(copy.quick)}</p><h2 id="quickHeading">${escapeHTML(q.question)}</h2>
@@ -216,6 +217,9 @@ $('#quickQuiz').addEventListener('click', event => {
   const option = event.target.closest('[data-choice]');
   if (!option || quickSelection !== undefined) return;
   quickSelection = Number(option.dataset.choice);
+  window.tankothekStats?.event('quick_quiz_complete', {
+    file:featureFiles[0].id, score:Number(quickSelection === quickCorrect)
+  });
   renderQuickQuiz(featureFiles[0]);
   $('#quickQuiz .quiz-feedback').focus({preventScroll:true});
 });
@@ -233,14 +237,18 @@ function renderWeeklyChallenge(week) {
 function startQuiz(week) {
   challenge = {week, questions:weeklySet(week), index:0, selections:[]};
   if (!weekDialog.open) weekDialog.showModal();
+  window.tankothekStats?.event('weekly_quiz_start', {week});
   showWeekQuestion();
+}
+function weeklyScore() {
+  return challenge.questions.filter((q, i) => challenge.selections[i] === q.correct).length;
 }
 function showWeekQuestion() {
   const {week,questions,index,selections} = challenge;
   const q = questions[index];
   const selected = selections[index];
   const copy = magCopy();
-  const score = questions.filter((item,i) => item.correct === selections[i]).length;
+  const score = weeklyScore();
   const next = index === questions.length - 1 ? copy.finish : copy.next;
   const options = Object.keys(WEEKS).map(Number).reverse().filter(n =>
     files.some(file => file.week === n && publishedIds.has(file.id)));
@@ -271,6 +279,11 @@ quizBody.addEventListener('click', event => {
   const option = event.target.closest('[data-choice]');
   if (option && challenge.selections.length === challenge.index) {
     challenge.selections.push(Number(option.dataset.choice));
+    if (challenge.selections.length === challenge.questions.length) {
+      window.tankothekStats?.event('weekly_quiz_complete', {
+        week:challenge.week, score:weeklyScore(), total:challenge.questions.length
+      });
+    }
     showWeekQuestion();
   } else if (event.target.closest('[data-next-question]')) {
     challenge.index++;
