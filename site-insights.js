@@ -153,15 +153,19 @@
     send({url:page, title:document.title, name, data:{site_language:archiveLanguage, ...properties}});
   }
 
-  function placeNotice() {
-    if (panel.hidden) return;
-    if (reader.open) {
+  // The home page only offers settings in the footer. Under Files, show a
+  // collapsed invitation until the reader makes a choice. Never cover content.
+  function resetNotice() {
+    panel.open = false;
+    details.open = false;
+    panel.hidden = !!choice || (!reader.open && $('#library').hidden);
+    if (reader.open && !choice) {
       if (panel.parentElement !== $('#readerScroll')) $('#readerScroll').append(panel);
-    } else if (panel.parentElement !== document.body) $('footer').after(panel);
+    } else if (panel.parentElement !== document.body) $('footer').before(panel);
   }
 
   function view() {
-    placeNotice();
+    resetNotice();
     if (!enabled()) return;
     const file = reader.open && fileAtHash();
     const path = file ? base + 'file/' + file.id + '/' : base + ($('#library').hidden ? '' : '#library');
@@ -238,10 +242,7 @@
     const wasAllowed = !!choice?.allow;
     choice = next;
     scheduleExpiry();
-    details.open = false;
-    panel.hidden = !!choice;
     settings.hidden = false;
-    settings.setAttribute('aria-expanded', String(!panel.hidden));
     if (!enabled()) {
       queue.length = 0;
       page = language = openTerm = '';
@@ -256,20 +257,26 @@
   function choose(allow) {
     const next = {allow, until:Date.now() + lifetime};
     try { localStorage.setItem(key, JSON.stringify(next)); } catch {}
-    const restoreFocus = !!choice && !reader.open;
     applyChoice(next);
-    if (restoreFocus) settings.focus({preventScroll:true});
+    (reader.open ? $('#close') : settings).focus({preventScroll:true});
   }
   settings.addEventListener('click', () => {
     panel.hidden = false;
-    placeNotice();
-    settings.setAttribute('aria-expanded', 'true');
-    panel.scrollTop = 0;
-    $('#privacyTitle').focus({preventScroll:true});
+    panel.open = true;
+    panel.querySelector('summary').focus({preventScroll:true});
+    panel.scrollIntoView({block:'center', behavior:'instant'});
+  });
+  panel.addEventListener('toggle', () => {
+    if (panel.open) return;
+    details.open = false;
+    if (choice || (!reader.open && $('#library').hidden)) {
+      panel.hidden = true;
+      if (panel.contains(document.activeElement)) settings.focus({preventScroll:true});
+    }
   });
   $('#privacyNo').addEventListener('click', () => choose(false));
   $('#privacyYes').addEventListener('click', () => choose(true));
-  reader.addEventListener('close', placeNotice);
+  reader.addEventListener('close', resetNotice);
   window.addEventListener('storage', e => {
     if (e.key === key || e.key === null) applyChoice(readChoice());
   });

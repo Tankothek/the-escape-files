@@ -36,6 +36,8 @@ Reading progress, bookmarks, theme, language and the most recent File are stored
 
 ### Optional analytics
 
+The homepage has no statistics prompt. For readers who have not chosen yet, a collapsed row appears after the File content or archive list. Opening the row or reading a File does not enable tracking.
+
 The footer opens the privacy settings in the selected language. Only explicit consent loads Umami Cloud on the production site. The choice lasts up to 180 days on this device. Declining or withdrawing leaves all site features available. To exclude your own visits, decline on each device. Dashboard access stays with the Umami account. Keep sharing disabled and never put private links, API keys, credentials or exported reports in this public repository.
 
 Keep `site-insights.js` after `home.js` when updating the archive. Do not add a second tracker to the page or to the share redirects. The public website ID only routes incoming events. Search strings, URL parameters, individual quiz answers and existing saved lists are excluded. The external referring site is used when available. Location is approximate and browser language is separate from the selected site language.
