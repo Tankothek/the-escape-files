@@ -2362,3 +2362,14 @@ termExampleTranslations["ru"]["token-transfer-pause"] = [["Отправить в
 termExampleTranslations["zh-CN"]["token-transfer-pause"] = [["在暂停期间发送", "恢复后发送"], ["虚构示例", "程序拒绝转账，余额保持不变。", "转账成功，收款方收到代币。"]];
 termExampleTranslations["ja"]["token-transfer-pause"] = [["停止中に送る", "再開後に送る"], ["架空の例", "プログラムは送金を拒否します。残高は変わりません。", "送金が成立し、受取人にトークンが届きます。"]];
 termExampleTranslations["ko"]["token-transfer-pause"] = [["중지 중에 보내기", "재개 후에 보내기"], ["가상의 예시", "프로그램이 전송을 거부합니다. 잔액은 그대로입니다.", "전송이 완료되고 받는 사람이 토큰을 받습니다."]];
+
+termExampleTranslations["en"]["usd-equivalent"] = [["1 SOL is worth US$40", "1 SOL is worth US$55"], ["Fictional example with 2 SOL", "2 SOL are worth US$80.", "2 SOL are worth US$110."]];
+termExampleTranslations["de"]["usd-equivalent"] = [["1 SOL ist 40 US-Dollar wert", "1 SOL ist 55 US-Dollar wert"], ["Fiktives Beispiel mit 2 SOL", "2 SOL sind 80 US-Dollar wert.", "2 SOL sind 110 US-Dollar wert."]];
+termExampleTranslations["es"]["usd-equivalent"] = [["1 SOL vale 40 USD", "1 SOL vale 55 USD"], ["Ejemplo ficticio con 2 SOL", "2 SOL valen 80 USD.", "2 SOL valen 110 USD."]];
+termExampleTranslations["fr"]["usd-equivalent"] = [["1 SOL vaut 40 USD", "1 SOL vaut 55 USD"], ["Exemple fictif avec 2 SOL", "2 SOL valent 80 USD.", "2 SOL valent 110 USD."]];
+termExampleTranslations["pt"]["usd-equivalent"] = [["1 SOL vale 40 USD", "1 SOL vale 55 USD"], ["Exemplo fictício com 2 SOL", "2 SOL valem 80 USD.", "2 SOL valem 110 USD."]];
+termExampleTranslations["tr"]["usd-equivalent"] = [["1 SOL 40 ABD doları", "1 SOL 55 ABD doları"], ["2 SOL ile kurgusal örnek", "2 SOL, 80 ABD doları eder.", "2 SOL, 110 ABD doları eder."]];
+termExampleTranslations["ru"]["usd-equivalent"] = [["1 SOL стоит 40 долларов США", "1 SOL стоит 55 долларов США"], ["Вымышленный пример с 2 SOL", "2 SOL стоят 80 долларов США.", "2 SOL стоят 110 долларов США."]];
+termExampleTranslations["zh-CN"]["usd-equivalent"] = [["1 SOL 值 40 美元", "1 SOL 值 55 美元"], ["以 2 SOL 为例（虚构）", "2 SOL 值 80 美元。", "2 SOL 值 110 美元。"]];
+termExampleTranslations["ja"]["usd-equivalent"] = [["1 SOL が40米ドル", "1 SOL が55米ドル"], ["2 SOL を使った架空の例", "2 SOL は80米ドルです。", "2 SOL は110米ドルです。"]];
+termExampleTranslations["ko"]["usd-equivalent"] = [["1 SOL은 40달러", "1 SOL은 55달러"], ["2 SOL을 사용한 가상의 예", "2 SOL은 80달러입니다.", "2 SOL은 110달러입니다."]];

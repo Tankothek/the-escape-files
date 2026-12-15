@@ -198,7 +198,8 @@ const fileLocales = {
       "048": ["Comprueba la versión del código", "Compara la versión revisada que figura en el informe con la que está en uso."],
       "049": ["¿Qué se corrigió?", "El informe final de Hacken marca los dos hallazgos como corregidos e indica la versión actualizada."],
       "050": ["La auditoría de un vistazo", "El informe público de Hacken sobre $ESC muestra el alcance de la revisión, la versión del código examinada y los hallazgos que se marcaron como corregidos.", "El informe público de Hacken sobre $ESC facilita seguir el trabajo de EscapeHub. Muestra qué se comprobó, qué versión se revisó y qué se marcó como corregido.\n\nEl sábado veremos el informe con más detalle.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["Pagas por $ESC.", "EscapeHub afirma que convierte en stablecoins los pagos en ETH o SOL de la preventa de $ESC.", "EscapeHub afirma que convierte los ETH o SOL pagados en la preventa de $ESC en stablecoins, criptomonedas diseñadas para seguir el valor de una moneda como el dólar estadounidense.\n\nMañana: ¿Qué valor en dólares cuenta?\n\n#TheEscapeFiles"]
+      "051": ["Pagas por $ESC.", "EscapeHub afirma que convierte en stablecoins los pagos en ETH o SOL de la preventa de $ESC.", "EscapeHub afirma que convierte los ETH o SOL pagados en la preventa de $ESC en stablecoins, criptomonedas diseñadas para seguir el valor de una moneda como el dólar estadounidense.\n\nMañana: ¿Qué valor en dólares cuenta?\n\n#TheEscapeFiles"],
+      "052": ["¿Qué precio cuenta?", "Según EscapeHub, se registra el valor en dólares estadounidenses al momento de la compra en la preventa.", "¿Qué valor en dólares cuenta en la preventa de $ESC de EscapeHub? El equipo dice que cada pago se registra por su valor en dólares estadounidenses en el momento de la compra. Los cambios de precio posteriores no modifican ese registro.\n\nMañana: dos compras, un ejemplo.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semana",
@@ -451,7 +452,8 @@ const fileLocales = {
       "048": ["Vérifie la version du code", "Compare la version examinée indiquée dans le rapport à celle qui est utilisée."],
       "049": ["Qu’est-ce qui a été corrigé ?", "Le rapport final de Hacken indique que les deux problèmes ont été corrigés et précise la version mise à jour."],
       "050": ["L’audit en un coup d’œil", "Le rapport public de Hacken sur $ESC indique le périmètre de l’audit, la version du code examinée et les problèmes signalés comme corrigés.", "Le rapport public de Hacken sur $ESC permet de mieux suivre le travail d’EscapeHub. Il indique ce qui a été vérifié, la version examinée et les points signalés comme corrigés.\n\nSamedi, nous examinerons le rapport de plus près.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["Vous payez pour du $ESC.", "EscapeHub indique convertir en stablecoins les paiements en ETH ou en SOL effectués lors de la prévente de $ESC.", "EscapeHub indique convertir les ETH ou SOL versés lors de la prévente de $ESC en stablecoins, des cryptomonnaies conçues pour suivre la valeur d’une devise comme le dollar américain.\n\nDemain : quelle valeur en dollars compte ?\n\n#TheEscapeFiles"]
+      "051": ["Vous payez pour du $ESC.", "EscapeHub indique convertir en stablecoins les paiements en ETH ou en SOL effectués lors de la prévente de $ESC.", "EscapeHub indique convertir les ETH ou SOL versés lors de la prévente de $ESC en stablecoins, des cryptomonnaies conçues pour suivre la valeur d’une devise comme le dollar américain.\n\nDemain : quelle valeur en dollars compte ?\n\n#TheEscapeFiles"],
+      "052": ["Quel cours compte ?", "Selon EscapeHub, le montant enregistré correspond à la valeur en dollars américains au moment de l’achat en prévente.", "Quelle valeur en dollars compte dans la prévente de $ESC d’EscapeHub ? L’équipe indique que chaque paiement est enregistré à sa valeur en dollars américains au moment de l’achat. Les variations de cours ultérieures ne changent pas cette inscription.\n\nDemain : deux achats, un exemple.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semaine",
@@ -704,7 +706,8 @@ const fileLocales = {
       "048": ["Confira a versão do código", "Compare a versão analisada no relatório com a versão em uso."],
       "049": ["O que foi corrigido?", "O relatório final da Hacken marca os dois problemas como corrigidos e indica a versão atualizada."],
       "050": ["A auditoria em resumo", "O relatório público da Hacken sobre o $ESC mostra o escopo da auditoria, a versão do código analisada e os problemas marcados como corrigidos.", "O relatório público da Hacken sobre o $ESC facilita acompanhar o trabalho da EscapeHub. Ele mostra o que foi verificado, qual versão foi analisada e o que foi marcado como corrigido.\n\nNo sábado, vamos examinar o relatório mais de perto.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["Você paga por $ESC.", "A EscapeHub diz converter em stablecoins os pagamentos em ETH ou SOL feitos na pré-venda de $ESC.", "A EscapeHub diz que converte os pagamentos em ETH ou SOL na pré-venda de $ESC em stablecoins, criptomoedas projetadas para acompanhar o valor de uma moeda como o dólar americano.\n\nAmanhã: qual valor em dólares conta?\n\n#TheEscapeFiles"]
+      "051": ["Você paga por $ESC.", "A EscapeHub diz converter em stablecoins os pagamentos em ETH ou SOL feitos na pré-venda de $ESC.", "A EscapeHub diz que converte os pagamentos em ETH ou SOL na pré-venda de $ESC em stablecoins, criptomoedas projetadas para acompanhar o valor de uma moeda como o dólar americano.\n\nAmanhã: qual valor em dólares conta?\n\n#TheEscapeFiles"],
+      "052": ["Qual preço conta?", "Segundo a EscapeHub, o valor registrado é o equivalente em dólares americanos no momento da compra na pré-venda.", "Qual valor em dólares conta na pré-venda de $ESC da EscapeHub? A equipe diz que cada pagamento é registrado pelo seu valor em dólares americanos na hora da compra. Mudanças de preço posteriores não alteram esse registro.\n\nAmanhã: duas compras, um exemplo.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Semana",
@@ -957,7 +960,8 @@ const fileLocales = {
       "048": ["Kod sürümünü kontrol edin", "Raporda incelenen sürümle kullanımda olan sürümü karşılaştırın."],
       "049": ["Neler düzeltildi?", "Hacken’in nihai raporu iki bulguyu da düzeltilmiş olarak işaretliyor ve güncel sürümü belirtiyor."],
       "050": ["Denetime genel bakış", "Hacken’in herkese açık $ESC raporu, denetimin kapsamını, incelenen kod sürümünü ve giderildi olarak işaretlenen bulguları gösteriyor.", "Hacken’in herkese açık $ESC raporu, EscapeHub’ın çalışmalarını takip etmeyi kolaylaştırıyor. Raporda nelerin kontrol edildiği, hangi sürümün incelendiği ve nelerin giderildi olarak işaretlendiği belirtiliyor.\n\nCumartesi günü rapora daha yakından bakacağız.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["$ESC için ödeme yaparsın.", "EscapeHub, $ESC ön satışında ETH veya SOL ile yapılan ödemeleri sabit coinlere çevirdiğini belirtiyor.", "EscapeHub, $ESC ön satışında ödenen ETH veya SOL’u, ABD doları gibi bir para biriminin değerini takip etmek üzere tasarlanan kripto paralar olan sabit coinlere çevirdiğini belirtiyor.\n\nYarın: Hangi dolar değeri esas alınıyor?\n\n#TheEscapeFiles"]
+      "051": ["$ESC için ödeme yaparsın.", "EscapeHub, $ESC ön satışında ETH veya SOL ile yapılan ödemeleri sabit coinlere çevirdiğini belirtiyor.", "EscapeHub, $ESC ön satışında ödenen ETH veya SOL’u, ABD doları gibi bir para biriminin değerini takip etmek üzere tasarlanan kripto paralar olan sabit coinlere çevirdiğini belirtiyor.\n\nYarın: Hangi dolar değeri esas alınıyor?\n\n#TheEscapeFiles"],
+      "052": ["Hangi fiyat esas alınıyor?", "EscapeHub, ön satışta satın alma anındaki ABD doları değerinin kaydedildiğini söylüyor.", "EscapeHub’ın $ESC ön satışında hangi dolar değeri esas alınıyor? Ekip, her ödemenin satın alma anındaki ABD doları değeriyle kaydedildiğini söylüyor. Sonraki fiyat değişiklikleri bu kaydı değiştirmez.\n\nYarın: İki alım, bir örnek.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Hafta",
@@ -1210,7 +1214,8 @@ const fileLocales = {
       "048": ["Проверьте версию кода", "Сравните проверенную версию из отчёта с той, которая используется сейчас."],
       "049": ["Что исправили?", "В итоговом отчёте Hacken оба замечания отмечены как исправленные и указана обновлённая версия."],
       "050": ["Кратко об аудите", "В открытом отчёте Hacken о $ESC указаны область проверки, проверенная версия кода и замечания, отмеченные как исправленные.", "Открытый отчёт Hacken о $ESC помогает следить за работой EscapeHub. В нём указано, что проверили, какую версию изучили и что отметили как исправленное.\n\nВ субботу подробнее разберём отчёт.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["Вы платите за $ESC.", "EscapeHub сообщает, что конвертирует платежи в ETH или SOL на предпродаже $ESC в стейблкоины.", "По словам EscapeHub, ETH или SOL, уплаченные на предпродаже $ESC, конвертируются в стейблкоины. Это криптовалюты, рассчитанные на отслеживание курса такой валюты, как доллар США.\n\nЗавтра: Какая сумма в долларах учитывается?\n\n#TheEscapeFiles"]
+      "051": ["Вы платите за $ESC.", "EscapeHub сообщает, что конвертирует платежи в ETH или SOL на предпродаже $ESC в стейблкоины.", "По словам EscapeHub, ETH или SOL, уплаченные на предпродаже $ESC, конвертируются в стейблкоины. Это криптовалюты, рассчитанные на отслеживание курса такой валюты, как доллар США.\n\nЗавтра: Какая сумма в долларах учитывается?\n\n#TheEscapeFiles"],
+      "052": ["Какой курс учитывается?", "По словам EscapeHub, учитывается стоимость в долларах США на момент покупки на предпродаже.", "Какая сумма в долларах учитывается на предпродаже $ESC от EscapeHub? Команда сообщает, что каждый платёж учитывается по его стоимости в долларах США в момент покупки. Последующие изменения курса не меняют эту запись.\n\nЗавтра: две покупки, один пример.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "Неделя",
@@ -1463,7 +1468,8 @@ const fileLocales = {
       "048": ["核对代码版本", "将报告中审查的版本与当前使用的版本进行比较。"],
       "049": ["修复了什么？", "Hacken 的最终报告将两项发现标为已修复，并列出了更新后的版本。"],
       "050": ["审计一览", "Hacken 的 $ESC 公开报告列出了审计范围、审查的代码版本和标记为已修复的问题。", "Hacken 发布的 $ESC 公开报告让人更容易了解 EscapeHub 的工作进展。报告说明了检查了哪些内容、审查了哪个版本，以及哪些问题被标记为已修复。\n\n周六，我们将详细解读这份报告。\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["你为 $ESC 付款。", "EscapeHub 表示，$ESC 预售中收到的 ETH 或 SOL 会兑换成稳定币。", "EscapeHub 表示，它会将 $ESC 预售中收到的 ETH 或 SOL 兑换成稳定币。稳定币是一类旨在追踪美元等货币价值的加密货币。\n\n明天：以哪个美元金额为准？\n\n#TheEscapeFiles"]
+      "051": ["你为 $ESC 付款。", "EscapeHub 表示，$ESC 预售中收到的 ETH 或 SOL 会兑换成稳定币。", "EscapeHub 表示，它会将 $ESC 预售中收到的 ETH 或 SOL 兑换成稳定币。稳定币是一类旨在追踪美元等货币价值的加密货币。\n\n明天：以哪个美元金额为准？\n\n#TheEscapeFiles"],
+      "052": ["以哪个价格为准？", "EscapeHub 表示，记录金额以预售购买时的美元价值为准。", "EscapeHub 的 $ESC 预售以哪个美元金额为准？团队表示，每笔付款按购买时的美元价值记录。之后的价格变化不会改变该记录。\n\n明天：用一个例子看两次购买。\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "周",
@@ -1716,7 +1722,8 @@ const fileLocales = {
       "048": ["コードのバージョンを確認", "報告書に記載された監査対象のバージョンを、現在使用中のバージョンと比較します。"],
       "049": ["何が修正された？", "Hacken の最終報告書には、2 件の指摘事項が修正済みであることと、更新後のバージョンが記載されています。"],
       "050": ["監査の概要", "Hacken が公開した $ESC の報告書には、監査の範囲、確認したコードのバージョン、修正済みとされた指摘事項が記載されています。", "Hacken が公開した $ESC の報告書を読むと、EscapeHub の取り組みを把握しやすくなります。何を確認したか、どのバージョンを調べたか、何が修正済みとされたかが分かります。\n\n土曜日は、この報告書を詳しく見ていきます。\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["$ESC の代金を支払う。", "EscapeHub によると、$ESC の先行販売で支払われた ETH や SOL はステーブルコインに交換されます。", "EscapeHub は、$ESC の先行販売で支払われた ETH や SOL をステーブルコインに交換すると説明しています。ステーブルコインは、米ドルなどの通貨の価値に連動するよう設計された暗号資産です。\n\n明日：どのドル換算額が基準になる？\n\n#TheEscapeFiles"]
+      "051": ["$ESC の代金を支払う。", "EscapeHub によると、$ESC の先行販売で支払われた ETH や SOL はステーブルコインに交換されます。", "EscapeHub は、$ESC の先行販売で支払われた ETH や SOL をステーブルコインに交換すると説明しています。ステーブルコインは、米ドルなどの通貨の価値に連動するよう設計された暗号資産です。\n\n明日：どのドル換算額が基準になる？\n\n#TheEscapeFiles"],
+      "052": ["どの価格が基準になる？", "EscapeHub によると、先行販売で記録されるのは購入時点の米ドル換算額です。", "EscapeHub の $ESC 先行販売では、どのドル換算額が基準になるのでしょうか。チームによると、各支払いは購入時点の米ドル換算額で記録されます。その後に価格が変わっても、記録された額は変わりません。\n\n明日：2回の購入を1つの例で見てみます。\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "週",
@@ -1969,7 +1976,8 @@ const fileLocales = {
       "048": ["코드 버전 확인하기", "보고서에 적힌 검토 버전과 현재 사용 중인 버전을 비교하세요."],
       "049": ["무엇이 수정됐나요?", "Hacken 최종 보고서는 두 지적 사항을 모두 수정 완료로 표시하고 업데이트된 버전을 명시합니다."],
       "050": ["감사 한눈에 보기", "Hacken의 공개 $ESC 보고서에는 감사 범위와 검토한 코드 버전, 수정 완료로 표시된 지적 사항이 나와 있습니다.", "Hacken의 공개 $ESC 보고서를 보면 EscapeHub의 작업을 더 쉽게 파악할 수 있습니다. 무엇을 확인했는지, 어떤 버전을 검토했는지, 무엇이 수정 완료로 표시됐는지 알 수 있습니다.\n\n토요일에는 이 보고서를 자세히 살펴봅니다.\n\nhttps://hacken.io/audits/escape/sca-escape-escape-token-jul2025/\n\n#TheEscapeFiles"],
-      "051": ["$ESC 구매 대금을 냅니다.", "EscapeHub는 $ESC 사전 판매에서 받은 ETH나 SOL을 스테이블코인으로 바꾼다고 설명합니다.", "EscapeHub는 $ESC 사전 판매에서 받은 ETH나 SOL을 스테이블코인으로 바꾼다고 설명합니다. 스테이블코인은 미국 달러 같은 통화의 가치를 따라가도록 설계된 암호화폐입니다.\n\n내일은 어떤 달러 환산 금액이 기준인지 살펴봅니다.\n\n#TheEscapeFiles"]
+      "051": ["$ESC 구매 대금을 냅니다.", "EscapeHub는 $ESC 사전 판매에서 받은 ETH나 SOL을 스테이블코인으로 바꾼다고 설명합니다.", "EscapeHub는 $ESC 사전 판매에서 받은 ETH나 SOL을 스테이블코인으로 바꾼다고 설명합니다. 스테이블코인은 미국 달러 같은 통화의 가치를 따라가도록 설계된 암호화폐입니다.\n\n내일은 어떤 달러 환산 금액이 기준인지 살펴봅니다.\n\n#TheEscapeFiles"],
+      "052": ["어떤 가격이 기준인가요?", "EscapeHub에 따르면 사전 판매에서 구매 시점의 미국 달러 환산 금액이 기록됩니다.", "EscapeHub의 $ESC 사전 판매에서는 어떤 달러 환산 금액이 기준일까요? 팀에 따르면 각 결제는 구매 시점의 미국 달러 가치로 기록됩니다. 이후 가격이 변해도 이 기록은 바뀌지 않습니다.\n\n내일은 두 번의 구매를 하나의 예로 살펴봅니다.\n\n#TheEscapeFiles"]
     },
     "labels": {
       "week": "주차",

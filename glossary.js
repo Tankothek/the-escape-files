@@ -2280,3 +2280,15 @@ glossaryTranslations["ru"].push(["Приостановка переводов", 
 glossaryTranslations["zh-CN"].push(["暂停转账", "某些代币程序的功能，可暂时阻止受影响的转账，直至转账功能恢复。"]);
 glossaryTranslations["ja"].push(["送金の一時停止", "一部のトークンのプログラムで、対象となる送金を再開されるまで一時的に止める機能です。"]);
 glossaryTranslations["ko"].push(["전송 일시 중지", "일부 토큰 프로그램에서 해당 전송을 다시 허용할 때까지 잠시 막는 기능입니다."]);
+
+glossaryTerms.push(["US dollar equivalent", "usd-equivalent", "052", 11]);
+glossaryTranslations["en"].push(["US dollar equivalent", "What an amount is worth in US dollars at a given price. The dollar equivalent can change when the price changes."]);
+glossaryTranslations["de"].push(["US-Dollar-Gegenwert", "Der Wert eines Betrags in US-Dollar bei einem bestimmten Kurs. Ändert sich der Kurs, kann sich auch der Gegenwert ändern."]);
+glossaryTranslations["es"].push(["Equivalente en dólares estadounidenses", "Lo que vale una cantidad en dólares estadounidenses a un precio determinado. Si el precio cambia, el equivalente puede variar."]);
+glossaryTranslations["fr"].push(["Équivalent en dollars américains", "Valeur d’un montant exprimée en dollars américains à un cours donné. Cet équivalent peut changer si le cours varie."]);
+glossaryTranslations["pt"].push(["Equivalente em dólares americanos", "Valor de uma quantia em dólares americanos a uma determinada cotação. Se a cotação mudar, o equivalente pode variar."]);
+glossaryTranslations["tr"].push(["ABD doları karşılığı", "Bir miktarın belirli bir kurdan ABD doları cinsinden değeridir. Kur değişirse dolar karşılığı da değişebilir."]);
+glossaryTranslations["ru"].push(["Эквивалент в долларах США", "Стоимость суммы в долларах США по определённому курсу. Если курс меняется, эквивалент тоже может измениться."]);
+glossaryTranslations["zh-CN"].push(["美元等值", "按某一价格换算成美元的金额。价格变化时，美元等值也可能改变。"]);
+glossaryTranslations["ja"].push(["米ドル換算額", "ある価格をもとに米ドルで表した金額です。価格が変わると、換算額も変わることがあります。"]);
+glossaryTranslations["ko"].push(["미국 달러 환산액", "정해진 가격을 기준으로 미국 달러로 나타낸 금액입니다. 가격이 바뀌면 환산액도 달라질 수 있습니다."]);

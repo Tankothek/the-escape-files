@@ -378,6 +378,92 @@ const leadEditions = {
         "예를 들어 1달러의 가치를 따라가는 것이 목표지만 실제 가격은 달라질 수 있습니다."
       ]
     }
+  },
+  "052": {
+    "image": "hero-052.webp",
+    "term": "usd-equivalent",
+    "copy": {
+      "en": [
+        "",
+        "A payment goes on the record. What if the price moves an hour later?",
+        "According to File 052, which moment sets the recorded dollar value?",
+        "When you check the price later",
+        "When the purchase is made",
+        "EscapeHub says the entry uses the dollar value at purchase. Later price changes leave it unchanged."
+      ],
+      "de": [
+        "",
+        "Die Zahlung ist erfasst. Was passiert mit dem Eintrag, wenn der Kurs eine Stunde später steigt?",
+        "Welcher Zeitpunkt bestimmt laut File 052 den erfassten Dollarwert?",
+        "Wenn du den Kurs später nachsiehst",
+        "Wenn der Kauf stattfindet",
+        "Laut EscapeHub zählt der Dollarwert beim Kauf. Spätere Kursänderungen lassen den Eintrag unverändert."
+      ],
+      "es": [
+        "",
+        "El pago queda registrado. ¿Qué pasa con el registro si el precio sube una hora después?",
+        "Según el File 052, ¿cuándo se fija el valor en dólares que queda registrado?",
+        "Al consultar el precio más tarde",
+        "Al realizar la compra",
+        "Según EscapeHub, cuenta el valor en dólares al comprar. Los cambios posteriores no modifican el registro."
+      ],
+      "fr": [
+        "",
+        "Le paiement est enregistré. Que devient ce montant si le cours monte une heure plus tard ?",
+        "D’après le dossier 052, à quel moment la valeur en dollars est-elle enregistrée ?",
+        "À la consultation ultérieure du cours",
+        "Au moment de l’achat",
+        "Selon EscapeHub, le montant enregistré correspond à la valeur en dollars lors de l’achat. Les variations ultérieures ne le modifient pas."
+      ],
+      "pt": [
+        "",
+        "O pagamento foi registrado. O que acontece com o registro se o preço subir uma hora depois?",
+        "Segundo o arquivo 052, que momento define o valor em dólares registrado?",
+        "Quando você consulta o preço mais tarde",
+        "Quando a compra é feita",
+        "Segundo a EscapeHub, vale o valor em dólares da hora da compra. Variações posteriores não alteram o registro."
+      ],
+      "tr": [
+        "",
+        "Ödeme kaydedildi. Fiyat bir saat sonra yükselirse kayda ne olur?",
+        "052 numaralı dosyaya göre kaydedilen dolar değerini hangi an belirler?",
+        "Fiyatı daha sonra kontrol ettiğin an",
+        "Satın alma anı",
+        "EscapeHub’a göre satın alma anındaki dolar değeri esas alınır. Sonraki değişiklikler kaydı etkilemez."
+      ],
+      "ru": [
+        "",
+        "Платёж записан. Что произойдёт с записью, если через час курс вырастет?",
+        "Какой момент, согласно выпуску 052, определяет сумму в долларах в записи?",
+        "Момент, когда вы проверите цену позже",
+        "Момент покупки",
+        "По словам EscapeHub, учитывается стоимость в долларах на момент покупки. Позднейшие изменения курса не меняют запись."
+      ],
+      "zh-CN": [
+        "",
+        "付款已记录。如果一小时后价格上涨，记录会怎样？",
+        "根据第 052 期，记录的美元金额以哪个时点为准？",
+        "之后查看价格时",
+        "购买时",
+        "EscapeHub 表示，按购买时的美元价值记录。之后的价格变化不会改变该记录。"
+      ],
+      "ja": [
+        "",
+        "支払いが記録されました。1時間後に価格が上がると、記録はどうなるでしょうか。",
+        "File 052 によると、記録に使うドル換算額はいつの価格で決まりますか？",
+        "後で価格を確認したとき",
+        "購入したとき",
+        "EscapeHub によると、購入時のドル換算額が使われます。その後の価格変動で記録は変わりません。"
+      ],
+      "ko": [
+        "",
+        "결제가 기록됐습니다. 한 시간 뒤 가격이 오르면 기록은 어떻게 될까요?",
+        "파일 052에 따르면, 언제의 달러 가치가 기록에 반영되나요?",
+        "나중에 가격을 확인할 때",
+        "구매할 때",
+        "EscapeHub에 따르면 구매 당시의 달러 가치가 기준입니다. 이후 가격이 변해도 기록은 그대로입니다."
+      ]
+    }
   }
 };
 
