@@ -22,5 +22,17 @@ test('archive destination preserves supported language and fragment',()=>{
 });
 test('logo is an unchanged copy of the existing repository asset',async()=>{
  const hash=b=>createHash('sha256').update(b).digest('hex');
- assert.equal(hash(await readFile(new URL('../assets/tankothek-original.png',import.meta.url))),hash(await readFile(new URL('../../favicon-tankothek.png',import.meta.url))));
+ assert.equal(hash(await readFile(new URL('../assets/tankothek-original.png',import.meta.url))),'f1445aa662a5fc07dffd252a7e8c324a14748be81fa83a479a6989c3a0648c58');
+});
+
+test('archive shortcuts keep the selected language and use the original sections',()=>{
+ for (const lang of Object.keys(languages)) {
+  const page=render(lang,'escape-files');
+  for(const id of ['library','weeks','glossaryTitle','learn']){
+   assert.ok(page.includes('https://tankothek.github.io/the-escape-files/?lang='+(lang==='zh'?'zh-CN':lang)+'#'+id));
+  }
+  const missing=document(lang,'missing');
+  assert.ok(missing.includes(messages[lang].missing));
+  assert.ok(missing.includes('href="/?lang='+lang+'"'));
+ }
 });

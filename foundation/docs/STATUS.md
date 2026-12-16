@@ -2,11 +2,11 @@
 
 ## GitHub und tatsächlicher Code
 
-Verbundener Nutzer: 42tank. Sichtbar: 42tank/Token-City, 42tank/escapey-token-city, 42tank/escapey-token-city-react-native, 42tank/tankothek-crypto-daily, 42tank/bannerwacht und Tankothek/the-escape-files. Keine eigenen Homepage-, Token-Creator-, Website-Creator- oder AI-Engine-Repositories in dieser sichtbaren Liste. Andere, nicht freigegebene Repositories sind dadurch nicht ausgeschlossen.
+Das verbundene GitHub-Konto zeigt sechs Repositories. Tankothek/the-escape-files ist das bestehende Magazin. Für die drei Prototypen gab es in dieser Liste keine eigenen Repositories.
 
 Bestandsbasis: `18c3f7bc7aad51a9f29fc0bb92b3c22530eb921b` in Tankothek/the-escape-files. Vollständiger Clone und verifiziertes Git-Bundle mit Historie außerhalb des Repositories erstellt. Bundle SHA-256: `81a22533e35bbc1e7893b5c78a12d56019b263ea5485eb6d547d2e5152f72a71`. Ein Bundle sichert Git-Code und Assets, nicht Account-Einstellungen, Secrets oder Cloudflare-Konfiguration.
 
-Haupthomepage V0.3, Token Creator V0.5 und Website Creator V0.1 sind im referenzierten Planungschat als Sandbox-Downloads belegt. Ihre tatsächlichen HTML-/ZIP-Dateien wurden weder im verfügbaren Repository noch bei der Dateisuche unter Documents/Codex gefunden. Deshalb nicht als importierte, geprüfte oder bereitgestellte Anwendungen bezeichnet.
+Haupthomepage V0.3, Token Creator V0.5 und Website Creator V0.1 sind im referenzierten Planungschat als Sandbox-Downloads belegt. Ihre tatsächlichen HTML-/ZIP-Dateien wurden weder im verfügbaren Repository noch bei der Dateisuche unter Documents/Codex und in den Downloads gefunden. Deshalb nicht als importierte, geprüfte oder bereitgestellte Anwendungen bezeichnet.
 
 ## Logo
 
@@ -26,7 +26,9 @@ Unveränderte Kopie von `favicon-tankothek.png` am Basiscommit, nun `foundation/
 
 Öffentliche DNS-Abfrage: Nameserver `rory.ns.cloudflare.com` und `romina.ns.cloudflare.com`; tankothek.com A und AAAA: NOERROR, jeweils keine Antwort. www.tankothek.com CNAME: NXDOMAIN beim verwendeten Resolver. HTTPS tankothek.com scheitert an fehlender Auflösung. Das bestätigt keine vollständige Abwesenheit anderer DNS-Einträge.
 
-Cloudflare-Anmeldeseite erreicht, keine authentifizierte Sitzung im verwendeten In-App-Browser. Vollständige Zone, DNS-Einträge, Worker-Namen, Routen, Bindings, Deployments und Tarif bleiben ungeprüft. Drei Worker sind eine Nutzervorgabe, keine aktuell selbst bestätigte Inventur. Keine Cloudflare-Änderung durchgeführt.
+Die angemeldete Cloudflare-Ansicht bestätigt eine aktive Zone im Free-Tarif mit vollständiger DNS-Verwaltung. Vor der Migration waren 0 von 200 Einträgen belegt und keine Worker-Routen für die Zone eingerichtet. Jede der drei vorhandenen Worker-Übersichten zeigte 0 Bindungen, keine eigenen Domains und keine Routen. Die angezeigten Versionskürzel sind im lokalen Bestandsprotokoll gesichert. Dies ist kein Export des Worker-Codes. Kein Worker wurde bearbeitet.
+
+Die Suche nach „tankothek“ unter den 66 angezeigten Anwendungen ergab keinen Treffer. Cloudflare Pages bot für GitHub nur „Connect GitHub“ an. Der funktionierende GitHub-Zugriff für die Entwicklung bestätigt keine GitHub-Integration aufseiten des Hosters. Bei einem separaten Direkt-Upload wird ausschließlich das statische Verzeichnis dist veröffentlicht. Ein späterer Wechsel zur nativen Git-Integration benötigt laut [Cloudflare](https://developers.cloudflare.com/pages/get-started/direct-upload/) ein neues Projekt.
 
 ## Aufgabenliste
 
@@ -39,10 +41,11 @@ Cloudflare-Anmeldeseite erreicht, keine authentifizierte Sitzung im verwendeten 
 - [x] Isolierte Struktur mit gemeinsamen Design-Tokens und zehn Sprachkatalogen anlegen.
 - [x] Homepage und sechs Einstiegspfade implementieren; zukünftige Module kennzeichnen.
 - [x] Sprachwahl, ungültige Sprachen, Fragment-Erhalt und Logo-Integrität testen.
-- [x] Browserprüfung: Desktop-Sichtprüfung, mobiles Menü, Sprachwechsel in zehn Sprachen bei 390 px ohne horizontalen Überlauf; Modulstatus exemplarisch geprüft.
+- [x] Browserprüfung: Desktop-Sichtprüfung, mobiles Menü, Sprachwechsel in zehn Sprachen bei 320, 390, 768, 1024 und 1440 px ohne horizontalen Überlauf. Archiv-Einstieg zusätzlich bei 320, 768 und 1024 px geprüft.
+- [x] Wechsel ins Live-Magazin geprüft. Files 053, 052 und 051 sowie der Paragraph-Wochenartikel waren verlinkt.
 - [x] Masterplan, Ist-Zustand, Migrations- und Rückweg dokumentieren.
 - [ ] Historische Prototyp-Dateien wiederherstellen und mit der Umsetzung abgleichen.
-- [ ] Authentifizierten Cloudflare-Zugang bereitstellen; Zone und drei Worker sichern/inventarisieren.
+- [x] Zone, DNS und Zuordnung der drei Worker im angemeldeten Konto prüfen und Ausgangswerte lokal erfassen.
 - [ ] Separates Plattform-Repository und isoliertes Hostingziel festlegen/einrichten. Vorläufig dient ausschließlich ein Entwicklungszweig des vorhandenen Repositories als überprüfbarer Speicherort.
 - [ ] Rechts-/Kontaktinformationen für die neue öffentliche Plattform klären.
 - [ ] Staging-Deployment, Header, HTTPS und sämtliche direkten Pfade testen.

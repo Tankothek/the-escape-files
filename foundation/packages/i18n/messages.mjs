@@ -13,3 +13,21 @@ ko:['지식. 창작. 지능.','오늘 이해하고, 내일 창조하세요.','�
 };
 export const keys = ['claim','hero','intro','read','explore','platform','about','language','skip','live','planned','section','sectionIntro','escapeDesc','creator','creatorDesc','website','websiteDesc','marketing','marketingDesc','knowledge','knowledgeDesc','gallery','galleryDesc','aboutTitle','aboutText','unavailable','back','readTitle','readIntro','editorial','noDate','menu','archiveNote'];
 export const messages = Object.fromEntries(Object.entries(rows).map(([lang,row])=>[lang,Object.fromEntries(keys.map((key,i)=>[key,row[i]]))]));
+
+const archiveLabels = {
+ en: ['All Files','Weekly articles','Glossary','Questions and answers','Page not found','Learn how EscapeHub works with short, illustrated guides. Explore the archive, check a term or read a weekly analysis.'],
+ de: ['Alle Files','Wochenartikel','Glossar','Fragen und Antworten','Seite nicht gefunden','Wie funktioniert EscapeHub? Kurze, bebilderte Beiträge erklären die Grundlagen. Stöbere im Archiv, schlage Begriffe nach oder lies eine Wochenanalyse.'],
+ es: ['Todos los Files','Artículos semanales','Glosario','Preguntas y respuestas','Página no encontrada','Descubre cómo funciona EscapeHub con guías breves e ilustradas. Explora el archivo, consulta un término o lee un análisis semanal.'],
+ fr: ['Tous les Files','Articles hebdomadaires','Glossaire','Questions et réponses','Page introuvable','Découvrez le fonctionnement d’EscapeHub avec des guides courts et illustrés. Explorez les archives, consultez le glossaire ou lisez une analyse hebdomadaire.'],
+ pt: ['Todos os Files','Artigos semanais','Glossário','Perguntas e respostas','Página não encontrada','Entenda como a EscapeHub funciona com guias curtos e ilustrados. Explore o arquivo, consulte um termo ou leia uma análise semanal.'],
+ tr: ['Tüm File’lar','Haftalık yazılar','Sözlük','Sorular ve yanıtlar','Sayfa bulunamadı','Kısa ve görsel anlatımlarla EscapeHub’ın nasıl çalıştığını öğren. Arşivi incele, bir terime bak veya haftalık bir analiz oku.'],
+ ru: ['Все выпуски','Статьи недели','Словарь','Вопросы и ответы','Страница не найдена','Узнайте, как работает EscapeHub, из коротких иллюстрированных материалов. Изучите архив, найдите термин или прочитайте еженедельный обзор.'],
+ zh: ['全部内容','每周文章','术语表','常见问题','找不到页面','通过简短的图文指南了解 EscapeHub 的运作方式。浏览档案、查询术语或阅读每周分析。'],
+ ja: ['すべての号','週刊記事','用語集','よくある質問','ページが見つかりません','短い図解ガイドで EscapeHub の仕組みを学べます。アーカイブを閲覧したり、用語を調べたり、週ごとの分析を読んだりできます。'],
+ ko: ['전체 보기','주간 기사','용어집','질문과 답변','페이지를 찾을 수 없습니다','그림이 있는 짧은 안내로 EscapeHub의 작동 방식을 알아보세요. 아카이브 탐색, 용어 검색, 주간 분석 읽기가 가능합니다.']
+};
+const extraKeys = ['allFiles','weekly','glossary','questions','missing','guide'];
+keys.push(...extraKeys);
+for (const [lang, labels] of Object.entries(archiveLabels)) {
+  extraKeys.forEach((key, index) => { messages[lang][key] = labels[index]; });
+}

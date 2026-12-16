@@ -33,7 +33,7 @@ Dann `http://127.0.0.1:8765/?lang=de` öffnen. Build-Ausgabe `dist/` ist nicht v
 
 EN DE ES FR PT TR RU ZH JA KO. Auswahl: gültiger `?lang=`-Parameter → gespeicherte Wahl → Browsersprachen → Englisch. Speicherung unter `tankothek-language`, Zugriff ausfallsicher. Archiv-Link übergibt die Sprache explizit; Chinesisch wird für das bestehende Archiv auf `zh-CN` abgebildet. Neue Module verwenden dieses gemeinsame Paket. Die bestehende Magazin-i18n wird in diesem Schritt nicht umgebaut.
 
-`/escape-files/` ist zunächst eine ehrlich beschriftete Einstiegsseite zum Originalarchiv. Keine Kopie mit veralteten Inhalten und keine neue Redaktion. Ein `#file-NNN` wird am Archiv-Link erhalten. Die fünf zukünftigen Module sind Informationsseiten ohne vorgetäuschte Aktionen.
+`/escape-files/` ist zunächst eine ehrlich beschriftete Einstiegsseite zum Originalarchiv. Keine Kopie mit veralteten Inhalten und keine neue Redaktion. Ein `#file-NNN` wird am Archiv-Link erhalten. Archiv, Wochenartikel, Glossar und Fragen sind direkt verlinkt. Der Build enthält außerdem eine lokalisierte Fehlerseite und temporäre Weiterleitungen für File-Pfade. Die fünf zukünftigen Module sind Informationsseiten ohne vorgetäuschte Aktionen.
 
 ## Veröffentlichung
 
