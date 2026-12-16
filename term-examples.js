@@ -2373,3 +2373,14 @@ termExampleTranslations["ru"]["usd-equivalent"] = [["1 SOL стоит 40 дол�
 termExampleTranslations["zh-CN"]["usd-equivalent"] = [["1 SOL 值 40 美元", "1 SOL 值 55 美元"], ["以 2 SOL 为例（虚构）", "2 SOL 值 80 美元。", "2 SOL 值 110 美元。"]];
 termExampleTranslations["ja"]["usd-equivalent"] = [["1 SOL が40米ドル", "1 SOL が55米ドル"], ["2 SOL を使った架空の例", "2 SOL は80米ドルです。", "2 SOL は110米ドルです。"]];
 termExampleTranslations["ko"]["usd-equivalent"] = [["1 SOL은 40달러", "1 SOL은 55달러"], ["2 SOL을 사용한 가상의 예", "2 SOL은 80달러입니다.", "2 SOL은 110달러입니다."]];
+
+termExampleTranslations["en"]["presale-goal"] = [["Add a payment of 50", "Add a payment of 100"], ["Fictional goal: 500 units of currency", "50 of 500 raised. 450 still to go.", "100 of 500 raised. 400 still to go."]];
+termExampleTranslations["de"]["presale-goal"] = [["Zahlung über 50 hinzufügen", "Zahlung über 100 hinzufügen"], ["Fiktives Ziel: 500 Geldeinheiten", "50 von 500 erreicht. Es fehlen 450.", "100 von 500 erreicht. Es fehlen 400."]];
+termExampleTranslations["es"]["presale-goal"] = [["Añadir un pago de 50", "Añadir un pago de 100"], ["Objetivo ficticio: 500 unidades monetarias", "Se han reunido 50 de 500. Faltan 450.", "Se han reunido 100 de 500. Faltan 400."]];
+termExampleTranslations["fr"]["presale-goal"] = [["Ajouter un paiement de 50", "Ajouter un paiement de 100"], ["Objectif fictif : 500 unités monétaires", "50 sur 500 collectées. Il en reste 450.", "100 sur 500 collectées. Il en reste 400."]];
+termExampleTranslations["pt"]["presale-goal"] = [["Adicionar um pagamento de 50", "Adicionar um pagamento de 100"], ["Meta fictícia: 500 unidades monetárias", "50 de 500 arrecadados. Faltam 450.", "100 de 500 arrecadados. Faltam 400."]];
+termExampleTranslations["tr"]["presale-goal"] = [["50 tutarında ödeme ekle", "100 tutarında ödeme ekle"], ["Kurgusal hedef: 500 para birimi", "500 hedefinin 50’si toplandı. 450 kaldı.", "500 hedefinin 100’ü toplandı. 400 kaldı."]];
+termExampleTranslations["ru"]["presale-goal"] = [["Добавить платёж на 50", "Добавить платёж на 100"], ["Вымышленная цель: 500 денежных единиц", "Собрано 50 из 500. Осталось 450.", "Собрано 100 из 500. Осталось 400."]];
+termExampleTranslations["zh-CN"]["presale-goal"] = [["计入一笔 50 的付款", "计入一笔 100 的付款"], ["虚构目标：500 个货币单位", "已筹 50，目标是 500，还差 450。", "已筹 100，目标是 500，还差 400。"]];
+termExampleTranslations["ja"]["presale-goal"] = [["50の支払いを加える", "100の支払いを加える"], ["架空の目標：500通貨単位", "目標500のうち50を調達しました。残りは450です。", "目標500のうち100を調達しました。残りは400です。"]];
+termExampleTranslations["ko"]["presale-goal"] = [["50 결제 추가", "100 결제 추가"], ["가상의 목표: 500화폐 단위", "500 중 50을 모았습니다. 450이 남았습니다.", "500 중 100을 모았습니다. 400이 남았습니다."]];

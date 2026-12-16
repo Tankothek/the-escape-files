@@ -464,6 +464,92 @@ const leadEditions = {
         "EscapeHub에 따르면 구매 당시의 달러 가치가 기준입니다. 이후 가격이 변해도 기록은 그대로입니다."
       ]
     }
+  },
+  "053": {
+    "image": "hero-053.webp",
+    "term": "presale-goal",
+    "copy": {
+      "en": [
+        "",
+        "Two receipts show the same amount of SOL. The dollar amounts tell a different story.",
+        "The receipts show US$100 and US$80. How much do they add to the total?",
+        "US$160",
+        "US$180",
+        "Add the dollar amounts recorded at each purchase: 100 plus 80 is 180."
+      ],
+      "de": [
+        "",
+        "Auf beiden Belegen steht 1 SOL. Für die Gesamtsumme sind die beiden Dollarbeträge entscheidend.",
+        "Die Belege zeigen 100 und 80 US-Dollar. Wie viel kommt zur Gesamtsumme dazu?",
+        "160 US-Dollar",
+        "180 US-Dollar",
+        "Die Dollarwerte beider Käufe werden addiert. 100 plus 80 ergibt 180."
+      ],
+      "es": [
+        "",
+        "Ambos recibos muestran 1 SOL. Para el total cuentan los dos importes en dólares.",
+        "Los recibos muestran 100 y 80 dólares. ¿Cuánto suman al total?",
+        "160 dólares",
+        "180 dólares",
+        "Se suman los importes en dólares de cada compra. 100 más 80 da 180."
+      ],
+      "fr": [
+        "",
+        "Les deux reçus affichent 1 SOL. Le total se calcule à partir des deux montants en dollars.",
+        "Les reçus indiquent 100 et 80 dollars. Quelle somme s’ajoute au total ?",
+        "160 dollars",
+        "180 dollars",
+        "On additionne les montants en dollars enregistrés à chaque achat. 100 plus 80 font 180."
+      ],
+      "pt": [
+        "",
+        "Os dois recibos mostram 1 SOL. Para calcular o total, use os dois valores em dólares.",
+        "Os recibos mostram 100 e 80 dólares. Quanto eles acrescentam ao total?",
+        "160 dólares",
+        "180 dólares",
+        "Some os valores em dólares registrados nas duas compras. 100 mais 80 dá 180."
+      ],
+      "tr": [
+        "",
+        "İki makbuzda da 1 SOL yazıyor. Toplamı hesaplamak için dolar tutarlarına bak.",
+        "Makbuzlarda 100 ve 80 dolar yazıyor. Toplama ne kadar eklenir?",
+        "160 dolar",
+        "180 dolar",
+        "Her alımda kaydedilen dolar tutarları toplanır. 100 artı 80, 180 eder."
+      ],
+      "ru": [
+        "",
+        "На каждом чеке указано 1 SOL. Для итога нужны обе суммы в долларах.",
+        "На чеках указано 100 и 80 долларов. Сколько они прибавят к итогу?",
+        "160 долларов",
+        "180 долларов",
+        "Сложите суммы в долларах, записанные при каждой покупке. 100 плюс 80 — это 180."
+      ],
+      "zh-CN": [
+        "",
+        "两张收据都写着 1 SOL。算总额时要看各自记录的美元金额。",
+        "收据分别记录了 100 和 80 美元。总额增加多少？",
+        "160 美元",
+        "180 美元",
+        "把每次购买时记录的美元金额相加，100 加 80 等于 180。"
+      ],
+      "ja": [
+        "",
+        "2枚のレシートには、どちらも1 SOLと書かれています。合計には、それぞれのドル換算額を使います。",
+        "レシートの金額は100米ドルと80米ドルです。合計にいくら加わりますか？",
+        "160米ドル",
+        "180米ドル",
+        "購入ごとに記録されたドル換算額を足すと、100と80で180になります。"
+      ],
+      "ko": [
+        "",
+        "두 영수증 모두 1 SOL입니다. 합계를 구할 때는 각 영수증에 기록된 달러 금액을 봅니다.",
+        "영수증에 100달러와 80달러가 적혀 있습니다. 총액에 얼마가 더해지나요?",
+        "160달러",
+        "180달러",
+        "각 구매 때 기록한 달러 금액을 더합니다. 100에 80을 더하면 180입니다."
+      ]
+    }
   }
 };
 

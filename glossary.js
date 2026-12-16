@@ -2292,3 +2292,15 @@ glossaryTranslations["ru"].push(["Эквивалент в долларах СШ�
 glossaryTranslations["zh-CN"].push(["美元等值", "按某一价格换算成美元的金额。价格变化时，美元等值也可能改变。"]);
 glossaryTranslations["ja"].push(["米ドル換算額", "ある価格をもとに米ドルで表した金額です。価格が変わると、換算額も変わることがあります。"]);
 glossaryTranslations["ko"].push(["미국 달러 환산액", "정해진 가격을 기준으로 미국 달러로 나타낸 금액입니다. 가격이 바뀌면 환산액도 달라질 수 있습니다."]);
+
+glossaryTerms.push(["Presale goal", "presale-goal", "053", 11]);
+glossaryTranslations["en"].push(["Presale goal", "The amount a project aims to raise through its presale. Payments that count toward the goal increase the amount raised."]);
+glossaryTranslations["de"].push(["Vorverkaufsziel", "Der Betrag, den ein Projekt im Vorverkauf einnehmen möchte. Jede angerechnete Zahlung erhöht die bisher erreichte Summe."]);
+glossaryTranslations["es"].push(["Objetivo de la preventa", "Importe que un proyecto busca recaudar durante la preventa. Cada pago que cuenta para el objetivo aumenta lo recaudado."]);
+glossaryTranslations["fr"].push(["Objectif de prévente", "Montant qu’un projet cherche à réunir pendant sa prévente. Chaque paiement pris en compte augmente la somme collectée."]);
+glossaryTranslations["pt"].push(["Meta da pré-venda", "Valor que um projeto pretende arrecadar na pré-venda. Cada pagamento contabilizado aumenta o total arrecadado."]);
+glossaryTranslations["tr"].push(["Ön satış hedefi", "Bir projenin ön satışta toplamayı amaçladığı tutardır. Hesaba katılan her ödeme toplanan tutarı artırır."]);
+glossaryTranslations["ru"].push(["Цель предпродажи", "Сумма, которую проект рассчитывает собрать на предпродаже. Каждый учтённый платёж увеличивает уже собранную сумму."]);
+glossaryTranslations["zh-CN"].push(["预售目标", "项目希望通过预售筹集的金额。每笔计入目标的付款都会增加已筹金额。"]);
+glossaryTranslations["ja"].push(["先行販売の調達目標", "プロジェクトが先行販売で集めようとする金額です。目標に算入される支払いがあるたびに、調達済みの金額が増えます。"]);
+glossaryTranslations["ko"].push(["사전 판매 모금 목표", "프로젝트가 사전 판매에서 모으려는 금액입니다. 목표에 반영되는 결제가 들어올 때마다 모금액이 늘어납니다."]);
