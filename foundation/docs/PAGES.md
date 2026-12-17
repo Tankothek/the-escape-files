@@ -1,6 +1,14 @@
 # Cloudflare-Vorschau · Phase 1
 
-Das eigenständige Pages-Projekt soll ausschließlich den redaktionellen Hauptzweig von Tankothek/the-escape-files beobachten. Die Hauptdomain, GitHub Pages und die bestehenden Worker bleiben unabhängig. Die Vorschau enthält öffentliche Inhalte und ist über ihre Adresse ohne Passwort erreichbar. Die Indexierung wird per Header, HTML und robots.txt ausgeschlossen, soweit Suchmaschinen dies beachten.
+Das eigenständige Pages-Projekt beobachtet ausschließlich den redaktionellen Hauptzweig von Tankothek/the-escape-files. Die Hauptdomain, GitHub Pages und die bestehenden Worker bleiben unabhängig. Die Vorschau enthält öffentliche Inhalte und ist über ihre Adresse ohne Passwort erreichbar. Die Indexierung wird per Header, HTML und robots.txt ausgeschlossen, soweit Suchmaschinen dies beachten.
+
+## Verifizierter Stand am 17.12.2026
+
+[Deutsche Vorschau](https://tankothek-vorschau.pages.dev/?lang=de) · [Archiv](https://tankothek-vorschau.pages.dev/escape-files/?lang=de#library) · [Wochenartikel](https://tankothek-vorschau.pages.dev/escape-files/?lang=de#weeks) · [Versionsnachweis](https://tankothek-vorschau.pages.dev/release.json)
+
+Erstveröffentlichung [765199fa](https://765199fa.tankothek-vorschau.pages.dev/) mit Redaktion `18c3f7b` und Plattform `c47ef53`. Die offizielle GitHub-App wurde in Tankothek für das einzelne Repository installiert. Die Automatik für main ist aktiv, andere Zweige sind deaktiviert. Cloudflare nennt diesen Zweig innerhalb des separaten Vorschauprojekts „Production“. Die Hauptdomain ist nicht zugeordnet.
+
+Alle 53 File-Einstiege und sieben Seitenpfade antworteten über HTTPS mit 200. Der Fehlerpfad lieferte 404. Texte, Übersetzungen, Magazininhalt, aktuelles Cover, Vorschaubild und Artikeltitelbild wurden mit den lokalen Dateien verglichen. Die Übersicht enthält zehn Wochen mit veröffentlichtem Artikel. Der jüngste stammt aus Woche 10. Das Thema von Woche 11 ist vorhanden, ihr Artikel steht noch aus. Die nächste echte Werktags- und Samstagsveröffentlichung bleibt getrennt abzunehmen.
 
 ## Automatische Auslieferung
 
@@ -11,7 +19,7 @@ Im Pages-Projekt den Zweig main als Produktionszweig der Vorschau einstellen. De
 Während des Parallelbetriebs wird ausschließlich im temporären Cloudflare-Checkout der Ordner foundation aus einer geprüften, auf 40 Zeichen festgelegten Git-Revision hinzugefügt. Die redaktionellen Dateien kommen aus dem ausgelösten main-Commit. Der Build schreibt nichts nach GitHub. Eine neue Designversion muss bewusst auf eine geprüfte Revision umgestellt werden.
 
 ```sh
-git fetch --depth=1 https://github.com/Tankothek/the-escape-files.git GEPRUEFTE_REVISION && git restore --source=FETCH_HEAD --worktree -- foundation && node foundation/scripts/pages.mjs
+git fetch --depth=1 https://github.com/Tankothek/the-escape-files.git c47ef5386a486039427ea32e243a27f5341ace14 && git restore --source=FETCH_HEAD --worktree -- foundation && node foundation/scripts/pages.mjs
 ```
 
 Diesen Befehl nur im frischen, temporären Checkout verwenden. Nach einer späteren Integration von foundation in main genügt der letzte Node-Aufruf. Die Auslieferung bleibt eine Vorschau, bis Indexierung, Metadaten, Domain und öffentliche Pflichtangaben bewusst freigegeben sind.

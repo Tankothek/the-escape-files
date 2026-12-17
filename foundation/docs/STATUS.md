@@ -32,6 +32,10 @@ Die angemeldete Cloudflare-Ansicht bestätigt eine aktive Zone im Free-Tarif mit
 
 Die Suche nach „tankothek“ unter den 66 angezeigten Anwendungen ergab keinen Treffer. Cloudflare Pages bot für GitHub nur „Connect GitHub“ an. Der funktionierende GitHub-Zugriff für die Entwicklung bestätigt keine GitHub-Integration aufseiten des Hosters. Bei einem separaten Direkt-Upload wird ausschließlich das statische Verzeichnis dist veröffentlicht. Ein späterer Wechsel zur nativen Git-Integration benötigt laut [Cloudflare](https://developers.cloudflare.com/pages/get-started/direct-upload/) ein neues Projekt.
 
+## Ergänzung vom 17.12.2026
+
+Die gesonderte [Cloudflare-Vorschau](PAGES.md) läuft mit Git-Integration. Die ursprüngliche Bestandsaufnahme beschreibt den Zustand vor der Installation. Die bestehende Website blieb über HTTPS erreichbar.
+
 ## Aufgabenliste
 
 - [x] Planungskontext und belegte Prototyp-Links prüfen.
@@ -50,15 +54,15 @@ Die Suche nach „tankothek“ unter den 66 angezeigten Anwendungen ergab keinen
 - [x] Zone, DNS und Zuordnung der drei Worker im angemeldeten Konto prüfen und Ausgangswerte lokal erfassen.
 - [x] Alle 53 Files aus 11 Wochen lokal integrieren. Texte, Übersetzungen, Vorschaubilder, Originalcover und Freigabebilder mit der Quelle vergleichen. Acht lokale Tests bestanden.
 - [x] 053, 052 und 051 auf der Homepage anzeigen. File 053 am Desktop, File 001 und 053 bei 390 Pixeln sowie Sortierung und Rückkehr zur japanischen Homepage getestet.
-- [ ] Separates Hostingziel mit beschränktem Git-Zugriff einrichten. Den jeweils aktuellen Redaktionsstand aus derselben Quelle bauen.
+- [x] Separates Hostingziel mit beschränktem Git-Zugriff einrichten. Den jeweils aktuellen Redaktionsstand aus derselben Quelle bauen.
 - [ ] Automatische Übernahme nach einem Werktagslauf und einem Samstagslauf in der Vorschau sowie nach dem Livegang prüfen.
 - [ ] Nach stabilem Livegang und Wechsel des angehefteten X-Links GitHub Pages in einem eigenen Schritt abschalten. Repository und Redaktion erhalten.
 - [ ] Rechts-/Kontaktinformationen für die neue öffentliche Plattform klären.
-- [ ] Staging-Deployment, Header, HTTPS und sämtliche direkten Pfade testen.
+- [x] Staging-Deployment, Header, HTTPS und sämtliche direkten Pfade testen.
 - [ ] Domain sicher anbinden und Live-Abnahme durchführen.
 - [ ] Vor öffentlicher Freigabe: sprachspezifische SEO und Vorschau-Indexierung umstellen; sprachliche Endredaktion.
 - [ ] Phase 1 als stabil abnehmen; erst dann Phase 2 beginnen.
 
 ## Ausdrücklicher Stand
 
-Die Homepage ist als erste getestete Implementierung vorhanden, aber nicht als finale tankothek.com-Veröffentlichung abgeschlossen. Kein neues Produktivdeployment, keine DNS-Umstellung, keine Secrets, keine Transaktionen, keine neuen laufenden Dienste. Die historische V0.3 wurde nicht stillschweigend ersetzt: neuer Arbeitsstand `tankothek-foundation 0.1.0`.
+Die Homepage ist als erste getestete Implementierung vorhanden, aber nicht als finale tankothek.com-Veröffentlichung abgeschlossen. Die separate Pages-Vorschau ist öffentlich erreichbar. Keine Umstellung der Hauptdomain, keine neuen Worker, keine veröffentlichten Secrets oder Transaktionen. Die historische V0.3 wurde nicht stillschweigend ersetzt: neuer Arbeitsstand `tankothek-foundation 0.1.0`.

@@ -8,7 +8,7 @@ Die aktive Zone hatte im Dashboard keine DNS-Einträge und keine Worker-Routen. 
 
 1. Authentifizierten Cloudflare-Account und richtige Zone identifizieren. Vollständige DNS-Zone exportieren und sicher außerhalb des öffentlichen Repositorys aufbewahren. Worker-Namen, aktuelle Versions-IDs, Routen, Bindings und Hostingprojekte inventarisieren; Secret-Werte nicht auslesen oder veröffentlichen.
 2. Alle drei bestehenden Worker und ihre Routen als geschützt behandeln. Keine Wildcard-Route, keine bestehenden Nameserver-/MX-/TXT-/A-/AAAA-/CNAME-Einträge überschreiben, keine bestehenden Deployments ersetzen.
-3. Neues statisches Hostingziel separat anlegen, Tarif und eventuelle Kosten vorher kontrollieren. Keine KI-, Datenbank- oder Speicherprodukte aktivieren. Das vollständige Repository als Build-Quelle verwenden. Nur den Inhalt von `foundation/dist` ausliefern.
+3. Das [separate statische Hostingziel](PAGES.md) wurde am 17.12.2026 eingerichtet. Vor weiteren Änderungen Tarif und eventuelle Kosten kontrollieren. Keine KI-, Datenbank- oder Speicherprodukte aktivieren. Das vollständige Repository als Build-Quelle verwenden. Nur den Inhalt von `foundation/dist` ausliefern.
 4. Eigene Staging-Adresse vollständig prüfen. Der DNS-Abgleich entscheidet über eine konkrete Änderung; keine bloß vermuteten Zielwerte übernehmen.
 
 ## Ein Datenbestand für beide Seiten
@@ -16,7 +16,7 @@ Die aktive Zone hatte im Dashboard keine DNS-Einträge und keine Worker-Routen. 
 Die bisherige GitHub-Pages-Seite behält während des Parallelbetriebs Adresse, Domain und Quelle. Keine CNAME-Datei im Repository-Root hinzufügen. Der neue Host liefert alle Ausgaben unter `/escape-files/` selbst aus. Auf diesem Host führen auch `/the-escape-files/*`-Pfade zum lokalen Magazin. Das ist keine Umleitung vom alten Host.
 
 1. Vor dem Test den Entwicklungsstand mit dem aktuellen Hauptzweig abgleichen. Im Repository-Root `node --test foundation/tests/*.test.mjs` und danach `node foundation/scripts/build.mjs` ausführen. Nur bei Erfolg `foundation/dist` übernehmen. Auf dem Host die tatsächliche HTTPS-Vorschauadresse für die Metadaten setzen.
-2. Für den Dauerbetrieb nach Prüfung den freigegebenen Plattformcode und die laufende Redaktion aus demselben Hauptzweig bauen. Eine getrennte, auf dieses Repository beschränkte Git-Anbindung des Hosters ist noch offen. Ein manueller ZIP-Upload oder ein veralteter Entwicklungszweig übernimmt keine künftigen Veröffentlichungen automatisch.
+2. Für den Dauerbetrieb nach Prüfung den freigegebenen Plattformcode und die laufende Redaktion aus demselben Hauptzweig bauen. Die Vorschau verwendet bereits eine auf dieses Repository beschränkte Git-Anbindung mit geprüfter, festgelegter Plattformversion. Ein manueller ZIP-Upload oder ein veralteter Entwicklungszweig übernimmt keine künftigen Veröffentlichungen automatisch.
 3. Neue Veröffentlichungen jeweils mit der Quelle vergleichen. Mo–Fr um 18:05 Uhr Europe/Vienna beginnt der Redaktionsauftrag. Nach erfolgreicher Auslieferung müssen die neue ID, Titel, zehn Sprachen, Bilder und die Reihenfolge der letzten drei Files stimmen. Samstag nach dem 18:05-Auftrag den tatsächlich veröffentlichten Paragraph-Artikel samt URL, Titel und Bild prüfen. Bei einem Fehler den letzten funktionierenden Stand behalten und den fehlgeschlagenen Build untersuchen.
 4. Vor der Freigabe den tatsächlichen Redaktionsauftrag auf Abhängigkeiten von der alten URL kontrollieren. Etwaige spätere Umstellung der Erfolgskontrolle auf die neue Domain gesondert testen. Den laufenden Auftrag jetzt unverändert lassen.
 

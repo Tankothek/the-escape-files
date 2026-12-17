@@ -37,10 +37,10 @@ Unter `/escape-files/` läuft das Magazin mit allen veröffentlichten Files, Ori
 
 `scripts/archive.mjs` übernimmt die Originaldaten aus demselben Checkout. Die Vorschau entfernt externe Statistik und Webfonts, bindet die gemeinsamen Farbwerte ein und erzeugt eigene Teilungsseiten unter `/escape-files/file/NNN/`. Für die absoluten Vorschau-Metadaten wird zuerst `SITE_ORIGIN`, danach `CF_PAGES_URL` verwendet. Ohne Konfiguration ist die künftige Zieladresse https://tankothek.com hinterlegt. Diese Adresse ist noch nicht freigeschaltet.
 
-Ein Build ist eine Momentaufnahme. Wie neue Ausgaben später auf beiden Seiten geprüft werden, steht im [Migrationsplan](docs/MIGRATION.md). Der Entwicklungszweig wird derzeit nicht automatisch mit dem Hauptzweig abgeglichen.
+Ein Build ist eine Momentaufnahme. Cloudflare baut die [Vorschau](docs/PAGES.md) automatisch bei Änderungen an main mit der festgelegten Plattformversion neu. Der Entwicklungszweig wird derzeit nicht automatisch mit dem Hauptzweig abgeglichen.
 
 ## Veröffentlichung
 
-Der Entwicklungsstand bleibt bis zur Hosting- und DNS-Prüfung unveröffentlicht. `noindex` und `robots.txt` blockieren die Indexierung der Vorschau; sie sind **kein Zugriffsschutz**. Nicht als öffentliche Produktionsfreigabe verstehen. Vor dem Launch: geprüfte Domain konfigurieren, Impressum/Datenschutz klären, kanonische URLs und sprachspezifische SEO ausarbeiten, Vorschau-Sperren bewusst entfernen. Statische HTML-Grundfassung ist Englisch; JavaScript aktiviert die vollständige Sprachauswahl.
+Die [Vorschau](https://tankothek-vorschau.pages.dev/?lang=de) ist öffentlich erreichbar. Die Hauptdomain bleibt unberührt. `noindex` und `robots.txt` blockieren die Indexierung der Vorschau; sie sind **kein Zugriffsschutz**. Nicht als öffentliche Produktionsfreigabe verstehen. Vor dem Launch: geprüfte Domain konfigurieren, Impressum/Datenschutz klären, kanonische URLs und sprachspezifische SEO ausarbeiten, Vorschau-Sperren bewusst entfernen. Statische HTML-Grundfassung ist Englisch; JavaScript aktiviert die vollständige Sprachauswahl.
 
-Die Datei `_headers` ist für kompatible statische Hosts vorbereitet. Ob der gewählte Host sie auswertet, muss beim Deployment geprüft werden; GitHub Pages setzt diese Regeln nicht automatisch um.
+Die Datei `_headers` ist für kompatible statische Hosts vorbereitet. Die direkt abgerufene Cloudflare-Antwort enthielt die vorgesehenen Sicherheitsheader. Für die spätere Hauptdomain erneut prüfen.

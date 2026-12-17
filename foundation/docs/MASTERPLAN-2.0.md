@@ -29,7 +29,7 @@ Alle veröffentlichten Files werden mit ihren Texten, Übersetzungen und Bildern
 
 | Pfad | Zweck | Phase-1-Verhalten |
 |---|---|---|
-| / | Haupthomepage | Neue lokale Entwicklungsvorschau |
+| / | Haupthomepage | [Cloudflare-Vorschau](https://tankothek-vorschau.pages.dev/?lang=de) |
 | /escape-files | Redaktion | Komplettes, lokal ausgeliefertes Archiv mit eigenen File-Adressen |
 | /creator | Token Creator | Als geplant gekennzeichnet |
 | /website | Website Creator | Als geplant gekennzeichnet |
