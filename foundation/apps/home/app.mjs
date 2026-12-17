@@ -12,7 +12,7 @@ function apply(){
  document.body.innerHTML=render(language,route,focus);
  document.querySelector('#language').addEventListener('change',e=>{
   language=e.target.value;try{localStorage.setItem('tankothek-language',language)}catch{}
-  const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);apply();document.querySelector('#language').focus();
+  const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);apply();document.querySelector('#language').focus({preventScroll:true});
  });
  const menu=document.querySelector('.menu'); const nav=document.querySelector('#navigation');
  menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});

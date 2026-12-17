@@ -36,3 +36,20 @@ test('archive shortcuts keep the selected language and use the original sections
   assert.ok(missing.includes('href="/?lang='+lang+'"'));
  }
 });
+
+test('language changes keep the same hero sizing inputs without duplicating live controls',()=>{
+ for (const lang of Object.keys(languages)) {
+  const page=render(lang,'');
+  const hero=page.split('<section class="wrap hero">')[1].split('</section>')[0];
+  assert.equal((hero.match(/<h1>/g)||[]).length,1);
+  assert.equal((hero.match(/<img /g)||[]).length,1);
+  assert.equal((hero.match(/<a /g)||[]).length,2);
+  const fields=hero.split('<span class="stable">').slice(1);
+  assert.equal(fields.length,6);
+  for (const field of fields) {
+   const copies=Array.from(field.matchAll(/<span aria-hidden="true" class="measure" lang="([^"]+)"/g),m=>m[1]);
+   assert.deepEqual(copies,Object.keys(languages).filter(l=>l!==lang));
+   assert.ok(field.startsWith('<span lang="'+lang+'">'));
+  }
+ }
+});
