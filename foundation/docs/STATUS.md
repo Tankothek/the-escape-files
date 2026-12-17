@@ -1,6 +1,8 @@
-# Ist-Zustand und Aufgaben – 16.12.2026
+# Ist-Zustand und Aufgaben – 17.12.2026
 
 ## GitHub und tatsächlicher Code
+
+Erstaufnahme am 16.12.2026. Die Angaben zum Konto und zur Domain beziehen sich auf diese Prüfung.
 
 Das verbundene GitHub-Konto zeigt sechs Repositories. Tankothek/the-escape-files ist das bestehende Magazin. Für die drei Prototypen gab es in dieser Liste keine eigenen Repositories.
 
@@ -41,12 +43,16 @@ Die Suche nach „tankothek“ unter den 66 angezeigten Anwendungen ergab keinen
 - [x] Isolierte Struktur mit gemeinsamen Design-Tokens und zehn Sprachkatalogen anlegen.
 - [x] Homepage und sechs Einstiegspfade implementieren; zukünftige Module kennzeichnen.
 - [x] Sprachwahl, ungültige Sprachen, Fragment-Erhalt und Logo-Integrität testen.
-- [x] Browserprüfung: Desktop-Sichtprüfung, mobiles Menü, Sprachwechsel in zehn Sprachen bei 320, 390, 768, 1024 und 1440 px ohne horizontalen Überlauf. Archiv-Einstieg zusätzlich bei 320, 768 und 1024 px geprüft.
-- [x] Wechsel ins Live-Magazin geprüft. Files 053, 052 und 051 sowie der Paragraph-Wochenartikel waren verlinkt.
+- [x] Erste Vorschau vom 16.12.2026 vor der Archivübernahme. Desktop-Sichtprüfung, mobiles Menü, Sprachwechsel in zehn Sprachen bei 320, 390, 768, 1024 und 1440 px ohne horizontalen Überlauf. Archiv-Einstieg zusätzlich bei 320, 768 und 1024 px geprüft.
+- [x] Bisheriges Live-Magazin separat geprüft. Files 053, 052 und 051 sowie der Paragraph-Wochenartikel waren verlinkt.
 - [x] Masterplan, Ist-Zustand, Migrations- und Rückweg dokumentieren.
 - [ ] Historische Prototyp-Dateien wiederherstellen und mit der Umsetzung abgleichen.
 - [x] Zone, DNS und Zuordnung der drei Worker im angemeldeten Konto prüfen und Ausgangswerte lokal erfassen.
-- [ ] Separates Plattform-Repository und isoliertes Hostingziel festlegen/einrichten. Vorläufig dient ausschließlich ein Entwicklungszweig des vorhandenen Repositories als überprüfbarer Speicherort.
+- [x] Alle 53 Files aus 11 Wochen lokal integrieren. Texte, Übersetzungen, Vorschaubilder, Originalcover und Freigabebilder mit der Quelle vergleichen. Acht lokale Tests bestanden.
+- [x] 053, 052 und 051 auf der Homepage anzeigen. File 053 am Desktop, File 001 und 053 bei 390 Pixeln sowie Sortierung und Rückkehr zur japanischen Homepage getestet.
+- [ ] Separates Hostingziel mit beschränktem Git-Zugriff einrichten. Den jeweils aktuellen Redaktionsstand aus derselben Quelle bauen.
+- [ ] Automatische Übernahme nach einem Werktagslauf und einem Samstagslauf in der Vorschau sowie nach dem Livegang prüfen.
+- [ ] Nach stabilem Livegang und Wechsel des angehefteten X-Links GitHub Pages in einem eigenen Schritt abschalten. Repository und Redaktion erhalten.
 - [ ] Rechts-/Kontaktinformationen für die neue öffentliche Plattform klären.
 - [ ] Staging-Deployment, Header, HTTPS und sämtliche direkten Pfade testen.
 - [ ] Domain sicher anbinden und Live-Abnahme durchführen.

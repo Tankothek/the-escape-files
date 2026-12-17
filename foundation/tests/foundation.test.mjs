@@ -16,9 +16,9 @@ test('every route is localized, navigable and honest about planned modules',()=>
  for(const lang of Object.keys(languages))for(const route of routes){const html=document(lang,route);assert.ok(html.includes(`lang="${lang}"`));assert.ok(!html.includes('undefined'));assert.ok(html.includes('id="content"'));assert.ok(html.includes(`?lang=${lang}`));if(route&&route!=='escape-files'){assert.ok(html.includes(messages[lang].unavailable));assert.ok(!html.includes('<form'));}}
 });
 test('archive destination preserves supported language and fragment',()=>{
- assert.equal(archiveUrl('de','#file-053'),'https://tankothek.github.io/the-escape-files/?lang=de#file-053');
- assert.equal(new URL(archiveUrl('zh')).searchParams.get('lang'),'zh-CN');
- assert.equal(new URL(archiveUrl('javascript:alert(1)')).origin,'https://tankothek.github.io');
+ assert.equal(archiveUrl('de','#file-053'),'/escape-files/?lang=de#file-053');
+ assert.equal(new URL(archiveUrl('zh'),'https://example.org').searchParams.get('lang'),'zh-CN');
+ assert.equal(archiveUrl('javascript:alert(1)'),'/escape-files/?lang=en');
 });
 test('logo is an unchanged copy of the existing repository asset',async()=>{
  const hash=b=>createHash('sha256').update(b).digest('hex');
@@ -27,9 +27,9 @@ test('logo is an unchanged copy of the existing repository asset',async()=>{
 
 test('archive shortcuts keep the selected language and use the original sections',()=>{
  for (const lang of Object.keys(languages)) {
-  const page=render(lang,'escape-files');
+  const page=render(lang,'');
   for(const id of ['library','weeks','glossaryTitle','learn']){
-   assert.ok(page.includes('https://tankothek.github.io/the-escape-files/?lang='+(lang==='zh'?'zh-CN':lang)+'#'+id));
+   assert.ok(page.includes('/escape-files/?lang='+(lang==='zh'?'zh-CN':lang)+'#'+id));
   }
   const missing=document(lang,'missing');
   assert.ok(missing.includes(messages[lang].missing));

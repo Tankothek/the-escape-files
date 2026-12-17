@@ -15,22 +15,26 @@ Tankothek verbindet unabhängige Wissensvermittlung mit zukünftigen kreativen W
 5. Gemeinsame Design-Tokens: Midnight Blue #111827, Gold #D4AF37, Soft Ivory #F5F5F0.
 6. Alle öffentlichen Anwendungen in EN DE ES FR PT TR RU ZH JA KO; statische Übersetzungen einmalig pflegen. Neue Module übernehmen gemeinsame i18n und Tokens.
 7. Cloudflare-Zone und drei vorhandene Worker lesend prüfen, Konfiguration sichern, isoliertes Hosting vorbereiten.
-8. tankothek.com sicher anbinden, alte Links erhalten, Produktion und Rückweg testen.
+8. tankothek.com sicher anbinden, Produktion und Rückweg testen. Erst nach vollständigem Umstieg GitHub Pages separat abschalten.
 
 ## Bestehendes System schützen
 
 THE ESCAPE FILES: https://tankothek.github.io/the-escape-files/ bleibt erreichbar. Mo–Fr 18:05 Europe/Vienna: veröffentlichte Original-Files übernehmen, die letzten drei im Fokus. Samstag 18:05: veröffentlichten Paragraph-Wochenartikel übernehmen. Keine Änderungen an Zeitplan, Prompt, Archivschema, Originalcovers, Share-Links oder bestehender Pages-Domain in diesem Schritt.
+
+## Archivübernahme und Abschaltung
+
+Alle veröffentlichten Files werden mit ihren Texten, Übersetzungen und Bildern auf der Plattform ausgeliefert. Die drei aktuellsten erscheinen zusätzlich auf der Startseite. Die Quelle bleibt das bestehende Repository. Die bisherige Website bleibt während Entwicklung und Parallelbetrieb online. Vor der Abschaltung müssen die neue Domain, direkte Ausgaben, neue Veröffentlichungen an Werktagen und der Samstagsartikel im laufenden Betrieb geprüft sein. Den angehefteten X-Beitrag stellt der Betreiber nach dem Livegang um. Erst danach die alte GitHub-Pages-Auslieferung separat abschalten. Repository, Git-Historie und Redaktionsautomatisierung bleiben erhalten. Siehe [Abnahme und Rückweg](MIGRATION.md).
 
 ## Domainstruktur
 
 | Pfad | Zweck | Phase-1-Verhalten |
 |---|---|---|
 | / | Haupthomepage | Neue lokale Entwicklungsvorschau |
-| /escape-files | Redaktion | Einstieg zum unveränderten Originalarchiv |
+| /escape-files | Redaktion | Komplettes, lokal ausgeliefertes Archiv mit eigenen File-Adressen |
 | /creator | Token Creator | Als geplant gekennzeichnet |
 | /website | Website Creator | Als geplant gekennzeichnet |
 | /marketing | Marketing Studio | Als geplant gekennzeichnet |
-| /knowledge | Wissensplattform | Als geplant gekennzeichnet; bestehendes Archiv bleibt eigenständig |
+| /knowledge | Wissensplattform | Als geplant gekennzeichnet; das Magazin bleibt unter /escape-files verfügbar |
 | /gallery | Token Gallery | Als geplant gekennzeichnet |
 
 Später: tokens.tankothek.com für isolierte Token-Websites, api.tankothek.com für Schnittstellen, admin.tankothek.com für private Verwaltung. Keine Subdomains in Phase 1 vorsorglich anlegen.
