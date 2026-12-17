@@ -10,6 +10,10 @@ Erstveröffentlichung [765199fa](https://765199fa.tankothek-vorschau.pages.dev/)
 
 Alle 53 File-Einstiege und sieben Seitenpfade antworteten über HTTPS mit 200. Der Fehlerpfad lieferte 404. Texte, Übersetzungen, Magazininhalt, aktuelles Cover, Vorschaubild und Artikeltitelbild wurden mit den lokalen Dateien verglichen. Die Übersicht enthält zehn Wochen mit veröffentlichtem Artikel. Der jüngste stammt aus Woche 10. Das Thema von Woche 11 ist vorhanden, ihr Artikel steht noch aus. Die nächste echte Werktags- und Samstagsveröffentlichung bleibt getrennt abzunehmen.
 
+## Designstand vom 17.12.2026
+
+[Auslieferung 06b6413d](https://06b6413d.tankothek-vorschau.pages.dev/?lang=de) verwendet den Plattformstand `6b08c33`. Die neue Fassung reserviert beim Sprachwechsel denselben Platz für den oberen Abschnitt und zentriert das Original-T in einem einzelnen Ring. Auf der öffentlichen Vorschau wurden alle zehn Sprachen bei 21 Breiten von 320 bis 1920 Pixeln geprüft. Je Breite blieben die Positionen von Logo, Schaltflächen und Abschnittsgrenze unverändert. Die Quelle der Redaktion bleibt main.
+
 ## Automatische Auslieferung
 
 Die Redaktion prüft weiterhin montags bis samstags um 18:05 Uhr in Wien die Originalquellen. Cloudflare reagiert auf einen tatsächlichen Commit in main. Es gibt keinen zweiten Zeitplan und keine automatische Veröffentlichung auf X oder Paragraph. Ohne neuen Commit bleibt die letzte Fassung erhalten.
@@ -19,7 +23,7 @@ Im Pages-Projekt den Zweig main als Produktionszweig der Vorschau einstellen. De
 Während des Parallelbetriebs wird ausschließlich im temporären Cloudflare-Checkout der Ordner foundation aus einer geprüften, auf 40 Zeichen festgelegten Git-Revision hinzugefügt. Die redaktionellen Dateien kommen aus dem ausgelösten main-Commit. Der Build schreibt nichts nach GitHub. Eine neue Designversion muss bewusst auf eine geprüfte Revision umgestellt werden.
 
 ```sh
-git fetch --depth=1 https://github.com/Tankothek/the-escape-files.git c47ef5386a486039427ea32e243a27f5341ace14 && git restore --source=FETCH_HEAD --worktree -- foundation && node foundation/scripts/pages.mjs
+git fetch --depth=1 https://github.com/Tankothek/the-escape-files.git 6b08c339ff2a9e6b805d0c530d459b4b70f9ed1a && git restore --source=FETCH_HEAD --worktree -- foundation && node foundation/scripts/pages.mjs
 ```
 
 Diesen Befehl nur im frischen, temporären Checkout verwenden. Nach einer späteren Integration von foundation in main genügt der letzte Node-Aufruf. Die Auslieferung bleibt eine Vorschau, bis Indexierung, Metadaten, Domain und öffentliche Pflichtangaben bewusst freigegeben sind.
