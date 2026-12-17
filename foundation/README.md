@@ -12,7 +12,7 @@ Die bestehende Escape-Files-Anwendung im Repository-Root bleibt unverändert. De
 - `assets/`: unverändert übernommenes vorhandenes Tankothek-T
 - `scripts/build.mjs`: statischer Build, ohne externe Abhängigkeiten
 - `tests/`: Sprach-, Pfad-, Integritäts- und Bestandsprüfungen
-- `docs/`: Masterplan, Aufgabenliste, Bestand und Migration
+- [Masterplan 1.8](docs/MASTERPLAN-1.8.md), [Aufgabenliste und Bestandsaufnahme](docs/STATUS.md), [Migration](docs/MIGRATION.md)
 
 ## Lokal ausführen
 

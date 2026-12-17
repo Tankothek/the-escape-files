@@ -36,6 +36,12 @@ Die Suche nach „tankothek“ unter den 66 angezeigten Anwendungen ergab keinen
 
 Die gesonderte [Cloudflare-Vorschau](PAGES.md) läuft mit Git-Integration. Die ursprüngliche Bestandsaufnahme beschreibt den Zustand vor der Installation. Die bestehende Website blieb über HTTPS erreichbar.
 
+## Abgleich mit Masterplan 1.8 am 17.12.2026
+
+Der [Masterplan 1.8](MASTERPLAN-1.8.md) hält die aktuellen Projektentscheidungen und die Aufgaben T01–T12 fest. Die nachfolgenden historischen Prüfpunkte bleiben als Nachweis erhalten.
+
+Der [Versionsnachweis der Cloudflare-Vorschau](https://tankothek-vorschau.pages.dev/release.json) meldete Hauptzweig-Commit `e39ed6a331e18d20793db0714f999e4359ebd84a` mit 54 Files und 054, 053, 052 im Fokus. Die erste echte Werktagsübernahme ist bestätigt. Die jüngste veröffentlichte Wochenanalyse stammt aus Woche 10. Die erste echte Samstagsübernahme nach der Einrichtung bleibt offen.
+
 ## Aufgabenliste
 
 - [x] Planungskontext und belegte Prototyp-Links prüfen.
@@ -55,7 +61,8 @@ Die gesonderte [Cloudflare-Vorschau](PAGES.md) läuft mit Git-Integration. Die u
 - [x] Alle 53 Files aus 11 Wochen lokal integrieren. Texte, Übersetzungen, Vorschaubilder, Originalcover und Freigabebilder mit der Quelle vergleichen. Acht lokale Tests bestanden.
 - [x] 053, 052 und 051 auf der Homepage anzeigen. File 053 am Desktop, File 001 und 053 bei 390 Pixeln sowie Sortierung und Rückkehr zur japanischen Homepage getestet.
 - [x] Separates Hostingziel mit beschränktem Git-Zugriff einrichten. Den jeweils aktuellen Redaktionsstand aus derselben Quelle bauen.
-- [ ] Automatische Übernahme nach einem Werktagslauf und einem Samstagslauf in der Vorschau sowie nach dem Livegang prüfen.
+- [x] Erste tatsächliche Werktagsübernahme in der Cloudflare-Vorschau für File 054 bestätigt.
+- [ ] Erste tatsächliche Samstagsübernahme in der Cloudflare-Vorschau prüfen. Beide Abläufe nach dem späteren Livegang erneut prüfen.
 - [ ] Nach stabilem Livegang und Wechsel des angehefteten X-Links GitHub Pages in einem eigenen Schritt abschalten. Repository und Redaktion erhalten.
 - [ ] Rechts-/Kontaktinformationen für die neue öffentliche Plattform klären.
 - [x] Staging-Deployment, Header, HTTPS und sämtliche direkten Pfade testen.

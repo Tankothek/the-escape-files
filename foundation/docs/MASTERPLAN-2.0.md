@@ -1,5 +1,7 @@
 # Tankothek Masterplan 2.0
 
+> Historischer Planungsstand. Die aktuelle Arbeitsgrundlage ist der [Masterplan 1.8](MASTERPLAN-1.8.md).
+
 Verbindliche Umsetzungsvorgaben nach Nutzerauftrag vom 16.12.2026; historische Konzeptstände sind keine Nachweise laufender Produkte.
 
 ## Vision und Grenzen
