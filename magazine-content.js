@@ -550,6 +550,92 @@ const leadEditions = {
         "각 구매 때 기록한 달러 금액을 더합니다. 100에 80을 더하면 180입니다."
       ]
     }
+  },
+  "054": {
+    "image": "hero-054.webp",
+    "term": "presale-goal",
+    "copy": {
+      "en": [
+        "",
+        "One total brings together payments made on different days. What goes into it?",
+        "What does the presale goal measure?",
+        "The number of tokens buyers receive",
+        "The dollar value buyers contributed",
+        "Each purchase adds its US dollar value at the time of payment to the total."
+      ],
+      "de": [
+        "",
+        "Zahlungen von verschiedenen Tagen fließen in eine Summe. Welcher Wert geht dabei ein?",
+        "Was misst das Vorverkaufsziel?",
+        "Die Anzahl der Token, die Käufer erhalten",
+        "Den Dollarwert der Zahlungen",
+        "Jeder Kauf geht mit seinem US-Dollar-Wert zum Kaufzeitpunkt in die Summe ein."
+      ],
+      "es": [
+        "",
+        "Los pagos de distintos días se reúnen en un total. ¿Qué valor se usa para sumarlos?",
+        "¿Qué mide el objetivo de la preventa?",
+        "El número de tokens que reciben los compradores",
+        "El valor en dólares de lo aportado por los compradores",
+        "Cada compra se añade al total por su valor en dólares estadounidenses en el momento del pago."
+      ],
+      "fr": [
+        "",
+        "Des paiements effectués à différents moments entrent dans un même total. Quelle valeur retient-on ?",
+        "Que mesure l’objectif de prévente ?",
+        "Le nombre de jetons reçus par les acheteurs",
+        "La valeur en dollars des versements",
+        "Chaque achat s’ajoute au total à sa valeur en dollars américains au moment du paiement."
+      ],
+      "pt": [
+        "",
+        "Pagamentos de dias diferentes entram no mesmo total. Qual valor entra na conta?",
+        "O que a meta da pré-venda mede?",
+        "O número de tokens que os compradores recebem",
+        "O valor em dólares pago pelos compradores",
+        "Cada compra entra no total pelo seu valor em dólares americanos no momento do pagamento."
+      ],
+      "tr": [
+        "",
+        "Farklı günlerde yapılan ödemeler tek bir toplamda birleşiyor. Hangi değer hesaba giriyor?",
+        "Ön satış hedefi neyi ölçer?",
+        "Alıcıların aldığı token sayısını",
+        "Alıcıların ödediği dolar değerini",
+        "Her alım, ödeme anındaki ABD doları değeriyle toplama eklenir."
+      ],
+      "ru": [
+        "",
+        "Платежи разных дней складываются в одну сумму. Какие значения в неё входят?",
+        "Что измеряет цель предпродажи?",
+        "Число токенов, полученных покупателями",
+        "Сумму, внесённую покупателями, в долларах",
+        "Каждая покупка добавляется к итогу по её стоимости в долларах США на момент оплаты."
+      ],
+      "zh-CN": [
+        "",
+        "不同日期的付款汇成同一个总额。每笔按什么价值计入？",
+        "预售目标衡量的是什么？",
+        "买家获得的代币数量",
+        "买家支付金额的美元价值",
+        "每笔购买按付款时的美元价值计入总额。"
+      ],
+      "ja": [
+        "",
+        "異なる日に行われた支払いが、一つの合計額にまとまります。何を足すのでしょうか。",
+        "先行販売の目標は何を測りますか？",
+        "購入者が受け取るトークンの数",
+        "購入者が支払った額のドル換算額",
+        "各購入は、支払い時点の米ドル換算額で合計に加えられます。"
+      ],
+      "ko": [
+        "",
+        "서로 다른 날의 결제가 하나의 합계에 들어갑니다. 어떤 금액을 더할까요?",
+        "사전 판매 목표는 무엇을 나타내나요?",
+        "구매자가 받는 토큰 수",
+        "구매자가 낸 금액의 달러 가치",
+        "각 구매는 결제 시점의 미국 달러 가치로 합계에 더해집니다."
+      ]
+    }
   }
 };
 
