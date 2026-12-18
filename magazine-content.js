@@ -636,6 +636,9 @@ const leadEditions = {
         "각 구매는 결제 시점의 미국 달러 가치로 합계에 더해집니다."
       ]
     }
+  },
+  "055": {
+    "term": "usd-equivalent"
   }
 };
 
