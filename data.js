@@ -9,7 +9,7 @@ const WEEKS = {
   8:{title:'Project Spotlight: $ZDX',article:'What is $ZDX, and what can you use it for?',articleUrl:'https://paragraph.com/@tankothek-2c2d/what-is-dollarzdx-and-what-can-you-use-it-for',articleCover:'article-cover-zdx.jpg'},
   9:{title:'Crypto Bridges',article:"EscapeHub Bridge: What to Check Before and After You Send",articleUrl:'https://paragraph.com/@tankothek-2c2d/escapehub-bridge-what-to-check-before-and-after-you-send',articleCover:'article-cover-escapehub-bridge.jpg'},
   10:{title:"Software Audits",article:"What You Can Learn From EscapeHub’s $ESC Audit",articleUrl:"https://paragraph.com/@tankothek-2c2d/what-you-can-learn-from-escapehub-s-dollaresc-audit",articleCover:"article-cover-escapehub-esc-audit.jpg"},
-  11:{title:"The $ESC Presale",articleUrl:null}
+  11:{title:"The $ESC Presale",article:"How EscapeHub Counts Presale Payments",articleDate:"2026-12-19",articleUrl:"https://paragraph.com/@tankothek-2c2d/how-escapehub-counts-presale-payments",articleCover:"article-cover-escapehub-presale-payments.jpg"}
 };
 
 const XIDS = [
